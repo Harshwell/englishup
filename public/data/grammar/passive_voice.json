@@ -1,79 +1,146 @@
 {
-  "explanation": "Kalimat pasif (passive voice) adalah struktur kalimat di mana subjek menerima tindakan, bukan melakukan tindakan.  Ini berbeda dengan kalimat aktif (active voice) di mana subjek melakukan tindakan.  Dalam bahasa Inggris, kalimat pasif umumnya dibentuk dengan menggunakan bentuk kata kerja 'be' (am, is, are, was, were, been, being) diikuti oleh past participle (kata kerja bentuk ketiga) dari kata kerja utama.",
+  "grammarChart": {
+    "title": "Passive Voice: be + past participle",
+    "structure": "Subject + form of 'be' + past participle of main verb (+ by + agent)",
+    "tenses": [
+      {
+        "tense": "Present Simple",
+        "active": "They build houses.",
+        "passive": "Houses are built (by them)."
+      },
+      {
+        "tense": "Past Simple",
+        "active": "She wrote a letter.",
+        "passive": "A letter was written (by her)."
+      },
+      {
+        "tense": "Present Continuous",
+        "active": "They are cleaning the room.",
+        "passive": "The room is being cleaned (by them)."
+      },
+      {
+        "tense": "Past Continuous",
+        "active": "He was repairing the car.",
+        "passive": "The car was being repaired (by him)."
+      },
+      {
+        "tense": "Present Perfect",
+        "active": "They have finished the project.",
+        "passive": "The project has been finished (by them)."
+      },
+      {
+        "tense": "Past Perfect",
+        "active": "She had already sent the email.",
+        "passive": "The email had already been sent (by her)."
+      },
+      {
+        "tense": "Future Simple (will)",
+        "active": "We will send the package.",
+        "passive": "The package will be sent (by us)."
+      },
+      {
+        "tense": "Future Simple (going to)",
+        "active": "They are going to launch a new product.",
+        "passive": "A new product is going to be launched (by them)."
+      },
+      {
+        "tense": "Modal Verbs (e.g., can, could, should, must)",
+        "active": "You should complete the report.",
+        "passive": "The report should be completed (by you)."
+      }
+    ]
+  },
+  "explanation": "The passive voice is used to emphasize the action or the object of an action, rather than the person or thing performing the action (the agent). In the passive voice, the subject of the sentence is the recipient of the action. It is formed using the verb 'be' (in the appropriate tense) followed by the past participle of the main verb. The agent (the doer of the action) is often omitted or introduced by the preposition 'by'.",
   "keyRules": [
-    "Struktur dasar: Subjek + be + past participle (+ by + agen).",
-    "Jika kalimat aktif dalam Simple Present Tense, maka pasifnya: am/is/are + past participle.",
-    "Jika kalimat aktif dalam Simple Past Tense, maka pasifnya: was/were + past participle.",
-    "Jika kalimat aktif dalam Present Continuous Tense, maka pasifnya: am/is/are + being + past participle.",
-    "Jika kalimat aktif dalam Past Continuous Tense, maka pasifnya: was/were + being + past participle.",
-    "Jika kalimat aktif dalam Present Perfect Tense, maka pasifnya: has/have + been + past participle.",
-    "Jika kalimat aktif dalam Past Perfect Tense, maka pasifnya: had + been + past participle.",
-    "Jika kalimat aktif dalam Future Simple (will), maka pasifnya: will + be + past participle.",
-    "Agen (pelaku) seringkali dihilangkan jika tidak penting atau tidak diketahui."
+    "The object of the active sentence becomes the subject of the passive sentence.",
+    "The verb 'be' is used in the same tense as the original active verb.",
+    "The main verb is changed to its past participle form.",
+    "The agent (the doer) can be included using 'by' or omitted if it is unknown, unimportant, or obvious.",
+    "When using modal verbs, the structure is: modal + be + past participle."
+  ],
+  "azarNotes": [
+    "Think of the passive voice as shifting the focus. If you want to talk about *what happened* to something, the passive is often your best choice.",
+    "In academic writing (like IELTS essays), the passive voice is frequently used to maintain objectivity and formality. You'll see it a lot in scientific reports, news articles, and historical accounts.",
+    "Be mindful of when to use the passive. Overusing it can make your writing sound unnatural or evasive."
   ],
   "examples": [
     {
-      "active": "The chef cooks the meal.",
-      "passive": "The meal is cooked by the chef."
+      "active": "The company launched a new software update last week.",
+      "passive": "A new software update was launched by the company last week."
     },
     {
-      "active": "They built the bridge last year.",
-      "passive": "The bridge was built by them last year."
+      "active": "Scientists are conducting research into climate change.",
+      "passive": "Research into climate change is being conducted by scientists."
     },
     {
-      "active": "She is writing a letter.",
-      "passive": "A letter is being written by her."
+      "active": "The government will implement new regulations to control pollution.",
+      "passive": "New regulations to control pollution will be implemented by the government."
     },
     {
-      "active": "He had finished the report before the deadline.",
-      "passive": "The report had been finished by him before the deadline."
+      "active": "Someone stole my bicycle yesterday.",
+      "passive": "My bicycle was stolen yesterday."
     },
     {
-      "active": "We will send the package tomorrow.",
-      "passive": "The package will be sent by us tomorrow."
-    },
-    {
-      "active": "Mistakes were made.",
-      "passive": "Mistakes were made."
+      "active": "Students must submit their assignments by Friday.",
+      "passive": "Assignments must be submitted by Friday."
     }
   ],
   "commonMistakes": [
-    "Menggunakan 'be' yang salah untuk tenses tertentu (misalnya, 'The book is wrote' seharusnya 'The book was written').",
-    "Lupa menggunakan past participle setelah 'be' (misalnya, 'The car is fix' seharusnya 'The car is fixed').",
-    "Mengubah kalimat aktif menjadi pasif secara tidak perlu, terutama ketika agennya penting.",
-    "Menggunakan 'by' secara berlebihan ketika agen sudah jelas atau tidak relevan."
+    "Using the wrong form of 'be' (e.g., 'Houses is built' instead of 'Houses are built').",
+    "Forgetting to use the past participle (e.g., 'A letter was write' instead of 'A letter was written').",
+    "Including the agent unnecessarily when it's obvious or unknown.",
+    "Confusing active and passive voice, especially when the subject performs the action.",
+    "Incorrectly forming the passive with modal verbs (e.g., 'The report must submitted' instead of 'The report must be submitted')."
   ],
-  "ieltsTip": "Dalam IELTS Writing Task 1 (Academic), kalimat pasif sangat umum digunakan untuk mendeskripsikan grafik, tabel, atau diagram.  Fokusnya adalah pada apa yang terjadi pada data atau objek, bukan siapa yang melakukannya.  Gunakan kalimat pasif untuk memberikan kesan yang lebih formal dan objektif.  Perhatikan tenses yang tepat saat mendeskripsikan perubahan dari waktu ke waktu.",
+  "ieltsTip": "In IELTS Writing Task 1 (Academic), the passive voice is essential for describing processes and trends objectively. For example, 'Water is heated to 80°C...' or 'The number of tourists has been steadily increasing...'. In Task 2, use it to present general truths, facts, or when the doer is less important than the action itself, contributing to a more formal and academic tone.",
   "quiz": [
     {
-      "question": "Change the following sentence to passive voice: 'The students completed the assignment.'",
-      "options": {
-        "a": "The assignment completed the students.",
-        "b": "The assignment was completed by the students.",
-        "c": "The students were completed the assignment.",
-        "d": "The assignment is completed by the students."
-      },
-      "answer": "b"
+      "question": "Choose the correct passive form: The report ______ by the manager tomorrow.",
+      "options": [
+        "will finish",
+        "will be finished",
+        "is finished",
+        "finishes"
+      ],
+      "answer": "will be finished"
     },
     {
-      "question": "Which sentence uses the passive voice correctly?",
-      "options": {
-        "a": "He is writing a book.",
-        "b": "A book is writing by him.",
-        "c": "A book is being written by him.",
-        "d": "He was written a book."
-      },
-      "answer": "c"
+      "question": "Identify the passive sentence: A. The chef prepared a delicious meal. B. A delicious meal was prepared by the chef.",
+      "options": [
+        "A",
+        "B"
+      ],
+      "answer": "B"
     },
     {
-      "question": "Complete the sentence with the correct passive form: 'The new policy ______ next month.' (implement)",
-      "options": {
-        "a": "will implement",
-        "b": "will be implemented",
-        "c": "is implemented",
-        "d": "was implemented"
-      },
-      "answer": "b"
+      "question": "Complete the sentence with the correct passive form: The bridge ______ last year.",
+      "options": [
+        "was built",
+        "is built",
+        "built",
+        "is building"
+      ],
+      "answer": "was built"
+    },
+    {
+      "question": "What is the passive form of 'They are building a new stadium'?",
+      "options": [
+        "A new stadium are being built.",
+        "A new stadium is built.",
+        "A new stadium is being built.",
+        "A new stadium has been built."
+      ],
+      "answer": "A new stadium is being built."
+    },
+    {
+      "question": "Choose the correct passive form: All students ______ the instructions carefully.",
+      "options": [
+        "should follow",
+        "should be followed",
+        "should be following",
+        "should have followed"
+      ],
+      "answer": "should be followed"
     }
   ]
 }

@@ -1,144 +1,96 @@
 [
   {
-    "title": "Artificial Intelligence and Education",
-    "topic": "Artificial Intelligence and Education",
-    "difficulty": "intermediate",
-    "passage": "Artificial Intelligence and Education is an important topic for IELTS preparation. This fallback passage keeps the app usable when live generation is unavailable.",
-    "vocabulary": [
-      {
-        "word": "relevant",
-        "definition": "connected to the topic",
-        "indonesian": "relevan"
-      }
-    ],
-    "questions": [],
-    "ieltsTips": [
-      "Identify the main idea first.",
-      "Watch out for paraphrases, not only repeated words."
-    ]
-  },
-  {
-    "title": "The Rise of Remote Work",
+    "title": "Working from Home: Is it Better?",
     "topic": "Remote Work and Productivity",
-    "difficulty": "beginner",
-    "passage": "Remote work, also known as telecommuting or working from home, has become increasingly popular. Many companies now allow their employees to work from locations outside the traditional office. This offers several benefits. For employees, it can mean more flexibility in their schedules and less time spent commuting. This can lead to a better work-life balance. For employers, remote work can sometimes reduce office costs, such as rent and utilities. It can also allow them to hire talent from anywhere in the world, not just from their local area. However, remote work also presents challenges. Some people find it difficult to stay focused at home, with distractions like family or household chores. Maintaining team communication and collaboration can also be harder when people are not physically together. Companies need to find ways to ensure that remote employees feel connected and productive.",
+    "difficulty": "Beginner",
+    "passage": "Many people are now working from home. This is called remote work. Some people like working from home because they can save time by not traveling to an office. They can also have more flexibility in their day. For example, they might be able to take a break to walk their dog or do a quick chore. \n\nHowever, working from home can also be challenging. It can be difficult to separate work from personal life. Some people find it hard to concentrate at home because there are many distractions, like family members or household tasks. Also, some workers miss the social interaction they have in an office. Talking to colleagues can be fun and help with teamwork. \n\nStudies have shown that for some jobs, remote work can actually increase productivity. When people are more comfortable and have fewer interruptions, they can focus better. But for other jobs, being in an office might be more productive because of easier communication and collaboration. It really depends on the person and the type of work.",
     "vocabulary": [
       {
         "word": "remote work",
-        "definition": "working from a location other than a central office, usually home."
-      },
-      {
-        "word": "telecommuting",
-        "definition": "working from home, typically by using computers and the internet."
+        "meaning": "working from a location other than the office, usually home"
       },
       {
         "word": "flexibility",
-        "definition": "the ability to change or be changed easily."
-      },
-      {
-        "word": "commuting",
-        "definition": "the regular journey between one's home and place of work."
-      },
-      {
-        "word": "work-life balance",
-        "definition": "the state of having a reasonable balance between the demands of one's job and one's personal life."
-      },
-      {
-        "word": "reduce",
-        "definition": "make smaller or less in amount, degree, or size."
-      },
-      {
-        "word": "talent",
-        "definition": "natural aptitude or skill."
-      },
-      {
-        "word": "challenges",
-        "definition": "a task or situation that tests someone's ability."
+        "meaning": "the ability to change or be changed easily"
       },
       {
         "word": "distractions",
-        "definition": "a thing that prevents someone from giving full attention to something."
+        "meaning": "things that prevent you from giving your full attention to something"
+      },
+      {
+        "word": "concentrate",
+        "meaning": "to focus your attention on something"
+      },
+      {
+        "word": "interaction",
+        "meaning": "communication or direct involvement with someone or something"
       },
       {
         "word": "collaboration",
-        "definition": "the action of working with someone to produce or create something."
-      },
-      {
-        "word": "connected",
-        "definition": "linked or associated with."
-      },
-      {
-        "word": "productive",
-        "definition": "achieving a significant amount or result."
+        "meaning": "the act of working with someone to produce or create something"
       }
     ],
     "questions": [
       {
-        "type": "True/False/Not Given",
-        "question": "Remote work means employees always work from an office.",
-        "answer": "False"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "Working from home can save employees time on travel.",
-        "answer": "True"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "Remote work only benefits employees.",
-        "answer": "False"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "Companies can hire people from anywhere in the world with remote work.",
-        "answer": "True"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "All employees find it easy to stay focused when working remotely.",
-        "answer": "False"
-      },
-      {
-        "type": "Multiple Choice",
-        "question": "Which of the following is a benefit of remote work for employers?",
+        "id": 1,
+        "type": "multiple_choice",
+        "question": "What is another name for working from home?",
         "options": [
-          "Less need for communication tools",
-          "Reduced office costs",
-          "More employee distractions",
-          "Difficulty hiring globally"
+          "Office work",
+          "Remote work",
+          "Teamwork",
+          "Flexibility"
         ],
-        "answer": "Reduced office costs"
+        "answer": "Remote work"
       },
       {
-        "type": "Short Answer",
-        "question": "What is one challenge of remote work mentioned in the passage?",
-        "answer": "Difficulty staying focused / Maintaining team communication and collaboration"
-      }
-    ],
-    "ieltsTips": [
-      "Read the questions carefully before reading the passage.",
-      "Underline keywords in the questions to help you find the answers in the text.",
-      "Pay attention to synonyms and paraphrased ideas in the passage.",
-      "For True/False/Not Given questions, 'True' means the statement is in the text, 'False' means the opposite is in the text, and 'Not Given' means the information is not mentioned.",
-      "For short answer questions, keep your answers brief and to the point, usually one or two words."
-    ]
-  },
-  {
-    "title": "Cities and Climate Planning",
-    "topic": "Cities and Climate Planning",
-    "difficulty": "advanced",
-    "passage": "Cities and Climate Planning is an important topic for IELTS preparation. This fallback passage keeps the app usable when live generation is unavailable.",
-    "vocabulary": [
+        "id": 2,
+        "type": "true_false_not_given",
+        "question": "Working from home always saves people time.",
+        "answer": "False"
+      },
       {
-        "word": "relevant",
-        "definition": "connected to the topic",
-        "indonesian": "relevan"
+        "id": 3,
+        "type": "short_answer",
+        "question": "What is one challenge of working from home mentioned in the passage?",
+        "answer": "It can be difficult to separate work from personal life."
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "Why might some workers miss working in an office?",
+        "options": [
+          "They miss the comfortable chairs.",
+          "They miss talking to colleagues.",
+          "They miss the long commute.",
+          "They miss the bad coffee."
+        ],
+        "answer": "They miss talking to colleagues."
+      },
+      {
+        "id": 5,
+        "type": "true_false_not_given",
+        "question": "Studies show that remote work is always more productive than office work.",
+        "answer": "False"
       }
     ],
-    "questions": [],
     "ieltsTips": [
-      "Identify the main idea first.",
-      "Watch out for paraphrases, not only repeated words."
+      {
+        "tip": "For True/False/Not Given questions, carefully read the question and then scan the passage for keywords. If the passage directly supports the statement, it's True. If it contradicts it, it's False. If the passage doesn't mention the information, it's Not Given.",
+        "focus": "True/False/Not Given"
+      },
+      {
+        "tip": "For multiple-choice questions, read the question and then look for the answer in the passage. Eliminate options that are clearly wrong based on the text.",
+        "focus": "Multiple Choice"
+      },
+      {
+        "tip": "For short answer questions, identify the keywords in the question and find the exact answer in the passage. The answer should be brief and directly from the text.",
+        "focus": "Short Answer"
+      },
+      {
+        "tip": "Don't spend too much time on one question. If you are unsure, make your best guess and move on.",
+        "focus": "Time Management"
+      }
     ]
   }
 ]
