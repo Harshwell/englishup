@@ -1,178 +1,93 @@
 {
-  "grammarChart": {
-    "title": "Articles: A, An, The, and Zero Article",
-    "sections": [
-      {
-        "article": "A / An",
-        "form": "a + singular, countable noun starting with a consonant sound",
-        "meaning": "Refers to a non-specific, singular, countable noun. Introduces something for the first time.",
-        "use": "When mentioning a noun for the first time, or when referring to any one of a group.",
-        "examples": [
-          "I saw a dog in the park.",
-          "She is a doctor.",
-          "Could you pass me a pen, please?"
-        ]
-      },
-      {
-        "article": "An",
-        "form": "an + singular, countable noun starting with a vowel sound",
-        "meaning": "Refers to a non-specific, singular, countable noun. Introduces something for the first time.",
-        "use": "When mentioning a noun for the first time, or when referring to any one of a group.",
-        "examples": [
-          "He ate an apple.",
-          "It was an interesting book.",
-          "An hour ago, he left."
-        ]
-      },
-      {
-        "article": "The",
-        "form": "the + singular or plural noun (countable or uncountable)",
-        "meaning": "Refers to a specific noun that is known to both the speaker/writer and the listener/reader. It has been mentioned before, is unique, or is made clear by context.",
-        "use": "When referring to something already mentioned, unique, or specified by context.",
-        "examples": [
-          "The dog I saw was brown.",
-          "The sun is very bright today.",
-          "Please close the door."
-        ]
-      },
-      {
-        "article": "Zero Article (-)",
-        "form": "No article before a noun",
-        "meaning": "Indicates that the noun is used in a general sense, or is a proper noun, or is an uncountable noun used generally.",
-        "use": "With plural countable nouns in a general sense, uncountable nouns in a general sense, abstract nouns, days of the week, months, and most proper nouns (names of people, places, languages, subjects).",
-        "examples": [
-          "Dogs are loyal animals.",
-          "Water is essential for life.",
-          "I love music.",
-          "She speaks English."
-        ]
-      }
-    ]
-  },
-  "explanation": "Articles are small words (a, an, the) that come before nouns. They tell us whether the noun is specific or non-specific, singular or plural. Understanding articles is crucial for clear and accurate communication, and a common area where learners make mistakes. The 'zero article' means no article is used before a noun.",
+  "explanation": "Artikel dalam bahasa Inggris adalah kata-kata kecil yang mendahului kata benda. Mereka menunjukkan apakah kata benda itu spesifik atau tidak spesifik. Ada tiga jenis artikel utama: 'a', 'an', 'the', dan juga penggunaan 'zero article' (tidak menggunakan artikel). Memahami cara menggunakannya dengan benar sangat penting untuk tata bahasa yang akurat dan untuk mendapatkan skor yang baik dalam IELTS.",
   "keyRules": [
     {
-      "rule": "Use 'a'/'an' for singular, countable nouns when introducing them or referring to one of a group.",
-      "details": "'A' is used before consonant sounds, 'an' before vowel sounds. The sound, not the letter, is what matters (e.g., 'an hour', 'a university')."
+      "rule": "'a' dan 'an' (Artikel Tidak Spesifik)",
+      "description": "Digunakan sebelum kata benda tunggal yang dapat dihitung (countable nouns) yang tidak spesifik atau disebutkan untuk pertama kalinya. Gunakan 'a' sebelum kata benda yang dimulai dengan bunyi konsonan, dan 'an' sebelum kata benda yang dimulai dengan bunyi vokal."
     },
     {
-      "rule": "Use 'the' for specific nouns.",
-      "details": "This includes nouns already mentioned, unique nouns (e.g., the moon, the internet), or nouns made specific by context (e.g., 'the book on the table')."
+      "rule": "'the' (Artikel Spesifik)",
+      "description": "Digunakan sebelum kata benda tunggal atau jamak, baik yang dapat dihitung maupun tidak dapat dihitung, ketika kata benda tersebut spesifik, sudah diketahui oleh pendengar/pembaca, atau telah disebutkan sebelumnya."
     },
     {
-      "rule": "Use the zero article for general statements about plural countable nouns or uncountable nouns.",
-      "details": "For example, 'Children like toys' (general) vs. 'The children in my class like toys' (specific)."
-    },
-    {
-      "rule": "Use the zero article with most proper nouns.",
-      "details": "This includes names of people, countries (except for some like 'the USA', 'the UK'), languages, academic subjects, and days/months."
+      "rule": "Zero Article (Tanpa Artikel)",
+      "description": "Tidak menggunakan artikel sebelum kata benda jamak atau kata benda yang tidak dapat dihitung (uncountable nouns) ketika merujuk pada sesuatu secara umum. Juga digunakan sebelum nama orang, nama kota, nama negara (kecuali negara yang memiliki kata 'Republic', 'Kingdom', 'States'), nama bahasa, nama mata pelajaran, dan nama makanan/minuman secara umum."
     }
-  ],
-  "azarNotes": [
-    "Indonesian learners often struggle with articles because Indonesian does not have direct equivalents. Pay close attention to the distinction between specific and non-specific nouns.",
-    "The concept of 'sound' for 'a' vs. 'an' is critical. Practice saying words aloud to determine the correct article.",
-    "When in doubt about a proper noun, assume the zero article unless it's a known exception (e.g., 'the United Nations')."
   ],
   "examples": [
     {
-      "sentence": "I bought _____ new book yesterday.",
-      "correct": "a"
+      "type": "'a' / 'an'",
+      "sentence": "I saw **a** cat in the garden. It was **an** interesting book."
     },
     {
-      "sentence": "She wants to be _____ engineer.",
-      "correct": "an"
+      "type": "'the'",
+      "sentence": "I saw **the** cat that lives next door. **The** book you lent me was excellent. **The** sun is shining."
     },
     {
-      "sentence": "_____ Eiffel Tower is in Paris.",
-      "correct": "The"
-    },
-    {
-      "sentence": "_____ cats are independent animals.",
-      "correct": "-"
-    },
-    {
-      "sentence": "Can you pass me _____ salt?",
-      "correct": "the"
-    },
-    {
-      "sentence": "He is studying _____ history.",
-      "correct": "-"
-    },
-    {
-      "sentence": "We had _____ amazing time at _____ party.",
-      "correct": "an, the"
-    },
-    {
-      "sentence": "_____ information you provided was very helpful.",
-      "correct": "The"
-    },
-    {
-      "sentence": "I need _____ advice.",
-      "correct": "-"
-    },
-    {
-      "sentence": "He arrived _____ hour late.",
-      "correct": "an"
+      "type": "Zero Article",
+      "sentence": "Cats are independent animals. Water is essential for life. I like pizza. She speaks English. He is studying History. They live in France."
     }
   ],
   "commonMistakes": [
-    "Using 'a'/'an' with plural nouns (e.g., 'a dogs').",
-    "Using 'the' with general plural or uncountable nouns (e.g., 'The water is important').",
-    "Omitting articles where they are needed, especially 'the' for specific nouns.",
-    "Incorrectly using 'a'/'an' based on the letter rather than the sound (e.g., 'a hour').",
-    "Using articles with proper nouns that don't require them (e.g., 'the John')."
+    "Menggunakan 'a' atau 'an' sebelum kata benda jamak atau kata benda yang tidak dapat dihitung.",
+    "Menggunakan 'the' ketika merujuk pada sesuatu secara umum.",
+    "Lupa menggunakan 'the' ketika merujuk pada sesuatu yang spesifik atau sudah disebutkan sebelumnya.",
+    "Kesalahan dalam memilih antara 'a' dan 'an' berdasarkan bunyi, bukan huruf pertama.",
+    "Menggunakan artikel sebelum nama orang, kota, atau negara yang seharusnya tidak menggunakan artikel."
   ],
-  "ieltsTip": "In IELTS Writing Task 2 and Speaking, precise article usage demonstrates a higher level of grammatical control. Pay attention to whether you are referring to a general concept or a specific instance. This is particularly important when discussing abstract ideas or making recommendations. For instance, 'Education is important' (general) vs. 'The education system in my country needs reform' (specific).",
+  "ieltsTip": "Dalam IELTS Writing Task 2, perhatikan baik-baik apakah Anda merujuk pada konsep secara umum (zero article) atau pada sesuatu yang spesifik yang telah Anda sebutkan sebelumnya atau yang jelas bagi pembaca (use 'the'). Dalam Speaking, gunakan 'a'/'an' saat pertama kali memperkenalkan sesuatu, lalu gunakan 'the' saat merujuknya lagi. Perhatikan juga kata benda jamak dan tak terhitung dalam konteks umum.",
   "quiz": [
     {
-      "question": "Fill in the blank with the correct article (a, an, the, or -): I saw ______ interesting documentary about ______ wildlife last night.",
-      "options": [
-        "a, a",
-        "an, the",
-        "an, -",
-        "the, a"
-      ],
-      "answer": "an, -"
-    },
-    {
-      "question": "Fill in the blank with the correct article (a, an, the, or -): ______ students in ______ classroom were very quiet.",
-      "options": [
-        "The, the",
-        "A, the",
-        "The, -",
-        "-, the"
-      ],
-      "answer": "The, the"
-    },
-    {
-      "question": "Fill in the blank with the correct article (a, an, the, or -): She dreams of becoming ______ astronaut and travelling to ______ moon.",
-      "options": [
-        "a, the",
-        "an, the",
-        "a, -",
-        "an, -"
-      ],
-      "answer": "an, the"
-    },
-    {
-      "question": "Fill in the blank with the correct article (a, an, the, or -): ______ honesty is ______ virtue.",
-      "options": [
-        "The, a",
-        "A, a",
-        "The, -",
-        "-, a"
-      ],
-      "answer": "-, a"
-    },
-    {
-      "question": "Fill in the blank with the correct article (a, an, the, or -): Could you please turn off ______ light? It's too bright.",
+      "question": "Please pass me ______ salt.",
       "options": [
         "a",
         "an",
         "the",
-        "-"
+        "no article"
       ],
       "answer": "the"
+    },
+    {
+      "question": "She wants to buy ______ new car.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": "a"
+    },
+    {
+      "question": "______ honesty is ______ best policy.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": "no article",
+      "explanation": "Honesty is an uncountable noun and is used here in a general sense. 'The' is not used before abstract nouns in general statements."
+    },
+    {
+      "question": "I had ______ apple for breakfast.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": "an"
+    },
+    {
+      "question": "______ Mount Everest is ______ highest mountain in ______ world.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": "the",
+      "explanation": "Use 'the' before names of mountains (singular), and 'the' before superlatives like 'highest'."
     }
   ]
 }

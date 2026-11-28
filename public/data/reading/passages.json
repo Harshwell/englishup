@@ -1,96 +1,261 @@
 [
   {
-    "title": "Working from Home: Is it Better?",
-    "topic": "Remote Work and Productivity",
-    "difficulty": "Beginner",
-    "passage": "Many people are now working from home. This is called remote work. Some people like working from home because they can save time by not traveling to an office. They can also have more flexibility in their day. For example, they might be able to take a break to walk their dog or do a quick chore. \n\nHowever, working from home can also be challenging. It can be difficult to separate work from personal life. Some people find it hard to concentrate at home because there are many distractions, like family members or household tasks. Also, some workers miss the social interaction they have in an office. Talking to colleagues can be fun and help with teamwork. \n\nStudies have shown that for some jobs, remote work can actually increase productivity. When people are more comfortable and have fewer interruptions, they can focus better. But for other jobs, being in an office might be more productive because of easier communication and collaboration. It really depends on the person and the type of work.",
+    "title": "The AI Revolution in the Classroom",
+    "topic": "Artificial Intelligence and Education",
+    "difficulty": "intermediate",
+    "passage": "Artificial Intelligence (AI) is no longer a concept confined to science fiction; it is rapidly transforming various sectors, and education is no exception.  The integration of AI into learning environments promises to personalize the educational experience, making it more efficient and effective for both students and educators.  One of the most significant contributions of AI is its ability to provide adaptive learning platforms. These systems can analyze a student's performance in real-time, identifying areas of strength and weakness. Based on this analysis, the AI can then tailor the curriculum, offering additional resources or more challenging material as needed. This individualized approach ensures that students are neither overwhelmed nor bored, fostering deeper engagement and improved learning outcomes.\n\nFurthermore, AI-powered tools can automate many of the administrative tasks that often burden teachers. Grading assignments, managing student records, and even scheduling can be streamlined, freeing up valuable time for educators to focus on what they do best: teaching and mentoring. AI can also act as a virtual tutor, available 24/7 to answer student queries, provide explanations, and offer practice exercises. This constant accessibility can be particularly beneficial for students who require extra support or who prefer to learn at their own pace outside of traditional classroom hours.\n\nHowever, the widespread adoption of AI in education is not without its challenges. Concerns about data privacy and security are paramount. As AI systems collect vast amounts of student data, robust measures must be in place to protect this sensitive information. Ethical considerations also arise, particularly regarding the potential for bias in AI algorithms, which could inadvertently perpetuate existing inequalities. Moreover, the digital divide remains a significant hurdle. Ensuring equitable access to AI-powered educational tools for all students, regardless of their socioeconomic background or geographical location, is crucial for realizing the full potential of this technology.\n\nDespite these challenges, the potential benefits of AI in education are undeniable. As AI technology continues to evolve, its role in shaping the future of learning will undoubtedly grow. The key lies in a thoughtful and responsible implementation, one that prioritizes student well-being, equity, and the enhancement of human-led teaching, rather than its replacement.",
     "vocabulary": [
       {
-        "word": "remote work",
-        "meaning": "working from a location other than the office, usually home"
+        "word": "confined",
+        "definition": "limited to or restricted to a particular place or area."
       },
       {
-        "word": "flexibility",
-        "meaning": "the ability to change or be changed easily"
+        "word": "transforming",
+        "definition": "making a thorough or dramatic change in the form, appearance, or character of."
       },
       {
-        "word": "distractions",
-        "meaning": "things that prevent you from giving your full attention to something"
+        "word": "personalize",
+        "definition": "design or produce something to meet someone's individual needs or preferences."
       },
       {
-        "word": "concentrate",
-        "meaning": "to focus your attention on something"
+        "word": "adaptive",
+        "definition": "able to change or be changed in order to fit or work better in different conditions or situations."
       },
       {
-        "word": "interaction",
-        "meaning": "communication or direct involvement with someone or something"
+        "word": "tailor",
+        "definition": "make or adapt something for a particular purpose or person."
       },
       {
-        "word": "collaboration",
-        "meaning": "the act of working with someone to produce or create something"
+        "word": "curriculum",
+        "definition": "the subjects comprising a course of study in a school or college."
+      },
+      {
+        "word": "engagement",
+        "definition": "the state or quality of being involved with something."
+      },
+      {
+        "word": "automate",
+        "definition": "convert (a process or facility) into a form that can be operated by automation."
+      },
+      {
+        "word": "streamlined",
+        "definition": "made more efficient and effective by employing faster or simpler working methods."
+      },
+      {
+        "word": "virtual",
+        "definition": "almost or effectively but not actually."
+      },
+      {
+        "word": "paramount",
+        "definition": "more important than anything else; supreme."
+      },
+      {
+        "word": "perpetuate",
+        "definition": "make (something, typically an undesirable situation or an unfounded belief) continue indefinitely."
+      },
+      {
+        "word": "inequalities",
+        "definition": "differences in size, degree, circumstances, or rights; lack of equality."
+      },
+      {
+        "word": "equitable",
+        "definition": "fair and impartial."
+      },
+      {
+        "word": "hurdle",
+        "definition": "a problem or difficulty that must be overcome."
+      },
+      {
+        "word": "thoughtful",
+        "definition": "showing consideration for the needs of other people."
+      },
+      {
+        "word": "responsible",
+        "definition": "having an obligation to do something, or having control over or care for someone, as part of one's job or role."
+      },
+      {
+        "word": "enhancement",
+        "definition": "the improvement or augmentation of something."
       }
     ],
     "questions": [
       {
-        "id": 1,
         "type": "multiple_choice",
-        "question": "What is another name for working from home?",
+        "question": "What is a primary benefit of AI in education mentioned in the passage?",
         "options": [
-          "Office work",
-          "Remote work",
-          "Teamwork",
-          "Flexibility"
+          "Replacing human teachers entirely",
+          "Providing personalized learning experiences",
+          "Reducing the need for student interaction",
+          "Increasing the cost of education"
         ],
-        "answer": "Remote work"
+        "answer": "Providing personalized learning experiences"
       },
       {
-        "id": 2,
         "type": "true_false_not_given",
-        "question": "Working from home always saves people time.",
-        "answer": "False"
+        "question": "AI can help teachers by automating administrative tasks.",
+        "answer": "True"
       },
       {
-        "id": 3,
-        "type": "short_answer",
-        "question": "What is one challenge of working from home mentioned in the passage?",
-        "answer": "It can be difficult to separate work from personal life."
+        "type": "fill_in_the_blanks",
+        "question": "AI-powered tools can offer students ______ support, available at any time.",
+        "answer": "virtual"
       },
       {
-        "id": 4,
         "type": "multiple_choice",
-        "question": "Why might some workers miss working in an office?",
+        "question": "Which of the following is NOT mentioned as a challenge of AI in education?",
         "options": [
-          "They miss the comfortable chairs.",
-          "They miss talking to colleagues.",
-          "They miss the long commute.",
-          "They miss the bad coffee."
+          "Data privacy and security",
+          "The digital divide",
+          "Over-reliance on AI for creativity",
+          "Potential for algorithmic bias"
         ],
-        "answer": "They miss talking to colleagues."
+        "answer": "Over-reliance on AI for creativity"
       },
       {
-        "id": 5,
-        "type": "true_false_not_given",
-        "question": "Studies show that remote work is always more productive than office work.",
-        "answer": "False"
+        "type": "summary_completion",
+        "question": "The passage suggests that the successful integration of AI in education requires a ______ and ______ approach, focusing on student well-being and ______.",
+        "answer": "thoughtful, responsible, equity"
       }
     ],
     "ieltsTips": [
+      "Read the passage carefully to understand the main ideas and supporting details.",
+      "Pay attention to keywords in the questions and scan the passage for them.",
+      "For multiple-choice questions, eliminate incorrect options before selecting your answer.",
+      "For true/false/not given questions, look for explicit information in the text. If the information is not present, choose 'Not Given'.",
+      "For fill-in-the-blanks and summary completion, ensure your answers are grammatically correct and fit the context of the sentence or summary."
+    ]
+  },
+  {
+    "title": "The Rise of Remote Work",
+    "topic": "Remote Work and Productivity",
+    "difficulty": "beginner",
+    "passage": "Working from home, also known as remote work, has become very popular in recent years. Many companies now allow their employees to work from their houses instead of going to an office. This change offers several benefits. For employees, it can mean more flexibility in their schedules and less time spent commuting. This can lead to a better work-life balance. For companies, it can sometimes reduce the cost of office space.  However, remote work also has challenges. It can be harder for teams to communicate and collaborate effectively when they are not in the same physical location. Some people also find it difficult to stay focused and motivated when working alone at home.  Despite these challenges, many people enjoy the freedom and convenience that remote work provides.  It is likely that remote work will continue to be a significant part of how we work in the future.",
+    "vocabulary": [
       {
-        "tip": "For True/False/Not Given questions, carefully read the question and then scan the passage for keywords. If the passage directly supports the statement, it's True. If it contradicts it, it's False. If the passage doesn't mention the information, it's Not Given.",
-        "focus": "True/False/Not Given"
+        "word": "remote work",
+        "definition": "working from a location other than a central office, usually home."
       },
       {
-        "tip": "For multiple-choice questions, read the question and then look for the answer in the passage. Eliminate options that are clearly wrong based on the text.",
-        "focus": "Multiple Choice"
+        "word": "popular",
+        "definition": "liked, enjoyed, or supported by many people."
       },
       {
-        "tip": "For short answer questions, identify the keywords in the question and find the exact answer in the passage. The answer should be brief and directly from the text.",
-        "focus": "Short Answer"
+        "word": "employees",
+        "definition": "people who are paid to work for a company or another person."
       },
       {
-        "tip": "Don't spend too much time on one question. If you are unsure, make your best guess and move on.",
-        "focus": "Time Management"
+        "word": "benefits",
+        "definition": "advantages or good things."
+      },
+      {
+        "word": "flexibility",
+        "definition": "the ability to change or be changed easily."
+      },
+      {
+        "word": "commuting",
+        "definition": "the journey to and from work."
+      },
+      {
+        "word": "work-life balance",
+        "definition": "the state of having a good balance between the demands of one's job and one's personal life."
+      },
+      {
+        "word": "reduce",
+        "definition": "to make something smaller or less in amount, size, or degree."
+      },
+      {
+        "word": "challenges",
+        "definition": "difficulties or problems."
+      },
+      {
+        "word": "communicate",
+        "definition": "to share information with someone by speaking, writing, or using a computer."
+      },
+      {
+        "word": "collaborate",
+        "definition": "to work together with someone on a project or activity."
+      },
+      {
+        "word": "motivated",
+        "definition": "having a strong reason for doing something."
+      },
+      {
+        "word": "freedom",
+        "definition": "the power or right to act, speak, or think as you want without being controlled or limited."
+      },
+      {
+        "word": "convenience",
+        "definition": "the quality of being suitable or practical."
       }
+    ],
+    "questions": [
+      {
+        "type": "True/False/Not Given",
+        "question": "Remote work means working from a company's main office.",
+        "answer": "False"
+      },
+      {
+        "type": "True/False/Not Given",
+        "question": "One benefit of remote work for employees is less time spent traveling to work.",
+        "answer": "True"
+      },
+      {
+        "type": "True/False/Not Given",
+        "question": "Companies always save money when employees work remotely.",
+        "answer": "Not Given"
+      },
+      {
+        "type": "True/False/Not Given",
+        "question": "It is always easy for remote teams to work together.",
+        "answer": "False"
+      },
+      {
+        "type": "True/False/Not Given",
+        "question": "Some people find it hard to stay focused when working at home.",
+        "answer": "True"
+      },
+      {
+        "type": "Multiple Choice",
+        "question": "What is one of the main advantages of remote work mentioned for employees?",
+        "options": [
+          "More meetings",
+          "Less flexibility",
+          "Better work-life balance",
+          "More office space"
+        ],
+        "answer": "Better work-life balance"
+      },
+      {
+        "type": "Short Answer",
+        "question": "What is another term for working from home?",
+        "answer": "remote work"
+      }
+    ],
+    "ieltsTips": [
+      "Read the questions carefully before reading the passage.",
+      "Underline keywords in the questions to help you find the answers in the text.",
+      "For True/False/Not Given questions, look for information that directly supports or contradicts the statement. If there is no information, choose 'Not Given'.",
+      "Pay attention to synonyms and paraphrased ideas in the passage.",
+      "For multiple-choice questions, read all the options before selecting the best answer.",
+      "For short answer questions, make sure your answer is concise and directly answers the question."
+    ]
+  },
+  {
+    "title": "Cities and Climate Planning",
+    "topic": "Cities and Climate Planning",
+    "difficulty": "advanced",
+    "passage": "Cities and Climate Planning is an important topic for IELTS preparation. This fallback passage keeps the app usable when live generation is unavailable.",
+    "vocabulary": [
+      {
+        "word": "relevant",
+        "definition": "connected to the topic",
+        "indonesian": "relevan"
+      }
+    ],
+    "questions": [],
+    "ieltsTips": [
+      "Identify the main idea first.",
+      "Watch out for paraphrases, not only repeated words."
     ]
   }
 ]

@@ -1,169 +1,47 @@
 {
   "words": [
     {
-      "word": "hassle",
-      "pronunciation": "/ˈhæsəl/",
-      "partOfSpeech": "noun",
-      "definition": "Annoyance or inconvenience.",
-      "indonesian": "kerumitan, kerepotan",
+      "word": "reliable",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: reliable.",
+      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "It was such a hassle to get through airport security this morning.",
+      "ieltsBand": "6.5-7.0",
+      "example": "reliable is often used in formal and academic English.",
       "collocations": [
-        "a lot of hassle",
-        "avoid hassle",
-        "a hassle to do something",
-        "deal with hassle"
+        "indicator",
+        "unreliable",
+        "reliability",
+        "sources"
       ],
       "synonyms": [
-        "trouble",
-        "difficulty",
-        "inconvenience",
-        "bother"
+        "true",
+        "authentic",
+        "sure",
+        "dependable"
       ]
     },
     {
-      "word": "vibe",
-      "pronunciation": "/vaɪb/",
-      "partOfSpeech": "noun",
-      "definition": "The atmosphere or feeling of a place, situation, or person.",
-      "indonesian": "suasana, getaran (perasaan)",
+      "word": "straightforward",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: straightforward.",
+      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "This cafe has a really relaxed vibe, perfect for studying.",
+      "ieltsBand": "6.5-7.0",
+      "example": "straightforward is often used in formal and academic English.",
       "collocations": [
-        "good vibe",
-        "bad vibe",
-        "chill vibe",
-        "positive vibe",
-        "get a vibe"
+        "calculation",
+        "honest",
+        "manner",
+        "algorithm"
       ],
       "synonyms": [
-        "atmosphere",
-        "mood",
-        "feeling",
-        "aura"
-      ]
-    },
-    {
-      "word": "catch up",
-      "pronunciation": "/kætʃ ʌp/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To talk to someone you have not seen for a long time and find out what they have been doing.",
-      "indonesian": "bertemu dan bercerita (setelah lama tidak bertemu)",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "Let's get together next week and catch up.",
-      "collocations": [
-        "catch up with friends",
-        "catch up on news",
-        "catch up on sleep"
-      ],
-      "synonyms": [
-        "reunite",
-        "talk",
-        "reconnect"
-      ]
-    },
-    {
-      "word": "figure out",
-      "pronunciation": "/ˈfɪɡ.ər aʊt/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To understand or solve something.",
-      "indonesian": "memecahkan, mencari tahu",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "I can't figure out how to use this new app.",
-      "collocations": [
-        "figure out a problem",
-        "figure out a solution",
-        "figure out a way"
-      ],
-      "synonyms": [
-        "solve",
-        "understand",
-        "deduce",
-        "discern"
-      ]
-    },
-    {
-      "word": "hang out",
-      "pronunciation": "/hæŋ aʊt/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To spend time relaxing or socializing with someone.",
-      "indonesian": "menghabiskan waktu bersama, nongkrong",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "We often hang out at the park on weekends.",
-      "collocations": [
-        "hang out with friends",
-        "hang out at a place"
-      ],
-      "synonyms": [
-        "socialize",
-        "spend time",
-        "loiter"
-      ]
-    },
-    {
-      "word": "blame",
-      "pronunciation": "/bleɪm/",
-      "partOfSpeech": "verb",
-      "definition": "To say or think that someone or something is responsible for something bad that has happened.",
-      "indonesian": "menyalahkan",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "Don't blame me for your mistakes.",
-      "collocations": [
-        "blame someone for something",
-        "blame yourself",
-        "place the blame"
-      ],
-      "synonyms": [
-        "accuse",
-        "hold responsible",
-        "censure"
-      ]
-    },
-    {
-      "word": "flustered",
-      "pronunciation": "/ˈflʌs.təd/",
-      "partOfSpeech": "adjective",
-      "definition": "Agitated or confused.",
-      "indonesian": "bingung, gugup, gelisah",
-      "level": "C1",
-      "ieltsBand": "7.0+",
-      "example": "She was a bit flustered when she realized she was late for the meeting.",
-      "collocations": [
-        "get flustered",
-        "feel flustered",
-        "make someone flustered"
-      ],
-      "synonyms": [
-        "agitated",
-        "confused",
-        "nervous",
-        "disconcerted"
-      ]
-    },
-    {
-      "word": "relatable",
-      "pronunciation": "/rɪˈleɪ.tə.bəl/",
-      "partOfSpeech": "adjective",
-      "definition": "Easy to understand or feel sympathy for because it is similar to your own experiences.",
-      "indonesian": "dapat dipahami, mudah dihubungkan",
-      "level": "C1",
-      "ieltsBand": "7.0+",
-      "example": "His stories about struggling to find a job were very relatable to me.",
-      "collocations": [
-        "highly relatable",
-        "very relatable",
-        "make something relatable"
-      ],
-      "synonyms": [
-        "understandable",
-        "approachable",
-        "familiar"
+        "unequivocal",
+        "direct",
+        "square",
+        "univocal"
       ]
     }
   ]

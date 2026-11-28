@@ -1,146 +1,92 @@
 {
-  "grammarChart": {
-    "title": "Present Perfect: Form, Meaning, and Use",
-    "form": {
-      "affirmative": "Subject + have/has + Past Participle (V3)",
-      "negative": "Subject + have/has + not + Past Participle (V3)",
-      "interrogative": "Have/Has + Subject + Past Participle (V3)?",
-      "short_answers": {
-        "yes": "Yes, Subject + have/has.",
-        "no": "No, Subject + haven't/hasn't."
-      }
-    },
-    "meaning": "The Present Perfect connects the past with the present. It describes actions or states that started in the past and continue to the present, or actions that happened at an unspecified time in the past but have a result or relevance now.",
-    "use": [
-      "To talk about experiences (things that have happened or not happened in our lives).",
-      "To talk about actions that started in the past and continue up to the present.",
-      "To talk about actions that happened at an unspecified time in the past, but the result is important now.",
-      "To talk about recent actions, especially with 'just', 'already', 'yet'."
-    ]
-  },
-  "explanation": "The Present Perfect tense is formed using 'have' or 'has' followed by the past participle of the main verb. We use 'have' with 'I', 'you', 'we', and 'they', and 'has' with 'he', 'she', and 'it'. The past participle is the third form of a verb (e.g., go - went - **gone**; eat - ate - **eaten**; work - worked - **worked**). This tense is crucial for showing the connection between past events and their present consequences or for discussing life experiences.",
+  "explanation": "Present Perfect Tense dalam Bahasa Indonesia digunakan untuk membicarakan tindakan atau kejadian yang telah terjadi di masa lalu tetapi masih memiliki hubungan atau relevansi dengan masa kini. Ini bisa berarti tindakan tersebut baru saja selesai, terjadi berulang kali, atau memiliki hasil yang masih terlihat sekarang.",
   "keyRules": [
-    {
-      "rule": "Use 'have' with I, you, we, they. Use 'has' with he, she, it.",
-      "example": "I **have visited** Bali. She **has lived** here for five years."
-    },
-    {
-      "rule": "The past participle is essential. For regular verbs, it's usually '-ed' (like the simple past). For irregular verbs, you need to learn them.",
-      "example": "They **have finished** their homework. We **have seen** that movie."
-    },
-    {
-      "rule": "Use 'for' with a period of time (e.g., for two hours, for ten years).",
-      "example": "He **has worked** there **for** a decade."
-    },
-    {
-      "rule": "Use 'since' with a point in time (e.g., since 2010, since last week).",
-      "example": "I **have known** her **since** childhood."
-    },
-    {
-      "rule": "Used with 'ever' and 'never' to talk about experiences.",
-      "example": "**Have** you **ever** tried Indonesian food? I **have never** been to Java."
-    },
-    {
-      "rule": "Used with 'just', 'already', 'yet' to talk about recent or completed actions.",
-      "example": "She **has just** arrived. They **have already** left. I **haven't** finished yet."
-    }
-  ],
-  "azarNotes": [
-    "Remember, the Present Perfect is NOT used with specific past time expressions like 'yesterday', 'last week', 'in 1999'. For those, use the Simple Past.",
-    "The focus of the Present Perfect is often on the result or the experience, rather than the exact time the action happened.",
-    "The past participle of 'be' is 'been'. 'Have you been to...' means 'have you visited...'."
+    "Bentuk positif: Subjek + have/has + Past Participle (Verb 3)",
+    "Bentuk negatif: Subjek + have/has + not + Past Participle (Verb 3)",
+    "Bentuk tanya: Have/Has + Subjek + Past Participle (Verb 3)?",
+    "Penggunaan 'have' untuk subjek I, you, we, they, dan subjek jamak.",
+    "Penggunaan 'has' untuk subjek he, she, it, dan subjek tunggal.",
+    "Past Participle adalah bentuk ketiga dari kata kerja (misalnya: go - went - gone, eat - ate - eaten, play - played - played)."
   ],
   "examples": [
     {
-      "sentence": "I **have lived** in Jakarta for ten years.",
-      "explanation": "Action started in the past (ten years ago) and continues to the present."
+      "sentence": "I have finished my homework.",
+      "translation": "Saya sudah menyelesaikan pekerjaan rumah saya."
     },
     {
-      "sentence": "She **has lost** her keys.",
-      "explanation": "The action of losing keys happened in the past, and the result (she doesn't have them now) is important."
+      "sentence": "She has lived in Jakarta for five years.",
+      "translation": "Dia (perempuan) sudah tinggal di Jakarta selama lima tahun."
     },
     {
-      "sentence": "**Have** you **ever eaten** durian?",
-      "explanation": "Asking about an experience in someone's life up to now."
+      "sentence": "They have visited Bali several times.",
+      "translation": "Mereka sudah mengunjungi Bali beberapa kali."
     },
     {
-      "sentence": "They **haven't finished** the project yet.",
-      "explanation": "The action is not completed, and the present situation is that it's still unfinished."
+      "sentence": "He has not seen that movie yet.",
+      "translation": "Dia (laki-laki) belum menonton film itu."
     },
     {
-      "sentence": "He **has just** returned from his holiday.",
-      "explanation": "A recent action with a present result (he is here now)."
+      "sentence": "Have you ever eaten sushi?",
+      "translation": "Pernahkah kamu makan sushi?"
     }
   ],
   "commonMistakes": [
-    {
-      "mistake": "Using Simple Past with 'for' or 'since'.",
-      "correction": "Incorrect: I lived here for 5 years. Correct: I **have lived** here for 5 years."
-    },
-    {
-      "mistake": "Using Present Perfect with specific past time expressions.",
-      "correction": "Incorrect: I have seen him yesterday. Correct: I **saw** him yesterday."
-    },
-    {
-      "mistake": "Confusing 'have' and 'has' with subjects.",
-      "correction": "Incorrect: They has gone. Correct: They **have** gone."
-    },
-    {
-      "mistake": "Forgetting the past participle (using the base form or simple past form).",
-      "correction": "Incorrect: She has eat. Correct: She **has eaten**."
-    }
+    "Menggunakan Simple Past Tense padahal seharusnya Present Perfect, terutama ketika menekankan hasil atau relevansi dengan masa kini.",
+    "Salah menggunakan 'have' dan 'has'.",
+    "Lupa menggunakan bentuk Past Participle (Verb 3) dan malah menggunakan Verb 1 atau Verb 2.",
+    "Menambahkan 'ago' atau 'yesterday' pada kalimat Present Perfect (ini biasanya untuk Simple Past)."
   ],
-  "ieltsTip": "In IELTS Writing Task 1 (Academic), you'll often use the Present Perfect to describe trends that started in the past and continued up to the present, or to refer to data points within a specific timeframe that have relevance to the overall period shown. In Speaking, it's excellent for discussing your experiences, skills, and achievements.",
+  "ieltsTip": "Dalam IELTS Writing Task 2, Present Perfect sering digunakan untuk membicarakan tren, perubahan, atau pengalaman yang relevan dengan topik esai. Perhatikan kata-kata seperti 'recently', 'lately', 'ever', 'never', 'already', 'yet', 'for', dan 'since' yang sering muncul bersamaan dengan Present Perfect.",
   "quiz": [
     {
-      "question": "Choose the correct form of the verb to complete the sentence: My sister ______ in London for three years.",
+      "question": "Fill in the blank: I ______ (see) that movie before.",
       "options": [
-        "lives",
+        "see",
+        "saw",
+        "have seen",
+        "has seen"
+      ],
+      "answer": "have seen"
+    },
+    {
+      "question": "Fill in the blank: She ______ (not finish) her project yet.",
+      "options": [
+        "not finish",
+        "didn't finish",
+        "has not finish",
+        "has not finished"
+      ],
+      "answer": "has not finished"
+    },
+    {
+      "question": "Fill in the blank: ______ they ______ (travel) to Europe?",
+      "options": [
+        "Did, travel",
+        "Have, travelled",
+        "Has, travelled",
+        "Do, travel"
+      ],
+      "answer": "Have, travelled"
+    },
+    {
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He go to London yesterday.",
+        "He has go to London yesterday.",
+        "He has gone to London.",
+        "He went to London."
+      ],
+      "answer": "He has gone to London."
+    },
+    {
+      "question": "Fill in the blank: We ______ (live) here since 2010.",
+      "options": [
+        "live",
         "lived",
-        "has lived",
-        "is living"
+        "have lived",
+        "has lived"
       ],
-      "answer": "has lived"
-    },
-    {
-      "question": "Which sentence correctly uses the Present Perfect tense?",
-      "options": [
-        "They went to the cinema yesterday.",
-        "She has visited Japan last month.",
-        "I have never seen such a beautiful sunset.",
-        "He has finished his homework an hour ago."
-      ],
-      "answer": "I have never seen such a beautiful sunset."
-    },
-    {
-      "question": "Complete the sentence with the correct word: Have you ______ tried sushi?",
-      "options": [
-        "ever",
-        "never",
-        "just",
-        "yet"
-      ],
-      "answer": "ever"
-    },
-    {
-      "question": "Choose the correct negative form: They ______ their lunch yet.",
-      "options": [
-        "haven't eat",
-        "haven't eaten",
-        "hasn't eaten",
-        "didn't eat"
-      ],
-      "answer": "haven't eaten"
-    },
-    {
-      "question": "What is the past participle of the verb 'go'?",
-      "options": [
-        "went",
-        "gone",
-        "going",
-        "go"
-      ],
-      "answer": "gone"
+      "answer": "have lived"
     }
   ]
 }

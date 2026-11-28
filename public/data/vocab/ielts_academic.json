@@ -1,177 +1,64 @@
 {
   "words": [
     {
-      "word": "ubiquitous",
-      "pronunciation": "/juːˈbɪkwɪtəs/",
-      "partOfSpeech": "adjective",
-      "definition": "present, appearing, or found everywhere",
-      "indonesian": "ada di mana-mana",
+      "word": "significant",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: significant.",
+      "indonesian": "Arti significant dalam konteks pembelajaran IELTS.",
+      "level": "B2",
+      "ieltsBand": "6.5-7.0",
+      "example": "significant is often used in formal and academic English.",
+      "collocations": [
+        "contribution",
+        "contributions",
+        "proportion",
+        "improvement"
+      ],
+      "synonyms": [
+        "profound",
+        "substantial",
+        "portentous",
+        "prodigious"
+      ]
+    },
+    {
+      "word": "allocate",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: allocate.",
+      "indonesian": "Arti allocate dalam konteks pembelajaran IELTS.",
       "level": "C1",
-      "ieltsBand": "7+",
-      "example": "Smartphones have become ubiquitous in modern society, transforming how we communicate and access information.",
+      "ieltsBand": "7.0-7.5",
+      "example": "allocate is often used in formal and academic English.",
       "collocations": [
-        "ubiquitous presence",
-        "ubiquitous technology",
-        "ubiquitous phenomenon"
+        "allocates",
+        "sar",
+        "allocation",
+        "efficiently"
       ],
       "synonyms": [
-        "omnipresent",
-        "pervasive",
-        "universal",
-        "widespread"
+        "apportion"
       ]
     },
     {
-      "word": "mitigate",
-      "pronunciation": "/ˈmɪtɪɡeɪt/",
-      "partOfSpeech": "verb",
-      "definition": "to make something less severe, serious, or painful",
-      "indonesian": "meredakan, mengurangi",
-      "level": "B2",
-      "ieltsBand": "7",
-      "example": "Governments are implementing policies to mitigate the effects of climate change.",
-      "collocations": [
-        "mitigate risks",
-        "mitigate the impact",
-        "mitigate damage",
-        "mitigate losses"
-      ],
-      "synonyms": [
-        "alleviate",
-        "lessen",
-        "reduce",
-        "ease"
-      ]
-    },
-    {
-      "word": "discrepancy",
-      "pronunciation": "/dɪˈskrepənsi/",
-      "partOfSpeech": "noun",
-      "definition": "a lack of compatibility or similarity between two or more facts",
-      "indonesian": "ketidaksesuaian, perbedaan",
-      "level": "B2",
-      "ieltsBand": "7",
-      "example": "There is a significant discrepancy between the reported figures and the actual data.",
-      "collocations": [
-        "significant discrepancy",
-        "a discrepancy between",
-        "identify a discrepancy",
-        "resolve a discrepancy"
-      ],
-      "synonyms": [
-        "difference",
-        "inconsistency",
-        "disparity",
-        "variation"
-      ]
-    },
-    {
-      "word": "profound",
-      "pronunciation": "/prəˈfaʊnd/",
-      "partOfSpeech": "adjective",
-      "definition": "very great or intense; having or showing great knowledge or insight",
-      "indonesian": "mendalam, sangat besar",
-      "level": "B2",
-      "ieltsBand": "7",
-      "example": "The invention of the internet has had a profound impact on global communication.",
-      "collocations": [
-        "profound impact",
-        "profound effect",
-        "profound change",
-        "profound difference"
-      ],
-      "synonyms": [
-        "deep",
-        "great",
-        "intense",
-        "significant"
-      ]
-    },
-    {
-      "word": "ameliorate",
-      "pronunciation": "/əˈmiːliəreɪt/",
-      "partOfSpeech": "verb",
-      "definition": "to make something better",
-      "indonesian": "memperbaiki, meningkatkan",
+      "word": "enhance",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: enhance.",
+      "indonesian": "Arti enhance dalam konteks pembelajaran IELTS.",
       "level": "C1",
-      "ieltsBand": "7+",
-      "example": "New educational reforms are expected to ameliorate the quality of learning in rural areas.",
+      "ieltsBand": "7.0-7.5",
+      "example": "enhance is often used in formal and academic English.",
       "collocations": [
-        "ameliorate conditions",
-        "ameliorate the situation",
-        "ameliorate poverty",
-        "ameliorate suffering"
+        "competitiveness",
+        "capabilities",
+        "flavor",
+        "effectiveness"
       ],
       "synonyms": [
-        "improve",
-        "enhance",
-        "better",
-        "reform"
-      ]
-    },
-    {
-      "word": "paradigm",
-      "pronunciation": "/ˈpærədaɪm/",
-      "partOfSpeech": "noun",
-      "definition": "a typical example or pattern of something; a model",
-      "indonesian": "paradigma, pola pikir",
-      "level": "C1",
-      "ieltsBand": "7+",
-      "example": "The scientific community is experiencing a paradigm shift with the advent of artificial intelligence.",
-      "collocations": [
-        "paradigm shift",
-        "a new paradigm",
-        "a theoretical paradigm",
-        "a research paradigm"
-      ],
-      "synonyms": [
-        "model",
-        "pattern",
-        "framework",
-        "example"
-      ]
-    },
-    {
-      "word": "conducive",
-      "pronunciation": "/kənˈdjuːsɪv/",
-      "partOfSpeech": "adjective",
-      "definition": "making a certain situation likely or possible; helpful or beneficial",
-      "indonesian": "kondusif, mendukung",
-      "level": "B2",
-      "ieltsBand": "7",
-      "example": "A quiet and organized study environment is conducive to effective learning.",
-      "collocations": [
-        "conducive to",
-        "conducive environment",
-        "conducive atmosphere"
-      ],
-      "synonyms": [
-        "helpful",
-        "beneficial",
-        "favorable",
-        "advantageous"
-      ]
-    },
-    {
-      "word": "divergent",
-      "pronunciation": "/daɪˈvɜːrdʒənt/",
-      "partOfSpeech": "adjective",
-      "definition": "tending to be different or develop in different directions",
-      "indonesian": "berbeda, menyimpang",
-      "level": "B2",
-      "ieltsBand": "7",
-      "example": "The research produced divergent results, suggesting further investigation is needed.",
-      "collocations": [
-        "divergent views",
-        "divergent paths",
-        "divergent opinions",
-        "divergent evolution"
-      ],
-      "synonyms": [
-        "different",
-        "contrasting",
-        "dissimilar",
-        "varying"
+        "raise",
+        "heighten"
       ]
     }
   ]

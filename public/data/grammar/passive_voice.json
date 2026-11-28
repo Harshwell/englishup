@@ -1,146 +1,68 @@
 {
-  "grammarChart": {
-    "title": "Passive Voice: be + past participle",
-    "structure": "Subject + form of 'be' + past participle of main verb (+ by + agent)",
-    "tenses": [
-      {
-        "tense": "Present Simple",
-        "active": "They build houses.",
-        "passive": "Houses are built (by them)."
-      },
-      {
-        "tense": "Past Simple",
-        "active": "She wrote a letter.",
-        "passive": "A letter was written (by her)."
-      },
-      {
-        "tense": "Present Continuous",
-        "active": "They are cleaning the room.",
-        "passive": "The room is being cleaned (by them)."
-      },
-      {
-        "tense": "Past Continuous",
-        "active": "He was repairing the car.",
-        "passive": "The car was being repaired (by him)."
-      },
-      {
-        "tense": "Present Perfect",
-        "active": "They have finished the project.",
-        "passive": "The project has been finished (by them)."
-      },
-      {
-        "tense": "Past Perfect",
-        "active": "She had already sent the email.",
-        "passive": "The email had already been sent (by her)."
-      },
-      {
-        "tense": "Future Simple (will)",
-        "active": "We will send the package.",
-        "passive": "The package will be sent (by us)."
-      },
-      {
-        "tense": "Future Simple (going to)",
-        "active": "They are going to launch a new product.",
-        "passive": "A new product is going to be launched (by them)."
-      },
-      {
-        "tense": "Modal Verbs (e.g., can, could, should, must)",
-        "active": "You should complete the report.",
-        "passive": "The report should be completed (by you)."
-      }
-    ]
-  },
-  "explanation": "The passive voice is used to emphasize the action or the object of an action, rather than the person or thing performing the action (the agent). In the passive voice, the subject of the sentence is the recipient of the action. It is formed using the verb 'be' (in the appropriate tense) followed by the past participle of the main verb. The agent (the doer of the action) is often omitted or introduced by the preposition 'by'.",
+  "explanation": "Kalimat pasif adalah bentuk kalimat di mana subjek menerima tindakan, bukan melakukan tindakan. Dalam bahasa Inggris, ini dibentuk dengan menggunakan bentuk 'be' (am, is, are, was, were, been, being) diikuti oleh past participle (kata kerja bentuk ketiga) dari kata kerja utama.  Ini sering digunakan dalam penulisan akademis dan formal, termasuk dalam IELTS, untuk menekankan pada tindakan atau objek yang menerima tindakan, bukan pada pelaku tindakan.",
   "keyRules": [
-    "The object of the active sentence becomes the subject of the passive sentence.",
-    "The verb 'be' is used in the same tense as the original active verb.",
-    "The main verb is changed to its past participle form.",
-    "The agent (the doer) can be included using 'by' or omitted if it is unknown, unimportant, or obvious.",
-    "When using modal verbs, the structure is: modal + be + past participle."
-  ],
-  "azarNotes": [
-    "Think of the passive voice as shifting the focus. If you want to talk about *what happened* to something, the passive is often your best choice.",
-    "In academic writing (like IELTS essays), the passive voice is frequently used to maintain objectivity and formality. You'll see it a lot in scientific reports, news articles, and historical accounts.",
-    "Be mindful of when to use the passive. Overusing it can make your writing sound unnatural or evasive."
+    "Struktur dasar: Subject + be + past participle (+ by + agent).",
+    "Bentuk 'be' harus sesuai dengan tense kalimat.",
+    "Past participle selalu digunakan, terlepas dari tense.",
+    "Jika pelaku tindakan (agent) penting, gunakan 'by + agent'. Jika tidak, agent bisa dihilangkan.",
+    "Dalam IELTS, kalimat pasif sering digunakan untuk melaporkan temuan, menjelaskan proses, atau menyajikan informasi secara objektif."
   ],
   "examples": [
     {
-      "active": "The company launched a new software update last week.",
-      "passive": "A new software update was launched by the company last week."
+      "active": "The students completed the assignment.",
+      "passive": "The assignment was completed by the students."
     },
     {
-      "active": "Scientists are conducting research into climate change.",
-      "passive": "Research into climate change is being conducted by scientists."
+      "active": "Scientists are developing a new vaccine.",
+      "passive": "A new vaccine is being developed by scientists."
     },
     {
-      "active": "The government will implement new regulations to control pollution.",
-      "passive": "New regulations to control pollution will be implemented by the government."
+      "active": "The government will implement new policies.",
+      "passive": "New policies will be implemented by the government."
     },
     {
-      "active": "Someone stole my bicycle yesterday.",
-      "passive": "My bicycle was stolen yesterday."
-    },
-    {
-      "active": "Students must submit their assignments by Friday.",
-      "passive": "Assignments must be submitted by Friday."
+      "active": "Someone stole my wallet yesterday.",
+      "passive": "My wallet was stolen yesterday. (Agent 'someone' dihilangkan karena tidak spesifik)"
     }
   ],
   "commonMistakes": [
-    "Using the wrong form of 'be' (e.g., 'Houses is built' instead of 'Houses are built').",
-    "Forgetting to use the past participle (e.g., 'A letter was write' instead of 'A letter was written').",
-    "Including the agent unnecessarily when it's obvious or unknown.",
-    "Confusing active and passive voice, especially when the subject performs the action.",
-    "Incorrectly forming the passive with modal verbs (e.g., 'The report must submitted' instead of 'The report must be submitted')."
+    "Menggunakan 'be' yang salah atau tidak menggunakan 'be' sama sekali.",
+    "Menggunakan bentuk 'be' yang tidak sesuai dengan tense.",
+    "Menggunakan bentuk dasar kata kerja atau present participle alih-alih past participle.",
+    "Terlalu sering menggunakan kalimat pasif, yang bisa membuat tulisan terdengar kaku atau tidak langsung.",
+    "Menghilangkan 'be' saat seharusnya ada, terutama dalam kalimat yang lebih kompleks."
   ],
-  "ieltsTip": "In IELTS Writing Task 1 (Academic), the passive voice is essential for describing processes and trends objectively. For example, 'Water is heated to 80°C...' or 'The number of tourists has been steadily increasing...'. In Task 2, use it to present general truths, facts, or when the doer is less important than the action itself, contributing to a more formal and academic tone.",
+  "ieltsTip": "Gunakan kalimat pasif secara strategis dalam IELTS Writing Task 1 (melaporkan data/proses) dan Task 2 (menyajikan argumen secara objektif atau menjelaskan konsep). Hindari penggunaan yang berlebihan. Pastikan bentuk 'be' dan past participle sudah benar.",
   "quiz": [
     {
-      "question": "Choose the correct passive form: The report ______ by the manager tomorrow.",
+      "question": "Change the following sentence to passive voice: 'The chef prepared the meal.'",
       "options": [
-        "will finish",
-        "will be finished",
-        "is finished",
-        "finishes"
+        "The meal prepared the chef.",
+        "The meal was prepared by the chef.",
+        "The meal is prepared by the chef.",
+        "The meal will be prepared by the chef."
       ],
-      "answer": "will be finished"
+      "answer": "The meal was prepared by the chef."
     },
     {
-      "question": "Identify the passive sentence: A. The chef prepared a delicious meal. B. A delicious meal was prepared by the chef.",
+      "question": "Choose the correct passive form: 'The report ______ by the committee next week.'",
       "options": [
-        "A",
-        "B"
+        "will review",
+        "will be reviewed",
+        "is reviewed",
+        "was reviewed"
       ],
-      "answer": "B"
+      "answer": "will be reviewed"
     },
     {
-      "question": "Complete the sentence with the correct passive form: The bridge ______ last year.",
+      "question": "Identify the past participle in the passive sentence: 'The bridge has been repaired.'",
       "options": [
-        "was built",
-        "is built",
-        "built",
-        "is building"
+        "has",
+        "been",
+        "repaired",
+        "bridge"
       ],
-      "answer": "was built"
-    },
-    {
-      "question": "What is the passive form of 'They are building a new stadium'?",
-      "options": [
-        "A new stadium are being built.",
-        "A new stadium is built.",
-        "A new stadium is being built.",
-        "A new stadium has been built."
-      ],
-      "answer": "A new stadium is being built."
-    },
-    {
-      "question": "Choose the correct passive form: All students ______ the instructions carefully.",
-      "options": [
-        "should follow",
-        "should be followed",
-        "should be following",
-        "should have followed"
-      ],
-      "answer": "should be followed"
+      "answer": "repaired"
     }
   ]
 }
