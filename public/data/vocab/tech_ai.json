@@ -2,44 +2,176 @@
   "words": [
     {
       "word": "algorithm",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: algorithm.",
-      "indonesian": "Arti algorithm dalam konteks pembelajaran IELTS.",
+      "pronunciation": "/ˈælɡərɪðəm/",
+      "partOfSpeech": "noun",
+      "definition": "a set of rules or instructions followed in calculations or other problem-solving operations, especially by a computer.",
+      "indonesian": "algoritma",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "algorithm is often used in formal and academic English.",
+      "ieltsBand": 7,
+      "example": "The search engine uses a complex algorithm to rank websites.",
       "collocations": [
-        "algorithms",
-        "iterative",
-        "compute",
-        "recursive"
+        "complex algorithm",
+        "search algorithm",
+        "learning algorithm",
+        "optimization algorithm",
+        "proprietary algorithm"
       ],
       "synonyms": [
-        "algorithmic program",
-        "algorithmic rule"
+        "procedure",
+        "process",
+        "method",
+        "formula"
       ]
     },
     {
-      "word": "bias",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: bias.",
-      "indonesian": "Arti bias dalam konteks pembelajaran IELTS.",
-      "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "bias is often used in formal and academic English.",
+      "word": "automation",
+      "pronunciation": "/ˌɔːtəˈmeɪʃən/",
+      "partOfSpeech": "noun",
+      "definition": "the use of technology to carry out a process with minimal human assistance.",
+      "indonesian": "otomatisasi",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "Automation in factories has led to increased efficiency and reduced labor costs.",
       "collocations": [
-        "biases",
-        "estimator",
-        "biased",
-        "diode"
+        "process automation",
+        "industrial automation",
+        "home automation",
+        "degree of automation",
+        "implement automation"
       ],
       "synonyms": [
-        "oblique",
-        "prejudice",
-        "predetermine",
-        "diagonal"
+        "mechanization",
+        "robotics",
+        "self-operation"
+      ]
+    },
+    {
+      "word": "computational",
+      "pronunciation": "/ˌkɒmpjuˈteɪʃənl/",
+      "partOfSpeech": "adjective",
+      "definition": "relating to or involving the use of computers for calculation or problem-solving.",
+      "indonesian": "komputasional",
+      "level": "C1",
+      "ieltsBand": 7.5,
+      "example": "The scientist used computational modeling to predict the weather patterns.",
+      "collocations": [
+        "computational power",
+        "computational linguistics",
+        "computational fluid dynamics",
+        "computational approach",
+        "computational modeling"
+      ],
+      "synonyms": [
+        "calculating",
+        "digital",
+        "data-driven"
+      ]
+    },
+    {
+      "word": "data mining",
+      "pronunciation": "/ˈdeɪtə ˈmaɪnɪŋ/",
+      "partOfSpeech": "noun",
+      "definition": "the process of discovering patterns in large data sets.",
+      "indonesian": "penambangan data",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "Data mining is crucial for businesses to understand customer behavior.",
+      "collocations": [
+        "data mining techniques",
+        "perform data mining",
+        "data mining software",
+        "extract insights from data mining"
+      ],
+      "synonyms": [
+        "data analysis",
+        "information extraction"
+      ]
+    },
+    {
+      "word": "interface",
+      "pronunciation": "/ˈɪntəfeɪs/",
+      "partOfSpeech": "noun",
+      "definition": "a point where two systems, subjects, organizations, etc., meet and interact.",
+      "indonesian": "antarmuka",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "The user interface of the new app is very intuitive and easy to navigate.",
+      "collocations": [
+        "user interface",
+        "graphical interface",
+        "application programming interface (API)",
+        "intuitive interface",
+        "clean interface"
+      ],
+      "synonyms": [
+        "connection",
+        "link",
+        "junction",
+        "gateway"
+      ]
+    },
+    {
+      "word": "neural network",
+      "pronunciation": "/ˈnjʊərəl ˈnetwɜːk/",
+      "partOfSpeech": "noun",
+      "definition": "a system of artificial neurons in computing, inspired by the biological neural networks that constitute animal brains.",
+      "indonesian": "jaringan saraf tiruan",
+      "level": "C1",
+      "ieltsBand": 7.5,
+      "example": "Deep learning models often utilize complex neural networks to process information.",
+      "collocations": [
+        "artificial neural network",
+        "deep neural network",
+        "train a neural network",
+        "neural network architecture"
+      ],
+      "synonyms": [
+        "AI network",
+        "computational network"
+      ]
+    },
+    {
+      "word": "predictive",
+      "pronunciation": "/prɪˈdɪktɪv/",
+      "partOfSpeech": "adjective",
+      "definition": "able to say what will happen in the future.",
+      "indonesian": "prediktif",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "Predictive analytics can help businesses forecast sales trends.",
+      "collocations": [
+        "predictive analytics",
+        "predictive maintenance",
+        "predictive modeling",
+        "predictive power",
+        "predictive text"
+      ],
+      "synonyms": [
+        "forecasting",
+        "prognostic",
+        "prophetic"
+      ]
+    },
+    {
+      "word": "scalability",
+      "pronunciation": "/ˌskeɪləˈbɪləti/",
+      "partOfSpeech": "noun",
+      "definition": "the capacity of a system, network, or process to grow and handle increasing amounts of work or demand.",
+      "indonesian": "skalabilitas",
+      "level": "C1",
+      "ieltsBand": 7.5,
+      "example": "The company needs to ensure the scalability of its cloud infrastructure to accommodate future growth.",
+      "collocations": [
+        "system scalability",
+        "software scalability",
+        "network scalability",
+        "high scalability",
+        "ensure scalability"
+      ],
+      "synonyms": [
+        "expandability",
+        "flexibility",
+        "adaptability"
       ]
     }
   ]

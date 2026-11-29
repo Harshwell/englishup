@@ -1,92 +1,108 @@
 {
-  "explanation": "Present Perfect Tense dalam Bahasa Indonesia digunakan untuk membicarakan tindakan atau kejadian yang telah terjadi di masa lalu tetapi masih memiliki hubungan atau relevansi dengan masa kini. Ini bisa berarti tindakan tersebut baru saja selesai, terjadi berulang kali, atau memiliki hasil yang masih terlihat sekarang.",
+  "grammarChart": [
+    {
+      "tense": "Present Perfect",
+      "form": "Subject + have/has + Past Participle (V3)",
+      "meaning": "Connects the past to the present. It describes actions that happened at an unspecified time in the past, actions that started in the past and continue to the present, or actions that have a result in the present.",
+      "use": [
+        "Unspecified past time: 'I have visited Bali.' (When is not important.)",
+        "Experiences: 'She has never eaten sushi.' (Focus on whether something has or has not happened.)",
+        "Past actions with present results: 'He has lost his keys.' (He can't get into his house *now*.)",
+        "Actions that started in the past and continue to the present: 'We have lived here for ten years.' (We still live here.)",
+        "Recent past actions (often with 'just', 'already', 'yet'): 'They have just arrived.'"
+      ]
+    }
+  ],
+  "explanation": "The Present Perfect tense is a very useful tense in English. It's formed using the auxiliary verb 'have' or 'has' (depending on the subject) followed by the past participle of the main verb. The past participle is the third form of a verb (e.g., go - went - gone; eat - ate - eaten; play - played - played).  We use this tense to talk about events that have a connection to the present moment. This connection can be in the form of the action itself continuing, or the result of the action being relevant now.",
   "keyRules": [
-    "Bentuk positif: Subjek + have/has + Past Participle (Verb 3)",
-    "Bentuk negatif: Subjek + have/has + not + Past Participle (Verb 3)",
-    "Bentuk tanya: Have/Has + Subjek + Past Participle (Verb 3)?",
-    "Penggunaan 'have' untuk subjek I, you, we, they, dan subjek jamak.",
-    "Penggunaan 'has' untuk subjek he, she, it, dan subjek tunggal.",
-    "Past Participle adalah bentuk ketiga dari kata kerja (misalnya: go - went - gone, eat - ate - eaten, play - played - played)."
+    "Subject-verb agreement: Use 'have' with 'I', 'you', 'we', 'they', and plural nouns. Use 'has' with 'he', 'she', 'it', and singular nouns.",
+    "Past Participle: Always use the past participle (V3) of the main verb. For regular verbs, the past participle is the same as the simple past (e.g., played, worked). For irregular verbs, you need to memorize them (e.g., seen, gone, written).",
+    "Negative form: Subject + have/has + not + Past Participle (e.g., 'I have not seen that movie.')",
+    "Question form: Have/Has + Subject + Past Participle? (e.g., 'Has she finished her homework?')"
+  ],
+  "azarNotes": [
+    "The Present Perfect is often confused with the Simple Past. The key difference is the connection to the present. Simple Past refers to a completed action at a specific or implied past time (e.g., 'I visited Bali last year.' - the visit is finished and the time is specified).",
+    "Time expressions like 'for' and 'since' are common with the Present Perfect to indicate duration.",
+    "'Since' is followed by a point in time (e.g., 'since 2020', 'since Monday', 'since I was a child').",
+    "'For' is followed by a period of time (e.g., 'for five years', 'for two weeks', 'for a long time')."
   ],
   "examples": [
     {
       "sentence": "I have finished my homework.",
-      "translation": "Saya sudah menyelesaikan pekerjaan rumah saya."
+      "explanation": "The homework is done, and the result is that I am free now."
     },
     {
-      "sentence": "She has lived in Jakarta for five years.",
-      "translation": "Dia (perempuan) sudah tinggal di Jakarta selama lima tahun."
+      "sentence": "She has been to Paris twice.",
+      "explanation": "This is an experience, and the exact time of the visits is not important."
     },
     {
-      "sentence": "They have visited Bali several times.",
-      "translation": "Mereka sudah mengunjungi Bali beberapa kali."
+      "sentence": "They have lived in this city for ten years.",
+      "explanation": "The action started in the past (ten years ago) and continues to the present. They still live here."
     },
     {
-      "sentence": "He has not seen that movie yet.",
-      "translation": "Dia (laki-laki) belum menonton film itu."
+      "sentence": "Has he ever tried Indonesian food?",
+      "explanation": "Asking about an experience at an unspecified time in his life."
     },
     {
-      "sentence": "Have you ever eaten sushi?",
-      "translation": "Pernahkah kamu makan sushi?"
+      "sentence": "We haven't seen him since last week.",
+      "explanation": "The action of not seeing him started last week and continues to the present."
     }
   ],
   "commonMistakes": [
-    "Menggunakan Simple Past Tense padahal seharusnya Present Perfect, terutama ketika menekankan hasil atau relevansi dengan masa kini.",
-    "Salah menggunakan 'have' dan 'has'.",
-    "Lupa menggunakan bentuk Past Participle (Verb 3) dan malah menggunakan Verb 1 atau Verb 2.",
-    "Menambahkan 'ago' atau 'yesterday' pada kalimat Present Perfect (ini biasanya untuk Simple Past)."
+    "Using Simple Past instead of Present Perfect when the connection to the present is important. (Incorrect: 'I ate breakfast this morning.' when you mean you are still full. Correct: 'I have eaten breakfast this morning.')",
+    "Forgetting the past participle form of irregular verbs. (Incorrect: 'She has went to the store.' Correct: 'She has gone to the store.')",
+    "Incorrect use of 'for' and 'since'. (Incorrect: 'I have studied English for 2023.' Correct: 'I have studied English since 2023.')",
+    "Confusing 'have' and 'has' with plural/singular subjects. (Incorrect: 'He have a new car.' Correct: 'He has a new car.')"
   ],
-  "ieltsTip": "Dalam IELTS Writing Task 2, Present Perfect sering digunakan untuk membicarakan tren, perubahan, atau pengalaman yang relevan dengan topik esai. Perhatikan kata-kata seperti 'recently', 'lately', 'ever', 'never', 'already', 'yet', 'for', dan 'since' yang sering muncul bersamaan dengan Present Perfect.",
+  "ieltsTip": "In IELTS Writing Task 2 and Speaking, the Present Perfect is crucial for discussing trends, changes over time, and personal experiences. For example, 'The number of people using smartphones has increased significantly over the past decade.' (discussing a trend with a result in the present). In Speaking, you can use it to talk about your life experiences: 'I have traveled to several countries, which has given me a broader perspective.' Mastering the Present Perfect will allow you to express nuanced meanings and sound more natural.",
   "quiz": [
     {
-      "question": "Fill in the blank: I ______ (see) that movie before.",
+      "question": "Choose the correct form of the verb to complete the sentence:  She ______ (visit) London three times.",
       "options": [
-        "see",
-        "saw",
-        "have seen",
-        "has seen"
+        "visited",
+        "has visited",
+        "visit",
+        "visiting"
       ],
-      "answer": "have seen"
+      "answer": "has visited"
     },
     {
-      "question": "Fill in the blank: She ______ (not finish) her project yet.",
+      "question": "Choose the correct sentence:  A) I have lost my keys and I can't get in. B) I lost my keys and I can't get in.",
       "options": [
-        "not finish",
+        "A",
+        "B"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Complete the sentence with the correct preposition:  They have lived here ______ 2018.",
+      "options": [
+        "for",
+        "since",
+        "at",
+        "on"
+      ],
+      "answer": "since"
+    },
+    {
+      "question": "Choose the correct negative form:  He ______ (not finish) his report yet.",
+      "options": [
+        "hasn't finished",
         "didn't finish",
-        "has not finish",
-        "has not finished"
+        "haven't finished",
+        "not finished"
       ],
-      "answer": "has not finished"
+      "answer": "hasn't finished"
     },
     {
-      "question": "Fill in the blank: ______ they ______ (travel) to Europe?",
+      "question": "Which sentence uses the Present Perfect correctly to describe an action that started in the past and continues to the present?",
       "options": [
-        "Did, travel",
-        "Have, travelled",
-        "Has, travelled",
-        "Do, travel"
+        "I bought a new phone yesterday.",
+        "She has studied French for five years.",
+        "He ate all the cookies.",
+        "We went to the cinema last night."
       ],
-      "answer": "Have, travelled"
-    },
-    {
-      "question": "Choose the correct sentence:",
-      "options": [
-        "He go to London yesterday.",
-        "He has go to London yesterday.",
-        "He has gone to London.",
-        "He went to London."
-      ],
-      "answer": "He has gone to London."
-    },
-    {
-      "question": "Fill in the blank: We ______ (live) here since 2010.",
-      "options": [
-        "live",
-        "lived",
-        "have lived",
-        "has lived"
-      ],
-      "answer": "have lived"
+      "answer": "She has studied French for five years."
     }
   ]
 }

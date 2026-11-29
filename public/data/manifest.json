@@ -1,16 +1,13 @@
 {
-  "generatedAt": "2026-11-28T15:46:37.142Z",
-  "version": "v3",
-  "sources": [
-    "DictionaryAPI.dev",
-    "Datamuse",
-    "Gemini",
-    "local seeds"
+  "generatedAt": "2026-11-29T00:13:20.989Z",
+  "savedCount": 5,
+  "errors": [
+    "grammar:articles: invalid JSON",
+    "grammar:passive_voice: gemini: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | secondary_ai: disabled for Gemini-only MVP",
+    "reading:Climate Change and Urban Planning: gemini: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | secondary_ai: disabled for Gemini-only MVP"
   ],
-  "features": [
-    "flashcards",
-    "grammar",
-    "vocabulary",
-    "reading"
-  ]
+  "providers": {
+    "gemini": true,
+    "secondaryAi": false
+  }
 }
