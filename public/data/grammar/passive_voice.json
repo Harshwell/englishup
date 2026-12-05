@@ -1,68 +1,67 @@
 {
-  "explanation": "Kalimat pasif adalah bentuk kalimat di mana subjek menerima tindakan, bukan melakukan tindakan. Dalam bahasa Inggris, ini dibentuk dengan menggunakan bentuk 'be' (am, is, are, was, were, been, being) diikuti oleh past participle (kata kerja bentuk ketiga) dari kata kerja utama.  Ini sering digunakan dalam penulisan akademis dan formal, termasuk dalam IELTS, untuk menekankan pada tindakan atau objek yang menerima tindakan, bukan pada pelaku tindakan.",
+  "explanation": "Kalimat pasif (passive voice) adalah struktur kalimat di mana subjek menerima tindakan, bukan melakukan tindakan. Dalam bahasa Inggris, ini dibentuk dengan menggunakan bentuk 'be' (am, is, are, was, were, been, being) diikuti oleh past participle (kata kerja bentuk ketiga) dari kata kerja utama. Kalimat pasif sering digunakan ketika fokusnya adalah pada tindakan itu sendiri atau objek yang menerima tindakan, bukan pada siapa yang melakukan tindakan tersebut.",
   "keyRules": [
-    "Struktur dasar: Subject + be + past participle (+ by + agent).",
-    "Bentuk 'be' harus sesuai dengan tense kalimat.",
-    "Past participle selalu digunakan, terlepas dari tense.",
-    "Jika pelaku tindakan (agent) penting, gunakan 'by + agent'. Jika tidak, agent bisa dihilangkan.",
-    "Dalam IELTS, kalimat pasif sering digunakan untuk melaporkan temuan, menjelaskan proses, atau menyajikan informasi secara objektif."
+    "Bentuk dasar: Subjek + be + past participle",
+    "Untuk mengubah kalimat aktif menjadi pasif: Objek dari kalimat aktif menjadi subjek kalimat pasif.",
+    "Kata kerja dalam kalimat pasif selalu dalam bentuk past participle.",
+    "Kata kerja 'be' harus sesuai dengan tense kalimat asli.",
+    "Pelaku tindakan (agen) dapat ditambahkan menggunakan 'by' (opsional)."
   ],
   "examples": [
     {
-      "active": "The students completed the assignment.",
-      "passive": "The assignment was completed by the students."
+      "active": "The students wrote the essay.",
+      "passive": "The essay was written by the students."
     },
     {
-      "active": "Scientists are developing a new vaccine.",
-      "passive": "A new vaccine is being developed by scientists."
+      "active": "The chef is preparing the meal.",
+      "passive": "The meal is being prepared by the chef."
     },
     {
-      "active": "The government will implement new policies.",
-      "passive": "New policies will be implemented by the government."
+      "active": "They have built a new bridge.",
+      "passive": "A new bridge has been built by them."
     },
     {
-      "active": "Someone stole my wallet yesterday.",
-      "passive": "My wallet was stolen yesterday. (Agent 'someone' dihilangkan karena tidak spesifik)"
+      "active": "Someone stole my wallet.",
+      "passive": "My wallet was stolen."
     }
   ],
   "commonMistakes": [
-    "Menggunakan 'be' yang salah atau tidak menggunakan 'be' sama sekali.",
-    "Menggunakan bentuk 'be' yang tidak sesuai dengan tense.",
-    "Menggunakan bentuk dasar kata kerja atau present participle alih-alih past participle.",
-    "Terlalu sering menggunakan kalimat pasif, yang bisa membuat tulisan terdengar kaku atau tidak langsung.",
-    "Menghilangkan 'be' saat seharusnya ada, terutama dalam kalimat yang lebih kompleks."
+    "Menggunakan bentuk 'be' yang salah (misalnya, 'The book is readed' bukan 'The book is read').",
+    "Menggunakan 'to be' + infinitive sebagai pengganti past participle (misalnya, 'The house was built to be' bukan 'The house was built').",
+    "Melupakan kata kerja 'be' sama sekali (misalnya, 'The letter sent yesterday' bukan 'The letter was sent yesterday').",
+    "Mengubah tense secara tidak sengaja saat mengubah dari aktif ke pasif."
   ],
-  "ieltsTip": "Gunakan kalimat pasif secara strategis dalam IELTS Writing Task 1 (melaporkan data/proses) dan Task 2 (menyajikan argumen secara objektif atau menjelaskan konsep). Hindari penggunaan yang berlebihan. Pastikan bentuk 'be' dan past participle sudah benar.",
+  "ieltsTip": "Dalam IELTS Writing Task 2, kalimat pasif sering digunakan untuk memberikan kesan formal dan objektif, terutama ketika Anda ingin membahas suatu isu tanpa secara eksplisit menyebutkan siapa yang bertanggung jawab. Misalnya, 'It is believed that...' atau 'Measures have been taken to...'. Namun, jangan terlalu sering menggunakan kalimat pasif karena dapat membuat tulisan terdengar kaku dan kurang langsung. Seimbangkan penggunaannya dengan kalimat aktif.",
   "quiz": [
     {
-      "question": "Change the following sentence to passive voice: 'The chef prepared the meal.'",
+      "question": "Ubah kalimat aktif berikut menjadi pasif: 'The company launched a new product last month.'",
       "options": [
-        "The meal prepared the chef.",
-        "The meal was prepared by the chef.",
-        "The meal is prepared by the chef.",
-        "The meal will be prepared by the chef."
+        "A new product was launched by the company last month.",
+        "A new product launched by the company last month.",
+        "The company launched a new product last month.",
+        "A new product is launched by the company last month."
       ],
-      "answer": "The meal was prepared by the chef."
+      "answer": "A new product was launched by the company last month."
     },
     {
-      "question": "Choose the correct passive form: 'The report ______ by the committee next week.'",
+      "question": "Ubah kalimat aktif berikut menjadi pasif: 'The teacher is explaining the grammar rules.'",
       "options": [
-        "will review",
-        "will be reviewed",
-        "is reviewed",
-        "was reviewed"
+        "The grammar rules are explained by the teacher.",
+        "The grammar rules are being explained by the teacher.",
+        "The teacher is explained the grammar rules.",
+        "The grammar rules is being explained by the teacher."
       ],
-      "answer": "will be reviewed"
+      "answer": "The grammar rules are being explained by the teacher."
     },
     {
-      "question": "Identify the past participle in the passive sentence: 'The bridge has been repaired.'",
+      "question": "Pilih kalimat pasif yang benar: 'The cake ______ by my sister.'",
       "options": [
-        "has",
-        "been",
-        "repaired",
-        "bridge"
+        "baked",
+        "is baked",
+        "was baked",
+        "is baking"
       ],
-      "answer": "repaired"
+      "answer": "was baked"
     }
   ]
 }

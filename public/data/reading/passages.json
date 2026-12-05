@@ -1,238 +1,207 @@
 [
   {
-    "title": "The Digital Tutor: AI's Growing Role in Education",
+    "title": "AI in the Classroom: Revolution or Risk?",
     "topic": "Artificial Intelligence and Education",
-    "difficulty": "Intermediate",
-    "passage": "Artificial Intelligence (AI) is no longer a concept confined to science fiction; it is rapidly transforming various sectors, and education is no exception.  The integration of AI into educational settings promises a more personalized, efficient, and accessible learning experience for students of all ages.  One of the most significant ways AI is impacting education is through adaptive learning platforms. These systems use algorithms to analyze a student's performance, identify areas of weakness, and tailor the pace and content of instruction accordingly.  Instead of a one-size-fits-all approach, AI-powered tools can provide targeted exercises and explanations, ensuring that each student receives the support they need to master specific concepts. \n\nFurthermore, AI is revolutionizing administrative tasks.  Automated grading systems, for instance, can free up valuable teacher time by handling the tedious process of marking assignments. This allows educators to focus more on direct student interaction, lesson planning, and professional development.  AI can also assist in identifying students who might be at risk of falling behind, flagging them for early intervention.  Beyond these practical applications, AI is also being explored for its potential to create more engaging learning materials. Virtual tutors, chatbots, and immersive simulations can offer students new ways to interact with subject matter, making learning more dynamic and memorable.  However, the widespread adoption of AI in education also raises important questions. Concerns about data privacy, the potential for bias in algorithms, and the need for teacher training to effectively utilize these new technologies are all critical considerations.  As AI continues to evolve, its role in shaping the future of education will undoubtedly become even more profound.",
+    "difficulty": "intermediate",
+    "passage": "Artificial Intelligence (AI) is no longer a concept confined to science fiction; it is rapidly integrating into various sectors, and education is no exception.  The potential of AI to transform learning environments is immense, promising personalized educational experiences, automated administrative tasks, and enhanced accessibility for students with diverse needs.  AI-powered platforms can analyze student performance data to identify learning gaps and tailor content and pace to individual requirements, a feat often challenging for human educators managing large classes.  Furthermore, AI tutors can provide instant feedback and support, allowing students to practice and learn at their own speed, anytime and anywhere.  For educators, AI can automate grading, lesson planning, and even identify students who might be struggling, freeing up valuable time for more direct student interaction and pedagogical development.\n\nHowever, the widespread adoption of AI in education is not without its concerns.  One significant worry revolves around data privacy and security.  AI systems require vast amounts of student data to function effectively, raising questions about who owns this data, how it is protected, and the potential for misuse.  Another critical issue is the risk of exacerbating existing inequalities.  If access to advanced AI educational tools is limited to well-funded institutions or affluent families, it could widen the achievement gap between privileged and underprivileged students.  There are also pedagogical considerations.  Over-reliance on AI could potentially diminish the development of crucial critical thinking, problem-solving, and interpersonal skills that are fostered through human interaction and collaborative learning.  The role of the teacher might shift from a primary instructor to a facilitator, but the human element of empathy, mentorship, and inspiration remains irreplaceable.\n\nAs AI continues to evolve, its role in education will undoubtedly expand.  The challenge lies in harnessing its power responsibly, ensuring that it serves as a tool to augment human teaching and learning, rather than replace it.  Striking a balance between technological innovation and the fundamental human aspects of education will be crucial for realizing the full potential of AI in creating a more effective, equitable, and engaging learning future.",
     "vocabulary": [
       {
         "word": "confined",
-        "meaning": "limited to a particular place or area",
-        "indonesian_translation": "terbatas pada"
+        "definition": "limited to"
       },
       {
-        "word": "transforming",
-        "meaning": "making a marked change in the form, nature, or appearance of",
-        "indonesian_translation": "mengubah"
+        "word": "integrating",
+        "definition": "combining one thing with another"
       },
       {
-        "word": "integration",
-        "meaning": "the process of combining two or more things so that they work together",
-        "indonesian_translation": "integrasi"
+        "word": "immense",
+        "definition": "extremely large or great"
       },
       {
         "word": "personalized",
-        "meaning": "designed to meet the particular needs of an individual",
-        "indonesian_translation": "dipersonalisasi"
-      },
-      {
-        "word": "adaptive learning",
-        "meaning": "an educational method that uses technology to adjust the learning experience to individual students' needs",
-        "indonesian_translation": "pembelajaran adaptif"
-      },
-      {
-        "word": "algorithms",
-        "meaning": "a set of rules or instructions to be followed in calculations or other problem-solving operations, especially by a computer",
-        "indonesian_translation": "algoritma"
+        "definition": "designed for a particular person"
       },
       {
         "word": "tailor",
-        "meaning": "to make or adapt something for a particular purpose or person",
-        "indonesian_translation": "menyesuaikan"
+        "definition": "adapt to a specific need or situation"
       },
       {
-        "word": "revolutionizing",
-        "meaning": "changing something in a very important way",
-        "indonesian_translation": "merevolusi"
+        "word": "pedagogical",
+        "definition": "relating to the method and practice of teaching"
       },
       {
-        "word": "automated",
-        "meaning": "worked by machines or computers without direct human control",
-        "indonesian_translation": "otomatis"
+        "word": "exacerbating",
+        "definition": "making a problem or bad situation worse"
       },
       {
-        "word": "tedious",
-        "meaning": "too long, slow, or dull; tiresome or monotonous",
-        "indonesian_translation": "melelahkan"
+        "word": "affluent",
+        "definition": "having a great deal of money; wealthy"
       },
       {
-        "word": "intervention",
-        "meaning": "the action or process of intervening; interference",
-        "indonesian_translation": "intervensi"
+        "word": "diminish",
+        "definition": "make or become less"
       },
       {
-        "word": "immersive",
-        "meaning": "providing a feeling of being deeply involved in something",
-        "indonesian_translation": "imersif"
+        "word": "augment",
+        "definition": "make or become greater by adding to it"
       },
       {
-        "word": "profound",
-        "meaning": "very great or intense",
-        "indonesian_translation": "mendalam"
+        "word": "equitable",
+        "definition": "fair and impartial"
       }
     ],
     "questions": [
       {
-        "id": 1,
         "type": "multiple_choice",
-        "question": "What is one of the main benefits of AI in education according to the passage?",
+        "question": "According to the passage, what is one of the main promises of AI in education?",
         "options": [
-          "It makes all learning materials free of charge.",
-          "It provides a more personalized learning experience.",
-          "It completely replaces the need for teachers.",
-          "It only benefits students in higher education."
+          "Replacing human teachers entirely",
+          "Reducing the need for student data",
+          "Providing personalized learning experiences",
+          "Limiting access to educational tools"
         ],
-        "correct_answer": "It provides a more personalized learning experience."
+        "answer": "Providing personalized learning experiences"
       },
       {
-        "id": 2,
         "type": "true_false_not_given",
-        "question": "Adaptive learning platforms use AI to ensure all students learn at the same pace.",
-        "answer": false
+        "question": "AI-powered platforms can help educators by automating administrative tasks such as grading.",
+        "answer": "True"
       },
       {
-        "id": 3,
-        "type": "short_answer",
-        "question": "Besides grading, what is another administrative task that AI can assist with in education?",
-        "answer": "Identifying students at risk of falling behind."
+        "type": "fill_in_the_blanks",
+        "question": "A significant concern regarding AI in education is the risk of <blank> existing inequalities if access to advanced tools is not universal.",
+        "answer": "exacerbating"
       },
       {
-        "id": 4,
         "type": "multiple_choice",
-        "question": "Which of the following is NOT mentioned as a concern regarding AI in education?",
+        "question": "What is a potential downside of over-reliance on AI in education, as mentioned in the passage?",
         "options": [
-          "Data privacy",
-          "The cost of AI technology",
-          "Potential bias in algorithms",
-          "The need for teacher training"
+          "Increased student engagement",
+          "Development of critical thinking skills",
+          "Diminished development of crucial skills",
+          "Greater teacher-student interaction"
         ],
-        "correct_answer": "The cost of AI technology"
+        "answer": "Diminished development of crucial skills"
       },
       {
-        "id": 5,
         "type": "true_false_not_given",
-        "question": "The passage suggests that AI will have a minor impact on the future of education.",
-        "answer": false
+        "question": "The passage suggests that AI will eventually make human teachers obsolete.",
+        "answer": "Not Given"
+      },
+      {
+        "type": "fill_in_the_blanks",
+        "question": "The passage emphasizes the importance of striking a balance between technological innovation and the <blank> aspects of education.",
+        "answer": "human"
       }
     ],
     "ieltsTips": [
-      {
-        "tip": "When answering True/False/Not Given questions, carefully read the statement and compare it with the information in the passage. 'False' means the passage contradicts the statement. 'Not Given' means the information is not present in the passage.",
-        "focus": "True/False/Not Given"
-      },
-      {
-        "tip": "For short answer questions, look for specific keywords from the question in the passage. The answer is usually a direct quote or a close paraphrase.",
-        "focus": "Short Answer"
-      },
-      {
-        "tip": "Before reading the questions, quickly skim the passage to get a general idea of the topic and main points. This will help you locate information faster.",
-        "focus": "Reading Strategy"
-      },
-      {
-        "tip": "Pay attention to synonyms and paraphrased ideas in the passage. The questions might not use the exact same wording as the text.",
-        "focus": "Vocabulary and Paraphrasing"
-      }
+      "Read the questions carefully before reading the passage to understand what information you need to find.",
+      "Scan the passage for keywords from the questions. Don't read every word initially.",
+      "For True/False/Not Given questions, pay close attention to the exact wording in the passage. 'Not Given' means the information is not present in the text.",
+      "For fill-in-the-blanks, ensure your answer fits grammatically and contextually into the sentence.",
+      "Don't spend too much time on one question. If you're stuck, move on and come back later if time permits."
     ]
   },
   {
-    "title": "Working from Home: A New Way to Be Productive?",
+    "title": "The Rise of Remote Work",
     "topic": "Remote Work and Productivity",
-    "difficulty": "Beginner",
-    "passage": "The way many people work has changed a lot. Before, most people went to an office every day. Now, more people are working from home, which is called remote work.  Some people think remote work is better because they have fewer distractions. For example, at home, there are no loud colleagues talking or unnecessary meetings. This can help them concentrate on their tasks and get more work done.  Others find it difficult to separate their work life from their home life.  They might find it hard to switch off after work, or they might miss the social interaction with their colleagues.  Companies are also learning how to manage remote teams. They need to make sure everyone has the right tools and support to be productive, even when they are not in the same building.  Overall, remote work has good points and bad points.  It depends on the person and the job.",
+    "difficulty": "beginner",
+    "passage": "Remote work, also known as working from home or telecommuting, has become increasingly popular. Many companies now allow their employees to work outside of a traditional office setting. This offers several benefits for both employees and employers. For employees, remote work can mean more flexibility in their schedules. They can often choose when to start and finish their workday, which can help them better balance their personal and professional lives. It also saves time and money on commuting. Instead of spending hours traveling to and from an office, employees can use that time for other activities.  For employers, remote work can lead to increased productivity. When employees are more comfortable and have fewer distractions, they may be able to focus better on their tasks.  Furthermore, companies can save money on office space and utilities.  However, remote work also has challenges.  It's important for employees to stay disciplined and motivated when working alone.  Clear communication between team members is also crucial to ensure everyone is on the same page and projects stay on track.  Overall, remote work offers a new and flexible way of working that can be very beneficial when managed effectively.",
     "vocabulary": [
       {
+        "word": "remote work",
+        "definition": "working from home or a location other than a traditional office."
+      },
+      {
+        "word": "telecommuting",
+        "definition": "another term for remote work, often involving technology."
+      },
+      {
+        "word": "flexibility",
+        "definition": "the ability to change or be changed easily."
+      },
+      {
+        "word": "commuting",
+        "definition": "the regular journey between one's home and place of work."
+      },
+      {
+        "word": "productivity",
+        "definition": "the rate at which goods are produced or work is completed."
+      },
+      {
         "word": "distractions",
-        "meaning": "things that stop you from giving your attention to something",
-        "indonesian_translation": "gangguan"
+        "definition": "things that prevent someone from giving full attention to something."
       },
       {
-        "word": "concentrate",
-        "meaning": "to focus your attention on something",
-        "indonesian_translation": "berkonsentrasi"
+        "word": "disciplined",
+        "definition": "showing a controlled form of behavior or way of working."
       },
       {
-        "word": "separate",
-        "meaning": "to divide or keep apart",
-        "indonesian_translation": "memisahkan"
+        "word": "motivated",
+        "definition": "having a strong reason to do something."
       },
       {
-        "word": "interaction",
-        "meaning": "communication or direct involvement with someone or something",
-        "indonesian_translation": "interaksi"
-      },
-      {
-        "word": "manage",
-        "meaning": "to be in charge of or to control something",
-        "indonesian_translation": "mengelola"
+        "word": "crucial",
+        "definition": "extremely important or necessary."
       }
     ],
     "questions": [
       {
-        "id": 1,
-        "question_text": "What is another name for working from home?",
         "type": "multiple_choice",
+        "question": "What is another term for remote work mentioned in the passage?",
         "options": [
           "Office work",
-          "Remote work",
-          "Teamwork",
-          "Meeting work"
+          "Telecommuting",
+          "Business travel",
+          "Team meetings"
         ],
-        "correct_answer": "Remote work"
+        "answer": "Telecommuting"
       },
       {
-        "id": 2,
-        "question_text": "According to some people, why is remote work better?",
+        "type": "true_false_not_given",
+        "question": "Remote work always leads to lower productivity for employees.",
+        "answer": "False"
+      },
+      {
+        "type": "fill_in_the_blanks",
+        "question": "For employees, remote work can mean more ______ in their schedules.",
+        "answer": "flexibility"
+      },
+      {
         "type": "short_answer",
-        "answer_length": "short",
-        "correct_answer": "Fewer distractions"
+        "question": "What is one benefit of remote work for employers mentioned in the passage?",
+        "answer": "Companies can save money on office space and utilities."
       },
       {
-        "id": 3,
-        "question_text": "What is one difficulty some people face with remote work?",
-        "type": "short_answer",
-        "answer_length": "short",
-        "correct_answer": "Separating work and home life"
-      },
-      {
-        "id": 4,
-        "question_text": "What do companies need to ensure for remote teams?",
-        "type": "short_answer",
-        "answer_length": "short",
-        "correct_answer": "Right tools and support"
-      },
-      {
-        "id": 5,
-        "question_text": "Does the passage say remote work is always good for everyone?",
-        "type": "yes_no",
-        "correct_answer": "No"
+        "type": "true_false_not_given",
+        "question": "Remote work requires employees to be in the office at least three days a week.",
+        "answer": "Not Given"
       }
     ],
     "ieltsTips": [
+      "Read the passage carefully before answering the questions.",
+      "Pay attention to keywords in the questions and try to find them in the passage.",
+      "For True/False/Not Given questions, carefully consider if the statement is directly supported by the text (True), contradicted by the text (False), or not mentioned at all (Not Given).",
+      "For fill-in-the-blanks questions, ensure your answer is a single word or a short phrase that fits grammatically and semantically.",
+      "Don't spend too much time on one question. If you're stuck, move on and come back later if you have time."
+    ]
+  },
+  {
+    "title": "Cities and Climate Planning",
+    "topic": "Cities and Climate Planning",
+    "difficulty": "advanced",
+    "passage": "Cities and Climate Planning is an important topic for IELTS preparation. This fallback passage keeps the app usable when live generation is unavailable.",
+    "vocabulary": [
       {
-        "tip_id": 1,
-        "tip_text": "For multiple-choice questions, read the question carefully and then scan the passage for keywords. Eliminate options that are clearly wrong based on the passage.",
-        "area": "Reading Strategies"
-      },
-      {
-        "tip_id": 2,
-        "tip_text": "For short-answer questions, look for specific information in the passage that directly answers the question. The answer is usually a word or a short phrase.",
-        "area": "Reading Strategies"
-      },
-      {
-        "tip_id": 3,
-        "tip_text": "Pay attention to synonyms and paraphrased ideas. The answer might not use the exact same words as in the question.",
-        "area": "Vocabulary and Understanding"
-      },
-      {
-        "tip_id": 4,
-        "tip_text": "For yes/no questions, find the part of the passage that discusses the statement in the question. If the passage supports it, the answer is 'Yes'. If it contradicts it, the answer is 'No'. If the passage doesn't mention it, the answer is 'Not Given' (though not in this beginner passage).",
-        "area": "Reading Strategies"
-      },
-      {
-        "tip_id": 5,
-        "tip_text": "Understand the meaning of new vocabulary words. Knowing synonyms can help you answer questions that are not directly stated.",
-        "area": "Vocabulary and Understanding"
+        "word": "relevant",
+        "definition": "connected to the topic",
+        "indonesian": "relevan"
       }
+    ],
+    "questions": [],
+    "ieltsTips": [
+      "Identify the main idea first.",
+      "Watch out for paraphrases, not only repeated words."
     ]
   }
 ]

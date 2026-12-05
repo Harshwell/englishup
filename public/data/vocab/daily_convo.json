@@ -1,179 +1,47 @@
 {
   "words": [
     {
-      "word": "hassle",
-      "pronunciation": "/ˈhæs.əl/",
-      "partOfSpeech": "noun/verb",
-      "definition": "A situation causing trouble or difficulty; to bother or annoy someone.",
-      "indonesian": "keributan, kerumitan; merepotkan",
+      "word": "reliable",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: reliable.",
+      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "Dealing with all the paperwork was a real hassle. Don't hassle me about it!",
+      "ieltsBand": "6.5-7.0",
+      "example": "reliable is often used in formal and academic English.",
       "collocations": [
-        "a lot of hassle",
-        "avoid the hassle",
-        "cause hassle",
-        "hassle someone about something"
+        "indicator",
+        "unreliable",
+        "reliability",
+        "sources"
       ],
       "synonyms": [
-        "trouble",
-        "inconvenience",
-        "bother",
-        "annoyance",
-        "irritation",
-        "nuisance"
+        "authentic",
+        "certain",
+        "dependable",
+        "faithful"
       ]
     },
     {
-      "word": "catch up",
-      "pronunciation": "/kætʃ ʌp/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To reach someone or something by going faster than them; to talk to someone you have not seen for some time.",
-      "indonesian": "menyusul; bertemu dan bercakap-cakap (setelah lama tidak bertemu)",
+      "word": "straightforward",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: straightforward.",
+      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "I'm running late, but I'll catch up with you later. It was great to catch up with old friends.",
+      "ieltsBand": "6.5-7.0",
+      "example": "straightforward is often used in formal and academic English.",
       "collocations": [
-        "catch up on work",
-        "catch up with friends",
-        "catch up on sleep",
-        "catch up to someone"
+        "calculation",
+        "honest",
+        "manner",
+        "algorithm"
       ],
       "synonyms": [
-        "overtake",
-        "reach",
-        "reunite",
-        "reconnect"
-      ]
-    },
-    {
-      "word": "figure out",
-      "pronunciation": "/ˈfɪɡ.jər aʊt/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To understand or solve something.",
-      "indonesian": "memecahkan, mengerti",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "I can't figure out how to assemble this furniture. We need to figure out a solution.",
-      "collocations": [
-        "figure out a problem",
-        "figure out a way",
-        "figure out the meaning",
-        "figure out someone's intentions"
-      ],
-      "synonyms": [
-        "solve",
-        "understand",
-        "comprehend",
-        "decipher",
-        "work out"
-      ]
-    },
-    {
-      "word": "hang out",
-      "pronunciation": "/hæŋ aʊt/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To spend time relaxing or socializing with someone.",
-      "indonesian": "nongkrong, menghabiskan waktu bersama",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "We usually hang out at the park on weekends. I'm just hanging out at home tonight.",
-      "collocations": [
-        "hang out with friends",
-        "hang out together",
-        "hang out at a place"
-      ],
-      "synonyms": [
-        "socialize",
-        "spend time",
-        "mingle",
-        "associate"
-      ]
-    },
-    {
-      "word": "put off",
-      "pronunciation": "/pʊt ɒf/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To postpone or delay something; to make someone dislike something or someone.",
-      "indonesian": "menunda; membuat tidak suka",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "They had to put off the meeting until next week. His rude behavior put me off him immediately.",
-      "collocations": [
-        "put off a decision",
-        "put off an event",
-        "put someone off doing something",
-        "put someone off a food/idea"
-      ],
-      "synonyms": [
-        "postpone",
-        "delay",
-        "defer",
-        "discourage",
-        "dishearten"
-      ]
-    },
-    {
-      "word": "get along",
-      "pronunciation": "/ɡet əˈlɒŋ/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To have a friendly relationship with someone.",
-      "indonesian": "bergaul baik, akur",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "Do you get along with your colleagues? My brother and I get along really well.",
-      "collocations": [
-        "get along with someone",
-        "get along well",
-        "get along poorly"
-      ],
-      "synonyms": [
-        "be friendly with",
-        "be on good terms with",
-        "harmonize"
-      ]
-    },
-    {
-      "word": "look forward to",
-      "pronunciation": "/lʊk ˈfɔː.wəd tuː/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To feel happy and excited about something that is going to happen.",
-      "indonesian": "menanti-nantikan, berharap",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "I'm really looking forward to my vacation. We look forward to hearing from you.",
-      "collocations": [
-        "look forward to an event",
-        "look forward to meeting someone",
-        "look forward to the future"
-      ],
-      "synonyms": [
-        "anticipate",
-        "await",
-        "expect eagerly"
-      ]
-    },
-    {
-      "word": "come up with",
-      "pronunciation": "/kʌm ʌp wɪð/",
-      "partOfSpeech": "phrasal verb",
-      "definition": "To think of or produce a plan, idea, or solution.",
-      "indonesian": "memikirkan, menemukan (ide, solusi)",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "She came up with a brilliant idea for the project. We need to come up with a strategy.",
-      "collocations": [
-        "come up with an idea",
-        "come up with a plan",
-        "come up with a solution",
-        "come up with a name"
-      ],
-      "synonyms": [
-        "devise",
-        "invent",
-        "create",
-        "generate",
-        "conceive"
+        "aboveboard",
+        "direct",
+        "square",
+        "straight"
       ]
     }
   ]
