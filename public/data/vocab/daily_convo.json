@@ -1,47 +1,167 @@
 {
   "words": [
     {
-      "word": "reliable",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: reliable.",
-      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
+      "word": "hassle",
+      "pronunciation": "/ˈhæsəl/",
+      "partOfSpeech": "noun",
+      "definition": "Annoyance or trouble.",
+      "indonesian": "kerumitan, kerepotan",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "reliable is often used in formal and academic English.",
+      "ieltsBand": "6.5-7.5",
+      "example": "Finding a parking spot in the city center can be a real hassle.",
       "collocations": [
-        "indicator",
-        "unreliable",
-        "reliability",
-        "sources"
+        "a lot of hassle",
+        "avoid the hassle",
+        "minor hassle",
+        "daily hassle"
       ],
       "synonyms": [
-        "authentic",
-        "certain",
-        "dependable",
-        "faithful"
+        "trouble",
+        "inconvenience",
+        "difficulty",
+        "annoyance"
       ]
     },
     {
-      "word": "straightforward",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: straightforward.",
-      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
+      "word": "vibe",
+      "pronunciation": "/vaɪb/",
+      "partOfSpeech": "noun",
+      "definition": "The atmosphere or feeling that a place, person, or situation has.",
+      "indonesian": "suasana, aura",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "straightforward is often used in formal and academic English.",
+      "ieltsBand": "6.0-7.0",
+      "example": "This cafe has a really relaxed vibe, perfect for studying.",
       "collocations": [
-        "calculation",
-        "honest",
-        "manner",
-        "algorithm"
+        "good vibe",
+        "bad vibe",
+        "positive vibe",
+        "chill vibe"
       ],
       "synonyms": [
-        "aboveboard",
-        "direct",
-        "square",
-        "straight"
+        "atmosphere",
+        "mood",
+        "feeling",
+        "aura"
+      ]
+    },
+    {
+      "word": "catch up",
+      "pronunciation": "/kætʃ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To talk to someone you have not seen for some time and find out what they have been doing.",
+      "indonesian": "bertemu untuk mengobrol, bertukar kabar",
+      "level": "B2",
+      "ieltsBand": "6.0-7.0",
+      "example": "Let's meet for coffee next week to catch up on everything.",
+      "collocations": [
+        "catch up with someone",
+        "catch up on news",
+        "catch up on work"
+      ],
+      "synonyms": [
+        "reunite",
+        "reconnect",
+        "get together"
+      ]
+    },
+    {
+      "word": "figure out",
+      "pronunciation": "/ˈfɪɡ.jər aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To understand or solve something.",
+      "indonesian": "memecahkan, mencari tahu",
+      "level": "B2",
+      "ieltsBand": "6.0-7.0",
+      "example": "I can't figure out why the computer isn't working.",
+      "collocations": [
+        "figure out a problem",
+        "figure out a solution",
+        "figure out how to do something"
+      ],
+      "synonyms": [
+        "solve",
+        "understand",
+        "resolve",
+        "decipher"
+      ]
+    },
+    {
+      "word": "hang out",
+      "pronunciation": "/hæŋ aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To spend time relaxing or socializing.",
+      "indonesian": "nongkrong, menghabiskan waktu",
+      "level": "B2",
+      "ieltsBand": "6.0-7.0",
+      "example": "We usually hang out at the park on weekends.",
+      "collocations": [
+        "hang out with friends",
+        "hang out at a place"
+      ],
+      "synonyms": [
+        "socialize",
+        "spend time",
+        "relax",
+        "mingle"
+      ]
+    },
+    {
+      "word": "on the go",
+      "pronunciation": "/ɒn ðə ɡəʊ/",
+      "partOfSpeech": "idiom",
+      "definition": "Very busy and active.",
+      "indonesian": "sibuk sekali, terus bergerak",
+      "level": "C1",
+      "ieltsBand": "7.0-8.0",
+      "example": "With two jobs and a family, she's always on the go.",
+      "collocations": [
+        "always on the go",
+        "life on the go"
+      ],
+      "synonyms": [
+        "busy",
+        "active",
+        "dynamic",
+        "energetic"
+      ]
+    },
+    {
+      "word": "get along",
+      "pronunciation": "/ɡɛt əˈlɒŋ/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To have a friendly relationship with someone.",
+      "indonesian": "bergaul baik, akur",
+      "level": "B2",
+      "ieltsBand": "6.0-7.0",
+      "example": "I'm glad that my new roommate and I get along well.",
+      "collocations": [
+        "get along with someone",
+        "get along with each other"
+      ],
+      "synonyms": [
+        "be compatible",
+        "be on good terms",
+        "harmonize"
+      ]
+    },
+    {
+      "word": "come across",
+      "pronunciation": "/kʌm əˈkrɒs/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To find or meet someone or something by chance.",
+      "indonesian": "menemukan secara tidak sengaja",
+      "level": "B2",
+      "ieltsBand": "6.0-7.0",
+      "example": "I came across an old photo album while cleaning out the attic.",
+      "collocations": [
+        "come across something",
+        "come across someone"
+      ],
+      "synonyms": [
+        "find",
+        "discover",
+        "encounter",
+        "stumble upon"
       ]
     }
   ]
