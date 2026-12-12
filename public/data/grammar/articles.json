@@ -1,100 +1,25 @@
 {
-  "explanation": "Artikel adalah kata-kata yang mendahului kata benda untuk menunjukkan apakah kata benda tersebut spesifik atau tidak spesifik. Dalam Bahasa Inggris, ada tiga artikel utama: 'a', 'an', dan 'the'. Selain itu, ada juga penggunaan 'zero article' (tidak menggunakan artikel) dalam kondisi tertentu.",
-  "keyRules": {
-    "a": "Digunakan sebelum kata benda tunggal yang dapat dihitung (countable noun) dan dimulai dengan bunyi konsonan. Contoh: a book, a car, a university (bunyi 'y' seperti konsonan).",
-    "an": "Digunakan sebelum kata benda tunggal yang dapat dihitung (countable noun) dan dimulai dengan bunyi vokal. Contoh: an apple, an hour (huruf 'h' tidak dibaca), an umbrella.",
-    "the": "Digunakan untuk merujuk pada kata benda yang spesifik, unik, atau sudah disebutkan sebelumnya. Bisa untuk kata benda tunggal atau jamak, dapat dihitung atau tidak dapat dihitung. Contoh: the sun, the book I lent you, the students in this class.",
-    "zeroArticle": "Tidak menggunakan artikel sebelum: \n- Kata benda jamak umum (general plural nouns): Children like playing. \n- Kata benda tunggal yang tidak dapat dihitung (uncountable nouns) secara umum: Water is essential for life. \n- Nama orang, kota, negara (kecuali jika ada keterangan tambahan): John lives in London. \n- Bahasa, mata pelajaran, hari, bulan, hari libur: I study English. \n- Nama makanan, olahraga, permainan: I like pizza. \n- Nama gunung, danau, benua (tunggal): Mount Everest, Lake Toba, Asia."
-  },
+  "explanation": "Articles penting untuk akurasi IELTS. Fokuskan ke bentuk, makna, dan konteks penggunaan.",
+  "keyRules": [
+    "Pahami pola dasar.",
+    "Perhatikan konteks.",
+    "Hindari terjemahan mentah.",
+    "Gunakan dalam writing dan speaking."
+  ],
   "examples": [
     {
-      "type": "a",
-      "english": "I need a pen.",
-      "indonesian": "Saya butuh sebuah pena."
-    },
-    {
-      "type": "an",
-      "english": "She is an honest person.",
-      "indonesian": "Dia adalah orang yang jujur."
-    },
-    {
-      "type": "the",
-      "english": "The cat is sleeping on the mat.",
-      "indonesian": "Kucing itu sedang tidur di atas tikar."
-    },
-    {
-      "type": "the",
-      "english": "I saw a movie yesterday. The movie was very good.",
-      "indonesian": "Saya menonton film kemarin. Film itu sangat bagus."
-    },
-    {
-      "type": "zeroArticle",
-      "english": "Books are a good source of information.",
-      "indonesian": "Buku adalah sumber informasi yang baik."
-    },
-    {
-      "type": "zeroArticle",
-      "english": "Honesty is the best policy.",
-      "indonesian": "Kejujuran adalah kebijakan terbaik."
-    },
-    {
-      "type": "zeroArticle",
-      "english": "He plays soccer every weekend.",
-      "indonesian": "Dia bermain sepak bola setiap akhir pekan."
+      "sentence": "Articles appears in IELTS tasks.",
+      "note": "Use the structure accurately.",
+      "indonesian": "Articles muncul dalam tugas IELTS."
     }
   ],
   "commonMistakes": [
-    "Menggunakan 'a' atau 'an' untuk kata benda jamak atau yang tidak dapat dihitung.",
-    "Menggunakan 'the' untuk kata benda umum yang tidak spesifik.",
-    "Lupa menggunakan 'the' untuk hal yang unik atau sudah disebutkan sebelumnya.",
-    "Salah menentukan bunyi awal (vokal atau konsonan) untuk 'a' dan 'an', terutama dengan huruf 'h' yang tidak dibaca atau huruf 'u' yang berbunyi 'y'."
-  ],
-  "ieltsTip": "Dalam IELTS Writing dan Speaking, penggunaan artikel yang tepat menunjukkan penguasaan tata bahasa Anda. Perhatikan konteks kalimat untuk menentukan apakah kata benda bersifat spesifik ('the') atau umum ('a', 'an', atau zero article). Latihan membaca teks berbahasa Inggris dan mengamati penggunaan artikelnya akan sangat membantu.",
-  "quiz": [
     {
-      "question": "Fill in the blanks with 'a', 'an', 'the', or 'X' (for zero article).",
-      "options": [
-        {
-          "english": "She bought ___ new car.",
-          "answer": "a"
-        },
-        {
-          "english": "I want to drink ___ water.",
-          "answer": "X"
-        },
-        {
-          "english": "___ Eiffel Tower is in Paris.",
-          "answer": "The"
-        },
-        {
-          "english": "He is ___ excellent student.",
-          "answer": "an"
-        },
-        {
-          "english": "___ dogs are loyal animals.",
-          "answer": "X"
-        },
-        {
-          "english": "Can you pass me ___ salt, please?",
-          "answer": "the"
-        },
-        {
-          "english": "We are going to ___ holiday next month.",
-          "answer": "a"
-        },
-        {
-          "english": "___ English language can be challenging.",
-          "answer": "X"
-        },
-        {
-          "english": "He has ___ umbrella with him.",
-          "answer": "an"
-        },
-        {
-          "english": "___ moon is bright tonight.",
-          "answer": "The"
-        }
-      ]
+      "wrong": "Learner guesses the form.",
+      "right": "Learner checks the structure first.",
+      "why": "Kesalahan biasanya muncul karena menebak bentuk tanpa cek pola."
     }
-  ]
+  ],
+  "ieltsTip": "Articles memengaruhi grammatical accuracy dan range.",
+  "quiz": []
 }

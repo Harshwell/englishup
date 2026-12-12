@@ -1,120 +1,25 @@
 {
-  "grammarChart": [
-    {
-      "tense": "Present Perfect",
-      "form": "Subject + have/has + Past Participle (V3)",
-      "meaning": "Connects the past to the present; describes actions that started in the past and continue to the present, or actions that happened in the past with a result in the present.",
-      "use": [
-        "Unfinished actions (with for/since)",
-        "Finished actions with present relevance",
-        "Life experiences",
-        "Recent events (often with just)",
-        "Actions that happened at an unspecified time in the past"
-      ]
-    }
-  ],
-  "explanation": "The Present Perfect tense is a crucial tense in English that links past events to the present moment. It's formed using the auxiliary verbs 'have' or 'has' (depending on the subject) followed by the past participle of the main verb (the third form of the verb, often ending in -ed for regular verbs, or an irregular form for irregular verbs).  We use it to talk about experiences, actions that have a connection to now, or things that started in the past and are still ongoing.",
+  "explanation": "Present Perfect penting untuk akurasi IELTS. Fokuskan ke bentuk, makna, dan konteks penggunaan.",
   "keyRules": [
-    {
-      "rule": "Formation",
-      "details": "Subject + have/has + Past Participle (V3). Use 'have' with I, you, we, they. Use 'has' with he, she, it."
-    },
-    {
-      "rule": "Negative Form",
-      "details": "Subject + have/has + not + Past Participle (V3). (e.g., 'I haven't seen that movie.')"
-    },
-    {
-      "rule": "Question Form",
-      "details": "Have/Has + Subject + Past Participle (V3)? (e.g., 'Has she finished her homework?')"
-    },
-    {
-      "rule": "Use with 'for' and 'since'",
-      "details": "'For' indicates a duration of time (e.g., for two years). 'Since' indicates a starting point in time (e.g., since 2020)."
-    },
-    {
-      "rule": "Use with 'just', 'already', 'yet'",
-      "details": "'Just' (very recently), 'already' (before now, often surprising), 'yet' (in questions and negatives, until now)."
-    }
-  ],
-  "azarNotes": [
-    "Be careful with irregular past participles. You need to memorize them! (e.g., go - went - gone, see - saw - seen, eat - ate - eaten).",
-    "The Present Perfect is NOT used with specific past time markers like 'yesterday', 'last week', 'in 1999'. For those, use the Past Simple.",
-    "Indonesian learners often confuse the Present Perfect with the Past Simple. The key difference is the connection to the present."
+    "Pahami pola dasar.",
+    "Perhatikan konteks.",
+    "Hindari terjemahan mentah.",
+    "Gunakan dalam writing dan speaking."
   ],
   "examples": [
     {
-      "sentence": "I have lived in Jakarta for five years.",
-      "explanation": "An action that started in the past (five years ago) and continues to the present. Use of 'for' to show duration."
-    },
-    {
-      "sentence": "She has never traveled abroad.",
-      "explanation": "A past experience (or lack thereof) up to the present moment.  'Never' emphasizes the lack of experience."
-    },
-    {
-      "sentence": "They have just finished their project.",
-      "explanation": "A recent action with a clear present result (the project is now complete). Use of 'just'."
-    },
-    {
-      "sentence": "Have you ever eaten sushi?",
-      "explanation": "Asking about a life experience at an unspecified time in the past."
-    },
-    {
-      "sentence": "He hasn't arrived yet.",
-      "explanation": "An action that was expected but has not happened up to now. Use of 'yet' in a negative sentence."
+      "sentence": "Present Perfect appears in IELTS tasks.",
+      "note": "Use the structure accurately.",
+      "indonesian": "Present Perfect muncul dalam tugas IELTS."
     }
   ],
   "commonMistakes": [
-    "Using Past Simple instead of Present Perfect with 'for' or 'since': 'I live here for 10 years.' (Incorrect) -> 'I have lived here for 10 years.' (Correct)",
-    "Using Present Perfect with specific past time: 'I saw that movie yesterday.' (Correct) -> 'I have seen that movie yesterday.' (Incorrect)",
-    "Incorrect past participle: 'I have went to the store.' (Incorrect) -> 'I have gone to the store.' (Correct)",
-    "Confusing 'have' and 'has': 'They has a lot of work.' (Incorrect) -> 'They have a lot of work.' (Correct)"
-  ],
-  "ieltsTip": "In IELTS Writing Task 1, you can use the Present Perfect to describe trends or changes that have occurred over a period of time leading up to the present. For example, 'The number of tourists has increased significantly since 2010.' In Speaking, it's useful for discussing your experiences and past actions that are relevant to the present discussion.",
-  "quiz": [
     {
-      "question": "Choose the correct sentence:",
-      "options": [
-        "She _ visited Paris twice.",
-        "She _ visited Paris twice.",
-        "She _ visited Paris twice."
-      ],
-      "correctAnswer": "has"
-    },
-    {
-      "question": "Complete the sentence with the correct form of the verb: They ______ (finish) their homework.",
-      "options": [
-        "finished",
-        "have finished",
-        "has finished"
-      ],
-      "correctAnswer": "have finished"
-    },
-    {
-      "question": "Which sentence correctly uses 'for' or 'since'?",
-      "options": [
-        "I have known him since three years.",
-        "I have known him for three years.",
-        "I have known him since 2021."
-      ],
-      "correctAnswer": "I have known him for three years."
-    },
-    {
-      "question": "Choose the correct negative sentence:",
-      "options": [
-        "He hasn't arrived yet.",
-        "He not has arrived yet.",
-        "He not arrived yet."
-      ],
-      "correctAnswer": "He hasn't arrived yet."
-    },
-    {
-      "question": "What is the past participle of 'eat'?",
-      "options": [
-        "ate",
-        "eaten",
-        "eating"
-      ],
-      "correctAnswer": "eaten"
+      "wrong": "Learner guesses the form.",
+      "right": "Learner checks the structure first.",
+      "why": "Kesalahan biasanya muncul karena menebak bentuk tanpa cek pola."
     }
-  ]
+  ],
+  "ieltsTip": "Present Perfect memengaruhi grammatical accuracy dan range.",
+  "quiz": []
 }
