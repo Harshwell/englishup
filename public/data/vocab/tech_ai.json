@@ -2,44 +2,178 @@
   "words": [
     {
       "word": "algorithm",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: algorithm.",
-      "indonesian": "Arti algorithm dalam konteks pembelajaran IELTS.",
+      "pronunciation": "/ˈælɡərɪðəm/",
+      "partOfSpeech": "noun",
+      "definition": "a set of rules or instructions to be followed in calculations or other problem-solving operations, especially by a computer.",
+      "indonesian": "algoritma",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "algorithm is often used in formal and academic English.",
+      "ieltsBand": "7.0",
+      "example": "The search engine uses a complex algorithm to rank web pages.",
       "collocations": [
-        "algorithms",
-        "iterative",
-        "compute",
-        "recursive"
+        "complex algorithm",
+        "search algorithm",
+        "learning algorithm",
+        "proprietary algorithm",
+        "design an algorithm"
       ],
       "synonyms": [
-        "algorithmic program",
-        "algorithmic rule"
+        "procedure",
+        "process",
+        "method",
+        "formula"
       ]
     },
     {
-      "word": "bias",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: bias.",
-      "indonesian": "Arti bias dalam konteks pembelajaran IELTS.",
-      "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "bias is often used in formal and academic English.",
+      "word": "automation",
+      "pronunciation": "/ˌɔːtəˈmeɪʃən/",
+      "partOfSpeech": "noun",
+      "definition": "the use of technology to carry out a process with the minimum of human assistance.",
+      "indonesian": "otomatisasi",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "The factory has embraced automation to increase efficiency and reduce costs.",
       "collocations": [
-        "biases",
-        "estimator",
-        "biased",
-        "diode"
+        "industrial automation",
+        "process automation",
+        "workplace automation",
+        "degree of automation",
+        "benefits of automation"
       ],
       "synonyms": [
-        "diagonal",
-        "oblique",
-        "predetermine",
-        "prejudice"
+        "mechanization",
+        "robotization",
+        "self-operation"
+      ]
+    },
+    {
+      "word": "cybersecurity",
+      "pronunciation": "/ˌsaɪbər sɪˈkjʊərəti/",
+      "partOfSpeech": "noun",
+      "definition": "the protection of computer systems and networks from theft of or damage to their hardware, software, or electronic data, as well as from disruption or misdirection of the services they provide.",
+      "indonesian": "keamanan siber",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Companies are investing heavily in cybersecurity to protect against data breaches.",
+      "collocations": [
+        "cybersecurity measures",
+        "cybersecurity threat",
+        "cybersecurity expert",
+        "cybersecurity policy",
+        "data cybersecurity"
+      ],
+      "synonyms": [
+        "information security",
+        "network security",
+        "data protection"
+      ]
+    },
+    {
+      "word": "data mining",
+      "pronunciation": "/ˈdeɪtə ˈmaɪnɪŋ/",
+      "partOfSpeech": "noun",
+      "definition": "the process of discovering patterns in large amounts of data.",
+      "indonesian": "penambangan data",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Data mining techniques are used to identify customer trends and preferences.",
+      "collocations": [
+        "data mining techniques",
+        "data mining tools",
+        "data mining process",
+        "data mining software",
+        "perform data mining"
+      ],
+      "synonyms": [
+        "data analysis",
+        "knowledge discovery",
+        "pattern recognition"
+      ]
+    },
+    {
+      "word": "machine learning",
+      "pronunciation": "/məˈʃiːn ˈlɜːnɪŋ/",
+      "partOfSpeech": "noun",
+      "definition": "a type of artificial intelligence that allows software applications to become more accurate at predicting outcomes without being explicitly programmed.",
+      "indonesian": "pembelajaran mesin",
+      "level": "C1",
+      "ieltsBand": "7.5",
+      "example": "Machine learning is at the core of many AI applications, such as recommendation systems.",
+      "collocations": [
+        "supervised machine learning",
+        "unsupervised machine learning",
+        "reinforcement machine learning",
+        "machine learning model",
+        "machine learning algorithm"
+      ],
+      "synonyms": [
+        "AI learning",
+        "pattern recognition (in a broader sense)"
+      ]
+    },
+    {
+      "word": "neural network",
+      "pronunciation": "/ˈnjʊərəl ˈnetwɜːk/",
+      "partOfSpeech": "noun",
+      "definition": "a computational model inspired by the structure and function of biological neural networks.",
+      "indonesian": "jaringan saraf tiruan",
+      "level": "C1",
+      "ieltsBand": "7.5",
+      "example": "Neural networks are particularly effective for tasks like image recognition and natural language processing.",
+      "collocations": [
+        "deep neural network",
+        "artificial neural network",
+        "convolutional neural network",
+        "recurrent neural network",
+        "train a neural network"
+      ],
+      "synonyms": [
+        "artificial brain",
+        "computational network"
+      ]
+    },
+    {
+      "word": "predictive analytics",
+      "pronunciation": "/prɪˈdɪktɪv ˌænəˈlɪtɪks/",
+      "partOfSpeech": "noun",
+      "definition": "the use of data, statistical algorithms, and machine learning techniques to identify the likelihood of future outcomes based on historical data.",
+      "indonesian": "analitik prediktif",
+      "level": "C1",
+      "ieltsBand": "7.5",
+      "example": "Predictive analytics can help businesses forecast sales and optimize inventory.",
+      "collocations": [
+        "predictive analytics model",
+        "predictive analytics software",
+        "predictive analytics tools",
+        "business predictive analytics",
+        "customer predictive analytics"
+      ],
+      "synonyms": [
+        "forecasting",
+        "prognostics",
+        "trend analysis"
+      ]
+    },
+    {
+      "word": "sophisticated",
+      "pronunciation": "/səˈfɪstɪkeɪtɪd/",
+      "partOfSpeech": "adjective",
+      "definition": "having a complex structure and therefore able to do complex things.",
+      "indonesian": "canggih",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "The latest AI models are incredibly sophisticated, capable of understanding and generating human-like text.",
+      "collocations": [
+        "sophisticated technology",
+        "sophisticated system",
+        "sophisticated equipment",
+        "sophisticated analysis",
+        "sophisticated design"
+      ],
+      "synonyms": [
+        "advanced",
+        "complex",
+        "intricate",
+        "highly developed"
       ]
     }
   ]

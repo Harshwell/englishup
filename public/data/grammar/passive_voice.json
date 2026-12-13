@@ -1,70 +1,146 @@
 {
-  "explanation": "Kalimat pasif dalam Bahasa Inggris digunakan ketika fokus utama adalah pada objek dari sebuah tindakan, bukan pada siapa yang melakukan tindakan tersebut.  Struktur dasar kalimat pasif adalah: **Subjek (objek dari kalimat aktif) + 'be' (dalam bentuk yang sesuai) + past participle (kata kerja bentuk ketiga) + (by + agen/pelaku)**.  Ini berbeda dengan kalimat aktif di mana fokusnya adalah pada subjek yang melakukan tindakan.",
+  "grammarChart": {
+    "title": "Passive Voice (be + past participle)",
+    "structure": "Subject + be (am/is/are/was/were/been/being) + Past Participle + (by + Agent - optional)",
+    "tenses": [
+      {
+        "tense": "Present Simple",
+        "active": "Someone cleans the room.",
+        "passive": "The room is cleaned (by someone)."
+      },
+      {
+        "tense": "Present Continuous",
+        "active": "Someone is cleaning the room.",
+        "passive": "The room is being cleaned (by someone)."
+      },
+      {
+        "tense": "Present Perfect",
+        "active": "Someone has cleaned the room.",
+        "passive": "The room has been cleaned (by someone)."
+      },
+      {
+        "tense": "Past Simple",
+        "active": "Someone cleaned the room.",
+        "passive": "The room was cleaned (by someone)."
+      },
+      {
+        "tense": "Past Continuous",
+        "active": "Someone was cleaning the room.",
+        "passive": "The room was being cleaned (by someone)."
+      },
+      {
+        "tense": "Past Perfect",
+        "active": "Someone had cleaned the room.",
+        "passive": "The room had been cleaned (by someone)."
+      },
+      {
+        "tense": "Future Simple",
+        "active": "Someone will clean the room.",
+        "passive": "The room will be cleaned (by someone)."
+      },
+      {
+        "tense": "Future Perfect",
+        "active": "Someone will have cleaned the room.",
+        "passive": "The room will have been cleaned (by someone)."
+      },
+      {
+        "tense": "Modal Verbs",
+        "active": "Someone must clean the room.",
+        "passive": "The room must be cleaned (by someone)."
+      }
+    ]
+  },
+  "explanation": "The passive voice is used to emphasize the action or the object of the action, rather than the person or thing performing the action (the agent). It's formed by using a form of the verb 'to be' (am, is, are, was, were, been, being) followed by the past participle of the main verb. The agent, if mentioned, is usually introduced by the preposition 'by'.",
   "keyRules": [
-    "Identifikasi objek dari kalimat aktif. Objek ini akan menjadi subjek dalam kalimat pasif.",
-    "Ubah kata kerja aktif menjadi bentuk 'be' (is, am, are, was, were, be, being, been) yang sesuai dengan tenses dan subjek kalimat pasif.",
-    "Ubah kata kerja aktif menjadi past participle (kata kerja bentuk ketiga).",
-    "Jika pelaku tindakan penting, tambahkan 'by' diikuti oleh pelaku tersebut di akhir kalimat pasif."
+    "**Focus on the action/object:** Use passive when the action or the recipient of the action is more important than the doer.",
+    "**Omit the agent:** The agent (the doer) is often omitted if it's unknown, unimportant, or obvious from the context.",
+    "**Forming the passive:** Combine the correct tense of 'to be' with the past participle of the main verb.",
+    "**Tense consistency:** Ensure the tense of 'to be' matches the original active sentence's tense."
+  ],
+  "azarNotes": [
+    "Think of the passive voice as 'turning the sentence inside out'. The object of the active sentence becomes the subject of the passive sentence.",
+    "Past participles can be regular (ending in -ed) or irregular (e.g., written, seen, done). You need to memorize irregular past participles.",
+    "In IELTS, passive voice often appears in academic writing (Task 1 and Task 2) and formal speaking to sound more objective and sophisticated."
   ],
   "examples": [
     {
-      "active": "The chef cooks the meal.",
-      "passive": "The meal is cooked by the chef."
+      "active": "The company manufactures cars.",
+      "passive": "Cars are manufactured by the company."
     },
     {
-      "active": "They built the bridge last year.",
-      "passive": "The bridge was built by them last year."
+      "active": "Scientists discovered a new planet.",
+      "passive": "A new planet was discovered by scientists."
     },
     {
-      "active": "Someone has stolen my wallet.",
-      "passive": "My wallet has been stolen."
+      "active": "The government is building new roads.",
+      "passive": "New roads are being built by the government."
     },
     {
-      "active": "The company will launch a new product.",
-      "passive": "A new product will be launched by the company."
+      "active": "The report will be submitted tomorrow.",
+      "passive": "The report will be submitted tomorrow. (Agent omitted as it's implied or unimportant)"
     },
     {
-      "active": "Students are writing the essay.",
-      "passive": "The essay is being written by the students."
+      "active": "Mistakes have been made.",
+      "passive": "Mistakes have been made. (Common in apologies, agent often omitted)"
     }
   ],
   "commonMistakes": [
-    "Menggunakan bentuk 'be' yang salah (misalnya, 'The book is write' bukan 'The book is written').",
-    "Lupa mengubah kata kerja menjadi past participle (misalnya, 'The car was drive' bukan 'The car was driven').",
-    "Menggunakan kalimat pasif ketika kalimat aktif lebih jelas dan ringkas, terutama dalam penulisan akademik.",
-    "Salah menentukan tenses dari kata kerja 'be' (misalnya, menggunakan 'is' untuk kejadian di masa lalu)."
+    "**Incorrect 'be' verb:** Using the wrong form of 'to be' for the tense (e.g., 'The room is cleaned yesterday' instead of 'The room was cleaned yesterday').",
+    "**Using the base form instead of past participle:** 'The letter is write' instead of 'The letter is written'.",
+    "**Overusing passive voice:** Making sentences sound unnatural or too indirect when the active voice would be clearer.",
+    "**Incorrectly including the agent:** Sometimes forgetting to use 'by' or using it incorrectly."
   ],
-  "ieltsTip": "Dalam IELTS Writing Task 2, kalimat pasif sering digunakan untuk menyajikan informasi secara objektif, menghindari pengulangan subjek 'I' atau 'we', dan untuk fokus pada topik daripada pelaku.  Gunakan kalimat pasif secara strategis untuk menunjukkan penguasaan tata bahasa Anda, tetapi jangan berlebihan. Pastikan Anda memahami kapan kalimat pasif lebih tepat daripada kalimat aktif.",
+  "ieltsTip": "In IELTS Writing Task 1 (academic), the passive voice is crucial for describing processes and describing charts where the focus is on what happens or what is shown, not who does it. In Task 2, it can be used to present general statements or to discuss issues objectively. Aim for a balance; don't overuse it.",
   "quiz": [
     {
-      "question": "Change the following sentence into passive voice: 'The students completed the project on time.'",
+      "question": "Change the following sentence to passive voice: 'The chef prepares the meal.'",
       "options": [
-        "The project completed the students on time.",
-        "The project was completed by the students on time.",
-        "The project is completed by the students on time.",
-        "The project completed on time by the students."
+        "The meal prepares the chef.",
+        "The meal is prepared by the chef.",
+        "The chef is prepared the meal.",
+        "The meal was prepared by the chef."
       ],
-      "answer": "The project was completed by the students on time."
+      "correctAnswer": "The meal is prepared by the chef."
     },
     {
-      "question": "Identify the correct passive voice sentence:",
+      "question": "Which sentence is in the passive voice?",
       "options": [
-        "The letter was wrote yesterday.",
-        "The letter was written yesterday.",
-        "The letter is written yesterday.",
-        "The letter write yesterday."
+        "She wrote the novel.",
+        "The novel was written by her.",
+        "She is writing the novel.",
+        "The novel is writing."
       ],
-      "answer": "The letter was written yesterday."
+      "correctAnswer": "The novel was written by her."
     },
     {
-      "question": "Change the following sentence into passive voice: 'The government is building a new hospital.'",
+      "question": "Complete the sentence with the correct passive form: 'The new bridge _______ next year.' (build)",
       "options": [
-        "A new hospital is building by the government.",
-        "A new hospital is being built by the government.",
-        "A new hospital was being built by the government.",
-        "A new hospital is built by the government."
+        "will build",
+        "will be building",
+        "will be built",
+        "is built"
       ],
-      "answer": "A new hospital is being built by the government."
+      "correctAnswer": "will be built"
+    },
+    {
+      "question": "Change the following sentence to passive voice: 'They have finished the project.'",
+      "options": [
+        "The project finished them.",
+        "The project has been finished by them.",
+        "The project is finished by them.",
+        "The project was finished by them."
+      ],
+      "correctAnswer": "The project has been finished by them."
+    },
+    {
+      "question": "In which sentence is the agent (the doer) omitted in the passive voice?",
+      "options": [
+        "The letter was delivered by the postman.",
+        "The cake was eaten.",
+        "He was praised by his teacher.",
+        "The house was painted."
+      ],
+      "correctAnswer": "The cake was eaten."
     }
   ]
 }

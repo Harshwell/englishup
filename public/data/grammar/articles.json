@@ -1,25 +1,139 @@
 {
-  "explanation": "Articles penting untuk akurasi IELTS. Fokuskan ke bentuk, makna, dan konteks penggunaan.",
+  "grammarChart": {
+    "title": "Articles: a, an, the, and Zero Article",
+    "sections": [
+      {
+        "article": "a/an",
+        "form": "a + singular countable noun (starts with consonant sound)",
+        "meaning": "one, any, a particular but unspecified one",
+        "use": "Introducing a singular countable noun for the first time, referring to something in general, talking about professions, frequency, or quantities."
+      },
+      {
+        "article": "the",
+        "form": "the + singular or plural, countable or uncountable noun",
+        "meaning": "a specific one, the one already known or mentioned",
+        "use": "Referring to something specific and known to both speaker and listener, unique items, superlatives, geographical features, certain institutions, when the context makes it clear."
+      },
+      {
+        "article": "Zero Article (-)",
+        "form": "Noun (plural countable, uncountable, or abstract)",
+        "meaning": "general sense, abstract ideas, categories",
+        "use": "Referring to nouns in a general sense, abstract nouns, plural nouns in a general sense, certain proper nouns (languages, academic subjects, most countries, continents, streets, cities, lakes), meals, days of the week, months, seasons."
+      }
+    ]
+  },
+  "explanation": "Articles are small words (a, an, the) that come before nouns. They tell us whether the noun is specific or general, singular or plural. Understanding their usage is crucial for clear and accurate English communication, especially in academic contexts like IELTS. The 'zero article' refers to the absence of an article where one might be expected in some languages, indicating a general or abstract meaning.",
   "keyRules": [
-    "Pahami pola dasar.",
-    "Perhatikan konteks.",
-    "Hindari terjemahan mentah.",
-    "Gunakan dalam writing dan speaking."
+    {
+      "rule": "Countable vs. Uncountable Nouns",
+      "details": " 'a' and 'an' are only used with singular countable nouns. 'the' can be used with both countable and uncountable nouns. The zero article is often used with uncountable nouns and plural countable nouns when referring to them generally."
+    },
+    {
+      "rule": "Specific vs. General",
+      "details": " 'a/an' introduce a noun generally or for the first time. 'the' refers to a specific noun that is already known or identifiable. The zero article is used for general concepts or categories."
+    },
+    {
+      "rule": "Sound, Not Letter",
+      "details": " 'a' is used before consonant sounds (e.g., 'a university' - 'u' sounds like 'y'), and 'an' is used before vowel sounds (e.g., 'an hour' - 'h' is silent)."
+    },
+    {
+      "rule": "Unique Items",
+      "details": " 'the' is used for things that are unique, like 'the sun', 'the moon', 'the Eiffel Tower'."
+    },
+    {
+      "rule": "Proper Nouns",
+      "details": " Generally, proper nouns (names of people, most countries, cities, streets) do not take articles, but there are exceptions (e.g., 'the United States', 'the Netherlands')."
+    }
   ],
+  "azarNotes": "Think of 'a/an' as saying 'one of many' and 'the' as saying 'the one we both know about'. Zero article is for broad categories or abstract ideas. Pay close attention to context – the same noun can take different articles depending on what you want to convey.",
   "examples": [
     {
-      "sentence": "Articles appears in IELTS tasks.",
-      "note": "Use the structure accurately.",
-      "indonesian": "Articles muncul dalam tugas IELTS."
+      "category": "a/an",
+      "sentences": [
+        "I saw **a** cat in the garden. (Introducing a cat for the first time)",
+        "She is **an** engineer. (Profession)",
+        "We go there **once a** week. (Frequency)",
+        "He has **a** lot of books. (Quantity)"
+      ]
+    },
+    {
+      "category": "the",
+      "sentences": [
+        "I saw **a** cat in the garden. **The** cat was black. (Referring to the specific cat already mentioned)",
+        "Could you pass me **the** salt? (Specific salt on the table)",
+        "**The** sun is very bright today. (Unique item)",
+        "He is **the** tallest student in the class. (Superlative)"
+      ]
+    },
+    {
+      "category": "Zero Article (-)",
+      "sentences": [
+        "Cats are independent animals. (General category of cats)",
+        "Honesty is **the** best policy. (Abstract noun)",
+        "I like to play **football**. (Sport)",
+        "We usually have **dinner** at 7 pm. (Meal)",
+        "She studies **English** at **university**. (Language, institution/general location)"
+      ]
     }
   ],
   "commonMistakes": [
-    {
-      "wrong": "Learner guesses the form.",
-      "right": "Learner checks the structure first.",
-      "why": "Kesalahan biasanya muncul karena menebak bentuk tanpa cek pola."
-    }
+    "Using 'a/an' with uncountable nouns (e.g., 'a water', 'an information').",
+    "Using 'the' when referring to nouns in a general sense (e.g., 'The dogs are loyal' instead of 'Dogs are loyal').",
+    "Forgetting 'the' with unique items (e.g., 'Sun is hot' instead of 'The sun is hot').",
+    "Incorrectly using 'a' or 'an' based on the letter instead of the sound (e.g., 'a honest man' instead of 'an honest man').",
+    "Omitting articles where they are necessary, especially with specific singular countable nouns."
   ],
-  "ieltsTip": "Articles memengaruhi grammatical accuracy dan range.",
-  "quiz": []
+  "ieltsTip": "In IELTS Writing Task 2, when you introduce a general concept or a category, use the zero article or 'a/an' for singular countable nouns. When you refer back to that concept or a specific instance, use 'the'. For example: 'Technology offers many benefits. **The** development of new gadgets has transformed our lives.' Pay attention to articles in Academic Vocabulary to ensure accuracy.",
+  "quiz": [
+    {
+      "question": "Please pass me ______ salt.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "-"
+      ],
+      "answer": "the"
+    },
+    {
+      "question": "She is ______ doctor working in ______ large hospital.",
+      "options": [
+        "a, a",
+        "a, the",
+        "an, a",
+        "an, the"
+      ],
+      "answer": "a, a"
+    },
+    {
+      "question": "______ information you provided was very helpful.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "-"
+      ],
+      "answer": "The"
+    },
+    {
+      "question": "______ dogs are known for their loyalty.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "-"
+      ],
+      "answer": "-"
+    },
+    {
+      "question": "He wants to buy ______ new car, but he can only afford ______ used one.",
+      "options": [
+        "a, a",
+        "a, an",
+        "an, a",
+        "an, an"
+      ],
+      "answer": "a, a"
+    }
+  ]
 }

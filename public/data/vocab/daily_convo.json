@@ -1,47 +1,185 @@
 {
   "words": [
     {
-      "word": "reliable",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: reliable.",
-      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
+      "word": "hassle",
+      "pronunciation": "/ˈhæsəl/",
+      "partOfSpeech": "noun",
+      "definition": "Irritating inconvenience or difficulty.",
+      "indonesian": "keributan, kerepotan",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "reliable is often used in formal and academic English.",
+      "ieltsBand": "7.0",
+      "example": "Finding a parking spot downtown can be a real hassle during peak hours.",
       "collocations": [
-        "indicator",
-        "unreliable",
-        "reliability",
-        "sources"
+        "a lot of hassle",
+        "avoid hassle",
+        "cause hassle",
+        "minor hassle",
+        "daily hassle"
       ],
       "synonyms": [
-        "authentic",
-        "certain",
-        "dependable",
-        "faithful"
+        "inconvenience",
+        "trouble",
+        "difficulty",
+        "nuisance",
+        "annoyance"
       ]
     },
     {
-      "word": "straightforward",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: straightforward.",
-      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
+      "word": "vibe",
+      "pronunciation": "/vaɪb/",
+      "partOfSpeech": "noun",
+      "definition": "The atmosphere or feeling that characterizes a place, person, or situation.",
+      "indonesian": "suasana, aura",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "straightforward is often used in formal and academic English.",
+      "ieltsBand": "7.0",
+      "example": "This cafe has a really relaxed vibe, perfect for studying.",
       "collocations": [
-        "calculation",
-        "honest",
-        "manner",
-        "algorithm"
+        "good vibe",
+        "bad vibe",
+        "chill vibe",
+        "positive vibe",
+        "negative vibe"
       ],
       "synonyms": [
-        "aboveboard",
-        "direct",
-        "square",
-        "straight"
+        "atmosphere",
+        "mood",
+        "feeling",
+        "aura",
+        "spirit"
+      ]
+    },
+    {
+      "word": "catch up",
+      "pronunciation": "/kætʃ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To reach someone or something by going faster; to spend time talking to someone you have not seen for some time.",
+      "indonesian": "menyusul; bertemu dan mengobrol",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Let's meet for coffee next week to catch up on what's been happening.",
+      "collocations": [
+        "catch up with friends",
+        "catch up on news",
+        "catch up on sleep",
+        "catch up with work"
+      ],
+      "synonyms": [
+        "reunite",
+        "reconnect",
+        "update",
+        "be in touch"
+      ]
+    },
+    {
+      "word": "figure out",
+      "pronunciation": "/ˈfɪɡər aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To understand or solve something.",
+      "indonesian": "memecahkan, mencari tahu",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "I can't figure out how to assemble this furniture.",
+      "collocations": [
+        "figure out a problem",
+        "figure out a solution",
+        "figure out a way",
+        "figure out the meaning"
+      ],
+      "synonyms": [
+        "solve",
+        "understand",
+        "decipher",
+        "resolve",
+        "comprehend"
+      ]
+    },
+    {
+      "word": "hang out",
+      "pronunciation": "/hæŋ aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To spend time relaxing or socializing informally.",
+      "indonesian": "bergaul, menghabiskan waktu bersama",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "My friends and I like to hang out at the park on weekends.",
+      "collocations": [
+        "hang out with friends",
+        "hang out at home",
+        "hang out at the mall"
+      ],
+      "synonyms": [
+        "socialize",
+        "spend time",
+        "loiter",
+        "gather"
+      ]
+    },
+    {
+      "word": "messed up",
+      "pronunciation": "/mest ʌp/",
+      "partOfSpeech": "adjective/phrasal verb",
+      "definition": "(adj) In a state of confusion or disarray; (verb) To spoil or ruin something.",
+      "indonesian": "(adj) kacau, berantakan; (verb) merusak",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "(adj) My room is a mess, it's totally messed up. (verb) I think I messed up the recipe.",
+      "collocations": [
+        "get messed up",
+        "mess up an opportunity",
+        "mess up a plan",
+        "totally messed up"
+      ],
+      "synonyms": [
+        "disordered",
+        "chaotic",
+        "ruined",
+        "spoiled",
+        "botched"
+      ]
+    },
+    {
+      "word": "on the go",
+      "pronunciation": "/ɒn ðə ɡəʊ/",
+      "partOfSpeech": "idiom",
+      "definition": "Very busy; actively engaged in many activities.",
+      "indonesian": "sibuk sekali, selalu bergerak",
+      "level": "C1",
+      "ieltsBand": "7.0",
+      "example": "With two jobs and a family, she's always on the go.",
+      "collocations": [
+        "always on the go",
+        "life on the go",
+        "travel on the go"
+      ],
+      "synonyms": [
+        "busy",
+        "active",
+        "occupied",
+        "swamped",
+        "in demand"
+      ]
+    },
+    {
+      "word": "put off",
+      "pronunciation": "/pʊt ɒf/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To postpone or delay something; to make someone dislike something or someone.",
+      "indonesian": "menunda; membuat tidak suka",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "I keep putting off my dentist appointment. It also puts me off when people are rude.",
+      "collocations": [
+        "put off a decision",
+        "put off the meeting",
+        "put off by something",
+        "put off someone"
+      ],
+      "synonyms": [
+        "postpone",
+        "delay",
+        "defer",
+        "discourage",
+        "repel"
       ]
     }
   ]

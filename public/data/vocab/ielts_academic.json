@@ -1,64 +1,163 @@
 {
   "words": [
     {
-      "word": "significant",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: significant.",
-      "indonesian": "Arti significant dalam konteks pembelajaran IELTS.",
+      "word": "ubiquitous",
+      "pronunciation": "/juːˈbɪkwɪtəs/",
+      "partOfSpeech": "adjective",
+      "definition": "present, appearing, or found everywhere.",
+      "indonesian": "ada di mana-mana; meresap",
+      "level": "C1",
+      "ieltsBand": "7+",
+      "example": "Smartphones have become ubiquitous in modern society, influencing how we communicate and access information.",
+      "collocations": [
+        "ubiquitous presence",
+        "ubiquitous technology",
+        "ubiquitous throughout"
+      ],
+      "synonyms": [
+        "pervasive",
+        "omnipresent",
+        "widespread"
+      ]
+    },
+    {
+      "word": "ameliorate",
+      "pronunciation": "/əˈmiːliəreɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to make (something bad) better.",
+      "indonesian": "memperbaiki; meningkatkan",
+      "level": "C1",
+      "ieltsBand": "7+",
+      "example": "Governments are implementing policies to ameliorate the effects of climate change on vulnerable communities.",
+      "collocations": [
+        "ameliorate the situation",
+        "ameliorate poverty",
+        "ameliorate living conditions"
+      ],
+      "synonyms": [
+        "improve",
+        "enhance",
+        "better"
+      ]
+    },
+    {
+      "word": "discrepancy",
+      "pronunciation": "/dɪˈskrepənsi/",
+      "partOfSpeech": "noun",
+      "definition": "a difference between two or more things that ought to be the same.",
+      "indonesian": "ketidaksesuaian; perbedaan",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "significant is often used in formal and academic English.",
+      "ieltsBand": "7+",
+      "example": "There is a significant discrepancy between the reported figures and the actual data collected.",
       "collocations": [
-        "contribution",
-        "contributions",
-        "proportion",
-        "improvement"
+        "a glaring discrepancy",
+        "a notable discrepancy",
+        "resolve the discrepancy"
       ],
       "synonyms": [
-        "big",
-        "considerable",
-        "earthshaking",
-        "epoch-making"
+        "difference",
+        "inconsistency",
+        "disparity"
       ]
     },
     {
-      "word": "allocate",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: allocate.",
-      "indonesian": "Arti allocate dalam konteks pembelajaran IELTS.",
+      "word": "ostensibly",
+      "pronunciation": "/ɒˈstensəbli/",
+      "partOfSpeech": "adverb",
+      "definition": "apparently or purportedly, but perhaps not actually.",
+      "indonesian": "seolah-olah; tampaknya",
       "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "allocate is often used in formal and academic English.",
+      "ieltsBand": "7+",
+      "example": "The project was ostensibly designed to improve public services, but critics argue it primarily benefits private corporations.",
       "collocations": [
-        "allocates",
-        "sar",
-        "allocation",
-        "efficiently"
+        "ostensibly for",
+        "ostensibly to",
+        "ostensibly a"
       ],
       "synonyms": [
-        "apportion"
+        "apparently",
+        "purportedly",
+        "seemingly"
       ]
     },
     {
-      "word": "enhance",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: enhance.",
-      "indonesian": "Arti enhance dalam konteks pembelajaran IELTS.",
-      "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "enhance is often used in formal and academic English.",
+      "word": "mitigate",
+      "pronunciation": "/ˈmɪtɪɡeɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to make (something bad) less severe, serious, or painful.",
+      "indonesian": "meredakan; mengurangi",
+      "level": "B2",
+      "ieltsBand": "7+",
+      "example": "The government introduced measures to mitigate the impact of the economic downturn.",
       "collocations": [
-        "competitiveness",
-        "capabilities",
-        "flavor",
-        "effectiveness"
+        "mitigate the risks",
+        "mitigate the effects",
+        "mitigate the damage"
       ],
       "synonyms": [
-        "heighten",
-        "raise"
+        "alleviate",
+        "reduce",
+        "lessen"
+      ]
+    },
+    {
+      "word": "pertinent",
+      "pronunciation": "/ˈpɜːrtɪnənt/",
+      "partOfSpeech": "adjective",
+      "definition": "relevant to a particular matter.",
+      "indonesian": "relevan; berkaitan",
+      "level": "B2",
+      "ieltsBand": "7+",
+      "example": "The lecturer focused on the most pertinent aspects of the topic, saving less crucial details for further reading.",
+      "collocations": [
+        "pertinent to",
+        "pertinent information",
+        "highly pertinent"
+      ],
+      "synonyms": [
+        "relevant",
+        "applicable",
+        "germane"
+      ]
+    },
+    {
+      "word": "paradigm",
+      "pronunciation": "/ˈpærədaɪm/",
+      "partOfSpeech": "noun",
+      "definition": "a typical example or pattern of something; a model.",
+      "indonesian": "paradigma; pola; contoh khas",
+      "level": "C1",
+      "ieltsBand": "7+",
+      "example": "The scientific community is undergoing a paradigm shift with the advent of artificial intelligence.",
+      "collocations": [
+        "a paradigm shift",
+        "a new paradigm",
+        "follow a paradigm"
+      ],
+      "synonyms": [
+        "model",
+        "pattern",
+        "framework"
+      ]
+    },
+    {
+      "word": "conducive",
+      "pronunciation": "/kənˈdjuːsɪv/",
+      "partOfSpeech": "adjective",
+      "definition": "making a certain situation or outcome likely or possible.",
+      "indonesian": "kondusif; mendukung",
+      "level": "B2",
+      "ieltsBand": "7+",
+      "example": "A quiet and organized study environment is conducive to effective learning.",
+      "collocations": [
+        "conducive to",
+        "highly conducive",
+        "conducive atmosphere"
+      ],
+      "synonyms": [
+        "favorable",
+        "beneficial",
+        "helpful"
       ]
     }
   ]

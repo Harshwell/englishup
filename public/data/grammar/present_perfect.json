@@ -1,25 +1,110 @@
 {
-  "explanation": "Present Perfect penting untuk akurasi IELTS. Fokuskan ke bentuk, makna, dan konteks penggunaan.",
+  "grammarChart": {
+    "title": "Present Perfect Tense",
+    "structure": {
+      "affirmative": "Subject + have/has + Past Participle (V3)",
+      "negative": "Subject + have/has + not + Past Participle (V3)",
+      "interrogative": "Have/Has + Subject + Past Participle (V3)?",
+      "short_answers": {
+        "yes": "Yes, Subject + have/has.",
+        "no": "No, Subject + haven't/hasn't."
+      }
+    },
+    "verb_forms": {
+      "present_tense": "play, eat, go, see",
+      "past_tense": "played, ate, went, saw",
+      "past_participle": "played, eaten, gone, seen"
+    }
+  },
+  "explanation": "The Present Perfect tense is used to connect the past with the present. It describes an action or state that began in the past and continues to the present, or an action that happened at an unspecified time in the past but has a result in the present.  We use 'have' with 'I', 'you', 'we', and 'they', and 'has' with 'he', 'she', and 'it'. The past participle is the third form of a verb. For regular verbs, it usually ends in '-ed' (e.g., worked, studied). For irregular verbs, the past participle form needs to be memorized (e.g., eaten, seen, gone).",
   "keyRules": [
-    "Pahami pola dasar.",
-    "Perhatikan konteks.",
-    "Hindari terjemahan mentah.",
-    "Gunakan dalam writing dan speaking."
+    "Use 'have' with I, you, we, they.",
+    "Use 'has' with he, she, it.",
+    "The past participle is the third form of the verb.",
+    "Used for actions that started in the past and continue to the present.",
+    "Used for actions that happened in the past at an unspecified time but have a present result.",
+    "Often used with time expressions like 'since', 'for', 'already', 'yet', 'ever', 'never', 'just', 'recently', 'lately'."
   ],
+  "azarNotes": "Think of the Present Perfect as a bridge connecting the past event to its relevance *now*.  It's not just about *when* something happened (that's usually Simple Past), but about the *consequence* or *continuation* of that event in the present.  For IELTS, understanding this nuance is crucial for expressing complex ideas accurately.",
   "examples": [
     {
-      "sentence": "Present Perfect appears in IELTS tasks.",
-      "note": "Use the structure accurately.",
-      "indonesian": "Present Perfect muncul dalam tugas IELTS."
+      "sentence": "I have lived in Jakarta for five years.",
+      "explanation": "The action of living started five years ago and continues until now."
+    },
+    {
+      "sentence": "She has finished her homework.",
+      "explanation": "The homework was finished at some point in the past, and the result is that it is now done."
+    },
+    {
+      "sentence": "Have you ever visited Bali?",
+      "explanation": "Asks about an experience at any point in one's life up to the present."
+    },
+    {
+      "sentence": "They haven't seen that movie yet.",
+      "explanation": "The action of not seeing the movie has been true up to the present moment."
+    },
+    {
+      "sentence": "He has just arrived.",
+      "explanation": "The arrival happened very recently, and he is here now."
     }
   ],
   "commonMistakes": [
-    {
-      "wrong": "Learner guesses the form.",
-      "right": "Learner checks the structure first.",
-      "why": "Kesalahan biasanya muncul karena menebak bentuk tanpa cek pola."
-    }
+    "Using Simple Past instead of Present Perfect when the action has a present relevance (e.g., 'I ate breakfast this morning' vs. 'I have eaten breakfast this morning' – the latter emphasizes you are not hungry now).",
+    "Confusing 'since' and 'for'. 'Since' is used with a specific point in time (e.g., since 2020), while 'for' is used with a duration of time (e.g., for three years).",
+    "Incorrect past participle forms (e.g., 'I have went' instead of 'I have gone').",
+    "Using Present Perfect with specific past time markers like 'yesterday', 'last week', 'in 1999' (these usually require Simple Past)."
   ],
-  "ieltsTip": "Present Perfect memengaruhi grammatical accuracy dan range.",
-  "quiz": []
+  "ieltsTip": "In IELTS Writing Task 2, use the Present Perfect to discuss trends, changes, or achievements that have occurred over a period of time and are still relevant today. For example, 'The internet has revolutionized communication...' or 'The government has implemented several new policies...'.  In Speaking, use it to talk about your experiences and background.",
+  "quiz": [
+    {
+      "question": "Choose the correct form: She ______ to London twice.",
+      "options": [
+        "go",
+        "went",
+        "has gone",
+        "gone"
+      ],
+      "answer": "has gone"
+    },
+    {
+      "question": "Choose the correct form: They ______ a new car last month.",
+      "options": [
+        "have bought",
+        "bought",
+        "have buy",
+        "buyed"
+      ],
+      "answer": "bought"
+    },
+    {
+      "question": "Choose the correct form: I ______ never ______ sushi before.",
+      "options": [
+        "have, eat",
+        "has, eaten",
+        "have, eaten",
+        "had, eat"
+      ],
+      "answer": "have, eaten"
+    },
+    {
+      "question": "Choose the correct form: ______ you ______ your keys?",
+      "options": [
+        "Do, lost",
+        "Did, lose",
+        "Have, lost",
+        "Has, lose"
+      ],
+      "answer": "Have, lost"
+    },
+    {
+      "question": "Choose the correct form: He ______ for this company since 2018.",
+      "options": [
+        "worked",
+        "has worked",
+        "work",
+        "working"
+      ],
+      "answer": "has worked"
+    }
+  ]
 }
