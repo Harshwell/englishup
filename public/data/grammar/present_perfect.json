@@ -1,110 +1,116 @@
 {
-  "grammarChart": {
-    "title": "Present Perfect Tense",
-    "structure": {
-      "affirmative": "Subject + have/has + Past Participle (V3)",
-      "negative": "Subject + have/has + not + Past Participle (V3)",
-      "interrogative": "Have/Has + Subject + Past Participle (V3)?",
-      "short_answers": {
-        "yes": "Yes, Subject + have/has.",
-        "no": "No, Subject + haven't/hasn't."
-      }
-    },
-    "verb_forms": {
-      "present_tense": "play, eat, go, see",
-      "past_tense": "played, ate, went, saw",
-      "past_participle": "played, eaten, gone, seen"
+  "grammarChart": [
+    {
+      "tense": "Present Perfect",
+      "form": "Subject + have/has + Past Participle (V3)",
+      "meaning": "Connects the past with the present. It describes actions that happened at an unspecified time in the past, actions that started in the past and continue to the present, or actions that have a present result.",
+      "use": [
+        "Experiences (unspecified past time)",
+        "Completed actions with present results",
+        "Actions that started in the past and continue to the present",
+        "Recent past actions (often with 'just', 'already', 'yet')"
+      ]
     }
-  },
-  "explanation": "The Present Perfect tense is used to connect the past with the present. It describes an action or state that began in the past and continues to the present, or an action that happened at an unspecified time in the past but has a result in the present.  We use 'have' with 'I', 'you', 'we', and 'they', and 'has' with 'he', 'she', and 'it'. The past participle is the third form of a verb. For regular verbs, it usually ends in '-ed' (e.g., worked, studied). For irregular verbs, the past participle form needs to be memorized (e.g., eaten, seen, gone).",
-  "keyRules": [
-    "Use 'have' with I, you, we, they.",
-    "Use 'has' with he, she, it.",
-    "The past participle is the third form of the verb.",
-    "Used for actions that started in the past and continue to the present.",
-    "Used for actions that happened in the past at an unspecified time but have a present result.",
-    "Often used with time expressions like 'since', 'for', 'already', 'yet', 'ever', 'never', 'just', 'recently', 'lately'."
   ],
-  "azarNotes": "Think of the Present Perfect as a bridge connecting the past event to its relevance *now*.  It's not just about *when* something happened (that's usually Simple Past), but about the *consequence* or *continuation* of that event in the present.  For IELTS, understanding this nuance is crucial for expressing complex ideas accurately.",
+  "explanation": "The Present Perfect tense is a crucial tense in English, bridging the gap between the past and the present. It's formed using the auxiliary verbs 'have' or 'has' followed by the past participle of the main verb.  We use 'have' with 'I', 'you', 'we', 'they', and plural nouns. We use 'has' with 'he', 'she', 'it', and singular nouns.\n\nThink of it like this: an action happened *sometime* before now, and its effect or relevance is still felt *now*. It's not about *when* it happened, but about the connection to the present.",
+  "keyRules": [
+    {
+      "rule": "Formation",
+      "details": "Positive: Subject + have/has + Past Participle. Negative: Subject + have/has + not + Past Participle. Question: Have/Has + Subject + Past Participle?"
+    },
+    {
+      "rule": "Past Participle",
+      "details": "Regular verbs form their past participle by adding '-ed' (e.g., walk -> walked, play -> played). Irregular verbs have unique past participle forms that must be memorized (e.g., go -> gone, see -> seen, eat -> eaten)."
+    },
+    {
+      "rule": "Time Expressions",
+      "details": "Often used with 'ever', 'never', 'already', 'yet', 'just', 'for', 'since', 'recently', 'lately'."
+    }
+  ],
+  "azarNotes": "For Indonesian learners, the concept of 'unspecified past time' can be tricky.  Bahasa Indonesia might use a simple past tense or context to convey this.  Remember, Present Perfect emphasizes the *connection* to the present, not the specific moment of the past action.  Pay close attention to the irregular past participles; they are a common area for errors.",
   "examples": [
     {
-      "sentence": "I have lived in Jakarta for five years.",
-      "explanation": "The action of living started five years ago and continues until now."
+      "sentence": "I have visited Bali three times.",
+      "type": "Experience (unspecified past time)"
     },
     {
-      "sentence": "She has finished her homework.",
-      "explanation": "The homework was finished at some point in the past, and the result is that it is now done."
+      "sentence": "She has lost her keys, so she can't get into her house.",
+      "type": "Completed action with present result"
     },
     {
-      "sentence": "Have you ever visited Bali?",
-      "explanation": "Asks about an experience at any point in one's life up to the present."
+      "sentence": "They have lived here since 2010.",
+      "type": "Action started in the past and continues to the present"
     },
     {
-      "sentence": "They haven't seen that movie yet.",
-      "explanation": "The action of not seeing the movie has been true up to the present moment."
+      "sentence": "He has just finished his homework.",
+      "type": "Recent past action"
     },
     {
-      "sentence": "He has just arrived.",
-      "explanation": "The arrival happened very recently, and he is here now."
+      "sentence": "Have you ever eaten sushi?",
+      "type": "Question about experience"
+    },
+    {
+      "sentence": "We haven't seen that movie yet.",
+      "type": "Negative statement about experience"
     }
   ],
   "commonMistakes": [
-    "Using Simple Past instead of Present Perfect when the action has a present relevance (e.g., 'I ate breakfast this morning' vs. 'I have eaten breakfast this morning' – the latter emphasizes you are not hungry now).",
-    "Confusing 'since' and 'for'. 'Since' is used with a specific point in time (e.g., since 2020), while 'for' is used with a duration of time (e.g., for three years).",
-    "Incorrect past participle forms (e.g., 'I have went' instead of 'I have gone').",
-    "Using Present Perfect with specific past time markers like 'yesterday', 'last week', 'in 1999' (these usually require Simple Past)."
+    "Confusing Present Perfect with Simple Past: Using Simple Past when the action has a present result or continues to the present (e.g., 'I went to the store yesterday and bought milk' is correct, but 'I went to the store' when you mean you still have the milk you bought is not the best use of Present Perfect).",
+    "Incorrect Past Participle Forms: Using the base form or simple past form instead of the past participle (e.g., 'I have saw' instead of 'I have seen').",
+    "Incorrect use of 'have'/'has': Using 'have' with third-person singular subjects or vice-versa (e.g., 'He have gone' instead of 'He has gone').",
+    "Overuse of specific time markers with Present Perfect: While some time markers work, avoid specific past time markers like 'yesterday', 'last week', 'in 1999' with the Present Perfect, as these usually require the Simple Past."
   ],
-  "ieltsTip": "In IELTS Writing Task 2, use the Present Perfect to discuss trends, changes, or achievements that have occurred over a period of time and are still relevant today. For example, 'The internet has revolutionized communication...' or 'The government has implemented several new policies...'.  In Speaking, use it to talk about your experiences and background.",
+  "ieltsTip": "In IELTS Writing Task 1, the Present Perfect is invaluable for describing trends or changes over a period of time that extends up to the present. For example, 'The number of tourists has increased significantly since 2010.' In Speaking, use it to talk about your experiences, achievements, or things you have done recently.",
   "quiz": [
     {
-      "question": "Choose the correct form: She ______ to London twice.",
+      "question": "Choose the correct form of the verb to complete the sentence: She ______ her passport.",
       "options": [
-        "go",
-        "went",
-        "has gone",
-        "gone"
+        "lose",
+        "loses",
+        "lost",
+        "has lost"
       ],
-      "answer": "has gone"
+      "answer": "has lost"
     },
     {
-      "question": "Choose the correct form: They ______ a new car last month.",
+      "question": "Complete the sentence with the correct Present Perfect form: They ______ in London for five years.",
       "options": [
-        "have bought",
-        "bought",
-        "have buy",
-        "buyed"
+        "live",
+        "are living",
+        "lived",
+        "have lived"
       ],
-      "answer": "bought"
+      "answer": "have lived"
     },
     {
-      "question": "Choose the correct form: I ______ never ______ sushi before.",
+      "question": "Which sentence correctly uses the Present Perfect tense?",
       "options": [
-        "have, eat",
-        "has, eaten",
-        "have, eaten",
-        "had, eat"
+        "I have seen that movie yesterday.",
+        "Have you ever visited Australia?",
+        "He not finished his work yet.",
+        "We have go to the park last weekend."
       ],
-      "answer": "have, eaten"
+      "answer": "Have you ever visited Australia?"
     },
     {
-      "question": "Choose the correct form: ______ you ______ your keys?",
+      "question": "Fill in the blank with the appropriate auxiliary verb: ______ you ever tried Indonesian food?",
       "options": [
-        "Do, lost",
-        "Did, lose",
-        "Have, lost",
-        "Has, lose"
+        "Is",
+        "Do",
+        "Have",
+        "Are"
       ],
-      "answer": "Have, lost"
+      "answer": "Have"
     },
     {
-      "question": "Choose the correct form: He ______ for this company since 2018.",
+      "question": "Choose the sentence that describes an action that started in the past and continues to the present:",
       "options": [
-        "worked",
-        "has worked",
-        "work",
-        "working"
+        "He ate breakfast at 7 AM.",
+        "They are playing football now.",
+        "She has studied English for ten years.",
+        "I went to the market this morning."
       ],
-      "answer": "has worked"
+      "answer": "She has studied English for ten years."
     }
   ]
 }

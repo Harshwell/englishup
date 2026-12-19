@@ -1,151 +1,59 @@
 [
   {
-    "title": "AI's Transformative Role in Modern Education",
-    "topic": "Artificial Intelligence and Education",
-    "difficulty": "Intermediate",
-    "passage": "Artificial Intelligence (AI) is rapidly reshaping various sectors, and education is no exception.  Once confined to the realm of science fiction, AI technologies are now being integrated into classrooms and learning platforms worldwide, offering unprecedented opportunities for personalized learning and administrative efficiency.  One of the most significant impacts of AI in education is its ability to tailor learning experiences to individual student needs. AI-powered platforms can analyze a student's progress, identify areas where they struggle, and provide targeted resources and exercises. This adaptive learning approach moves away from the traditional one-size-fits-all model, allowing students to learn at their own pace and focus on mastering concepts rather than rushing through material.  Furthermore, AI can automate many time-consuming administrative tasks for educators. Grading multiple-choice tests, scheduling, and even providing initial feedback on written assignments can be handled by AI systems, freeing up teachers' valuable time to focus on more complex pedagogical activities, such as fostering critical thinking and providing one-on-one student support.\n\nHowever, the integration of AI in education is not without its challenges. Concerns about data privacy and security are paramount. As AI systems collect vast amounts of student data to personalize learning, robust measures are needed to protect this sensitive information from misuse or breaches. Another significant consideration is the potential for AI to exacerbate existing inequalities. If access to AI-powered educational tools is unevenly distributed, students in under-resourced schools or communities might be left behind, widening the digital divide.  Moreover, there's a debate about the extent to which AI should replace human interaction in education. While AI can offer efficient support, the nuanced guidance, emotional support, and mentorship that human teachers provide are irreplaceable.  The future of AI in education likely lies in a blended approach, where AI acts as a powerful assistant to educators, augmenting their capabilities rather than replacing them entirely.  This synergy promises to create a more effective, engaging, and equitable learning environment for all students.",
-    "vocabulary": [
-      {
-        "word": "reshaping",
-        "meaning": "changing the form or structure of something",
-        "example_sentence": "Technology is constantly reshaping the way we live and work."
-      },
-      {
-        "word": "confined",
-        "meaning": "limited to a particular place or type of activity",
-        "example_sentence": "For many years, AI was confined to academic research."
-      },
-      {
-        "word": "unprecedented",
-        "meaning": "never done or known before",
-        "example_sentence": "The company achieved unprecedented success this year."
-      },
-      {
-        "word": "tailor",
-        "meaning": "to make or adapt something for a particular purpose or person",
-        "example_sentence": "The curriculum can be tailored to meet the specific needs of each student."
-      },
-      {
-        "word": "adaptive learning",
-        "meaning": "an educational method that uses technology to adjust the learning experience based on a student's performance and needs",
-        "example_sentence": "Adaptive learning platforms can help students master difficult concepts."
-      },
-      {
-        "word": "automate",
-        "meaning": "to convert a process or control system to operate automatically",
-        "example_sentence": "AI can automate repetitive tasks in the workplace."
-      },
-      {
-        "word": "pedagogical",
-        "meaning": "relating to the method and practice of teaching",
-        "example_sentence": "Teachers need strong pedagogical skills to engage their students."
-      },
-      {
-        "word": "paramount",
-        "meaning": "more important than anything else; supreme",
-        "example_sentence": "Patient safety is of paramount importance in hospitals."
-      },
-      {
-        "word": "exacerbate",
-        "meaning": "to make a problem, bad situation, or negative feeling worse",
-        "example_sentence": "The new policy could exacerbate social tensions."
-      },
-      {
-        "word": "unevenly distributed",
-        "meaning": "not spread out equally",
-        "example_sentence": "Resources are often unevenly distributed between urban and rural areas."
-      },
-      {
-        "word": "nuanced",
-        "meaning": "having or showing a subtle difference or distinction",
-        "example_sentence": "The artist's work captured the nuanced emotions of the subject."
-      },
-      {
-        "word": "irreplaceable",
-        "meaning": "impossible to replace",
-        "example_sentence": "The skills of experienced teachers are often irreplaceable."
-      },
-      {
-        "word": "synergy",
-        "meaning": "the interaction or cooperation of two or more organizations, substances, or other agents to produce a combined effect greater than the sum of their separate effects",
-        "example_sentence": "The synergy between the two departments led to a successful project."
-      },
-      {
-        "word": "augment",
-        "meaning": "to make something greater by adding to it; increase",
-        "example_sentence": "The new software will augment the capabilities of the existing system."
-      }
-    ],
-    "questions": [
-      {
-        "type": "multiple_choice",
-        "question": "According to the passage, what is one of the primary benefits of AI in education?",
-        "options": [
-          "Reducing the cost of educational resources.",
-          "Providing a standardized curriculum for all students.",
-          "Personalizing learning experiences for individual students.",
-          "Eliminating the need for teachers altogether."
-        ],
-        "answer": "Providing a standardized curriculum for all students."
-      },
-      {
-        "type": "true_false_not_given",
-        "question": "AI can currently replace all the functions of a human teacher, including emotional support.",
-        "answer": "False"
-      },
-      {
-        "type": "sentence_completion",
-        "question": "AI-powered platforms can analyze a student's progress and identify areas where they struggle, allowing for ________ learning.",
-        "answer": "targeted"
-      },
-      {
-        "type": "matching_headings",
-        "question": "Which section of the passage discusses the potential negative consequences of AI in education?",
-        "answer": "The second paragraph"
-      },
-      {
-        "type": "summary_completion",
-        "question": "The passage suggests that the future of AI in education involves AI acting as a(n) ________ to educators, enhancing their abilities.",
-        "answer": "assistant"
-      }
-    ],
-    "ieltsTips": [
-      "For Multiple Choice questions, read the question carefully and identify keywords. Then, scan the passage for those keywords or synonyms. Eliminate options that are clearly incorrect based on the text.",
-      "For True/False/Not Given questions, pay close attention to the wording. If the statement is directly supported by the text, it's True. If it's contradicted, it's False. If the text doesn't provide enough information to confirm or deny the statement, it's Not Given.",
-      "For Sentence Completion questions, understand the context of the missing word. Scan the passage for the sentence or a similar one and choose the word that fits logically and grammatically.",
-      "For Matching Headings questions, read all the headings first. Then, read each paragraph and determine its main idea. Match the paragraph to the heading that best represents its topic.",
-      "For Summary Completion questions, identify the main points of the passage or a specific section. Use the provided words or phrases to complete the summary accurately, ensuring they fit the context and meaning."
-    ]
-  },
-  {
-    "title": "Working from Home: Is it Better?",
+    "title": "Working from Home: A New Way to Be Productive?",
     "topic": "Remote Work and Productivity",
     "difficulty": "Beginner",
-    "passage": "Many companies today allow employees to work from home, also known as remote work. This means people can do their jobs from their houses instead of going to an office.  Some people think remote work is very good because they have more freedom. They can wake up later and don't need to travel to work. This saves time and money.  Also, some people feel they can focus better at home because there are fewer distractions than in a busy office.  They can create a quiet space for themselves.  However, not everyone agrees.  Some managers worry that employees might not work as hard when they are not supervised.  They might chat with friends or watch TV.  It can also be harder for teams to communicate and work together when they are not in the same place.  Sometimes, people working from home feel lonely because they miss talking to their colleagues.  The best solution might be a mix of working at home and working in the office.",
+    "passage": "Many companies are now letting their employees work from home. This is called remote work or working from home. Some people like this because they can save time and money on travel. They also feel more comfortable in their own homes. \n\nWhen people work from home, they can often choose their own hours. This means they can start work when they feel most awake and focused. Some studies show that people can be more productive when they work remotely. This is because they have fewer distractions than in a busy office. They can focus on their tasks without loud colleagues or constant interruptions. \n\nHowever, remote work is not perfect for everyone. Some people miss the social interaction of an office. They might feel lonely or disconnected. It can also be harder to separate work from home life. The living room might become the office, and it's easy to keep working late. \n\nFor remote work to be successful, companies and employees need to communicate well. Clear goals and regular check-ins are important. Technology also plays a big role. Good internet and reliable computers help people do their jobs effectively. So, while working from home offers many benefits, it also requires careful planning and good communication to be truly productive.",
     "vocabulary": [
       {
         "word": "remote work",
-        "meaning": "working from home or another location away from the office"
+        "meaning": "working from a location other than the main office, usually home",
+        "indonesian_translation": "kerja jarak jauh"
       },
       {
-        "word": "freedom",
-        "meaning": "the power or right to act, speak, or think as one wants without any restraint"
+        "word": "productive",
+        "meaning": "achieving a lot; efficient",
+        "indonesian_translation": "produktif"
+      },
+      {
+        "word": "travel",
+        "meaning": "the action of going from one place to another",
+        "indonesian_translation": "perjalanan"
       },
       {
         "word": "distractions",
-        "meaning": "things that prevent someone from giving their attention to something"
+        "meaning": "things that prevent someone from giving their full attention to something",
+        "indonesian_translation": "gangguan"
       },
       {
-        "word": "supervised",
-        "meaning": "watched and directed someone or something"
+        "word": "interruptions",
+        "meaning": "stopping something from continuing for a short time",
+        "indonesian_translation": "interupsi, gangguan"
       },
       {
-        "word": "communicate",
-        "meaning": "share or exchange information, news, or ideas"
+        "word": "social interaction",
+        "meaning": "communicating with other people",
+        "indonesian_translation": "interaksi sosial"
       },
       {
-        "word": "lonely",
-        "meaning": "sad because you are alone or have no friends"
+        "word": "disconnected",
+        "meaning": "not feeling part of a group or place",
+        "indonesian_translation": "terputus, tidak terhubung"
+      },
+      {
+        "word": "communication",
+        "meaning": "the imparting or exchanging of information by speaking, writing, or using some other medium",
+        "indonesian_translation": "komunikasi"
+      },
+      {
+        "word": "goals",
+        "meaning": "the object of a person's ambition or effort; an aim or desired result",
+        "indonesian_translation": "tujuan"
+      },
+      {
+        "word": "effectively",
+        "meaning": "in a way that is successful and achieves what is intended",
+        "indonesian_translation": "secara efektif"
       }
     ],
     "questions": [
@@ -156,54 +64,58 @@
         "options": [
           "Office work",
           "Remote work",
-          "Team work",
-          "Supervised work"
+          "Travel work",
+          "Home study"
         ],
         "correct_answer": "Remote work"
       },
       {
         "id": 2,
-        "type": "true_false",
-        "question": "People who work from home save time because they don't travel.",
-        "answer": true
+        "type": "true_false_not_given",
+        "question": "Working from home can help people save time and money on travel.",
+        "answer": "True"
       },
       {
         "id": 3,
         "type": "short_answer",
-        "question": "What is one reason some people feel they can focus better at home?",
-        "answer": "fewer distractions"
+        "question": "According to the passage, what can people choose when they work from home?",
+        "answer": "their own hours"
       },
       {
         "id": 4,
         "type": "multiple_choice",
-        "question": "What is a worry some managers have about remote work?",
+        "question": "What is a potential problem with remote work mentioned in the passage?",
         "options": [
-          "Employees might be too happy.",
-          "Employees might not work as hard.",
-          "Employees might not communicate enough.",
-          "Employees might feel too much pressure."
+          "Too much social interaction",
+          "Feeling too connected to colleagues",
+          "Difficulty separating work from home life",
+          "Too many distractions from colleagues"
         ],
-        "correct_answer": "Employees might not work as hard."
+        "correct_answer": "Difficulty separating work from home life"
       },
       {
         "id": 5,
-        "type": "true_false",
-        "question": "Working from home can make people feel lonely because they miss their colleagues.",
-        "answer": true
+        "type": "short_answer",
+        "question": "What two things are important for successful remote work, besides communication?",
+        "answer": "clear goals and regular check-ins"
       }
     ],
     "ieltsTips": [
       {
-        "tip": "For True/False/Not Given questions, carefully read the question and find the exact information in the passage. If the passage says the opposite, it's False. If the information is not in the passage, it's Not Given.",
-        "category": "Reading Strategies"
+        "tip": "Read the questions first before reading the passage. This will help you know what information to look for.",
+        "indonesian_translation": "Baca pertanyaan terlebih dahulu sebelum membaca teks. Ini akan membantu Anda mengetahui informasi apa yang harus dicari."
       },
       {
-        "tip": "For multiple-choice questions, read the question and then scan the passage for keywords. Eliminate answers that are clearly wrong based on the passage.",
-        "category": "Reading Strategies"
+        "tip": "Pay attention to keywords in the questions and then scan the passage for those keywords or synonyms.",
+        "indonesian_translation": "Perhatikan kata kunci dalam pertanyaan, lalu pindai teks untuk menemukan kata kunci tersebut atau sinonimnya."
       },
       {
-        "tip": "Pay attention to synonyms and paraphrasing. The answer might not use the exact same words as in the question.",
-        "category": "Vocabulary and Understanding"
+        "tip": "For True/False/Not Given questions, remember: True means the statement is exactly in the text. False means the statement contradicts the text. Not Given means the information is not mentioned in the text.",
+        "indonesian_translation": "Untuk pertanyaan Benar/Salah/Tidak Diberikan, ingat: Benar berarti pernyataan tersebut ada persis di dalam teks. Salah berarti pernyataan tersebut bertentangan dengan teks. Tidak Diberikan berarti informasi tersebut tidak disebutkan dalam teks."
+      },
+      {
+        "tip": "For short answer questions, try to find the exact answer in the passage and write it down, usually a short phrase or a few words.",
+        "indonesian_translation": "Untuk pertanyaan jawaban singkat, cobalah temukan jawaban yang tepat di dalam teks dan tuliskan, biasanya berupa frasa pendek atau beberapa kata."
       }
     ]
   }

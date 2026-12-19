@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-13T07:52:24.308Z",
-  "savedCount": 7,
+  "generatedAt": "2026-12-19T21:54:28.165Z",
+  "savedCount": 6,
   "errors": [
+    "grammar:articles: invalid JSON",
+    "reading:Artificial Intelligence and Education: invalid JSON",
     "reading:Climate Change and Urban Planning: invalid JSON"
   ],
   "providers": {

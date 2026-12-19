@@ -1,146 +1,129 @@
 {
   "grammarChart": {
-    "title": "Passive Voice (be + past participle)",
-    "structure": "Subject + be (am/is/are/was/were/been/being) + Past Participle + (by + Agent - optional)",
-    "tenses": [
+    "title": "Passive Voice: be + Past Participle",
+    "structure": "Subject + be (is/am/are/was/were/been/being) + Past Participle (V3)",
+    "purpose": "To emphasize the action or the receiver of the action, rather than the doer.",
+    "activeVsPassive": [
       {
-        "tense": "Present Simple",
-        "active": "Someone cleans the room.",
-        "passive": "The room is cleaned (by someone)."
+        "active": "The chef cooks the meal.",
+        "passive": "The meal is cooked by the chef."
       },
       {
-        "tense": "Present Continuous",
-        "active": "Someone is cleaning the room.",
-        "passive": "The room is being cleaned (by someone)."
-      },
-      {
-        "tense": "Present Perfect",
-        "active": "Someone has cleaned the room.",
-        "passive": "The room has been cleaned (by someone)."
-      },
-      {
-        "tense": "Past Simple",
-        "active": "Someone cleaned the room.",
-        "passive": "The room was cleaned (by someone)."
-      },
-      {
-        "tense": "Past Continuous",
-        "active": "Someone was cleaning the room.",
-        "passive": "The room was being cleaned (by someone)."
-      },
-      {
-        "tense": "Past Perfect",
-        "active": "Someone had cleaned the room.",
-        "passive": "The room had been cleaned (by someone)."
-      },
-      {
-        "tense": "Future Simple",
-        "active": "Someone will clean the room.",
-        "passive": "The room will be cleaned (by someone)."
-      },
-      {
-        "tense": "Future Perfect",
-        "active": "Someone will have cleaned the room.",
-        "passive": "The room will have been cleaned (by someone)."
-      },
-      {
-        "tense": "Modal Verbs",
-        "active": "Someone must clean the room.",
-        "passive": "The room must be cleaned (by someone)."
+        "active": "The students wrote the essay.",
+        "passive": "The essay was written by the students."
       }
     ]
   },
-  "explanation": "The passive voice is used to emphasize the action or the object of the action, rather than the person or thing performing the action (the agent). It's formed by using a form of the verb 'to be' (am, is, are, was, were, been, being) followed by the past participle of the main verb. The agent, if mentioned, is usually introduced by the preposition 'by'.",
+  "explanation": "The passive voice is used when the focus of the sentence is on the object (the receiver of the action) rather than the subject (the doer of the action). It's formed by using a form of the verb 'to be' (is, am, are, was, were, been, being) followed by the past participle of the main verb.  We often use the passive voice when the doer of the action is unknown, unimportant, or obvious.",
   "keyRules": [
-    "**Focus on the action/object:** Use passive when the action or the recipient of the action is more important than the doer.",
-    "**Omit the agent:** The agent (the doer) is often omitted if it's unknown, unimportant, or obvious from the context.",
-    "**Forming the passive:** Combine the correct tense of 'to be' with the past participle of the main verb.",
-    "**Tense consistency:** Ensure the tense of 'to be' matches the original active sentence's tense."
+    "**Form:** The structure is always 'be' + past participle (V3).",
+    "**Tense Consistency:** The form of 'be' must match the tense of the original active sentence.",
+    "**Optional 'by' phrase:** The doer of the action can be included using 'by + agent' (e.g., 'by the teacher'), but it's often omitted.",
+    "**Transitive Verbs:** The passive voice is typically used with transitive verbs (verbs that take a direct object)."
   ],
   "azarNotes": [
-    "Think of the passive voice as 'turning the sentence inside out'. The object of the active sentence becomes the subject of the passive sentence.",
-    "Past participles can be regular (ending in -ed) or irregular (e.g., written, seen, done). You need to memorize irregular past participles.",
-    "In IELTS, passive voice often appears in academic writing (Task 1 and Task 2) and formal speaking to sound more objective and sophisticated."
+    "Think of 'be' as a helping verb that signals a passive construction. The main verb loses its active form and becomes a past participle.",
+    "Mastering past participles is crucial for forming the passive voice correctly.  Remember irregular verbs like 'write' (written), 'eat' (eaten), 'see' (seen)."
   ],
   "examples": [
     {
-      "active": "The company manufactures cars.",
-      "passive": "Cars are manufactured by the company."
+      "tense": "Present Simple",
+      "active": "They build houses.",
+      "passive": "Houses are built by them."
     },
     {
-      "active": "Scientists discovered a new planet.",
-      "passive": "A new planet was discovered by scientists."
+      "tense": "Past Simple",
+      "active": "The company hired new employees.",
+      "passive": "New employees were hired by the company."
     },
     {
-      "active": "The government is building new roads.",
-      "passive": "New roads are being built by the government."
+      "tense": "Present Continuous",
+      "active": "Someone is cleaning the windows.",
+      "passive": "The windows are being cleaned."
     },
     {
-      "active": "The report will be submitted tomorrow.",
-      "passive": "The report will be submitted tomorrow. (Agent omitted as it's implied or unimportant)"
+      "tense": "Past Continuous",
+      "active": "The students were discussing the topic.",
+      "passive": "The topic was being discussed by the students."
     },
     {
-      "active": "Mistakes have been made.",
-      "passive": "Mistakes have been made. (Common in apologies, agent often omitted)"
+      "tense": "Present Perfect",
+      "active": "The government has implemented new policies.",
+      "passive": "New policies have been implemented by the government."
+    },
+    {
+      "tense": "Past Perfect",
+      "active": "She had already finished the report.",
+      "passive": "The report had already been finished by her."
+    },
+    {
+      "tense": "Future Simple (will)",
+      "active": "The manager will approve the request.",
+      "passive": "The request will be approved by the manager."
+    },
+    {
+      "tense": "Modal Verbs (e.g., can, should, must)",
+      "active": "We must complete this task.",
+      "passive": "This task must be completed by us."
     }
   ],
   "commonMistakes": [
-    "**Incorrect 'be' verb:** Using the wrong form of 'to be' for the tense (e.g., 'The room is cleaned yesterday' instead of 'The room was cleaned yesterday').",
-    "**Using the base form instead of past participle:** 'The letter is write' instead of 'The letter is written'.",
-    "**Overusing passive voice:** Making sentences sound unnatural or too indirect when the active voice would be clearer.",
-    "**Incorrectly including the agent:** Sometimes forgetting to use 'by' or using it incorrectly."
+    "Using the simple past instead of the past participle (e.g., 'The book was wrote' instead of 'The book was written').",
+    "Incorrect form of 'be' for the tense (e.g., 'The car is repaired yesterday' instead of 'The car was repaired yesterday').",
+    "Forgetting to change the object of the active sentence into the subject of the passive sentence.",
+    "Using the passive voice with intransitive verbs (verbs that don't have an object, like 'sleep', 'arrive')."
   ],
-  "ieltsTip": "In IELTS Writing Task 1 (academic), the passive voice is crucial for describing processes and describing charts where the focus is on what happens or what is shown, not who does it. In Task 2, it can be used to present general statements or to discuss issues objectively. Aim for a balance; don't overuse it.",
+  "ieltsTip": "In IELTS Writing Task 2, the passive voice is very useful for presenting general truths, stating facts, or when discussing processes and procedures where the 'doer' is not important. For example, 'It is believed that...', 'Research has shown that...', 'The experiment was conducted under controlled conditions.'",
   "quiz": [
     {
-      "question": "Change the following sentence to passive voice: 'The chef prepares the meal.'",
+      "question": "Choose the correct passive form: The letter ______ yesterday.",
       "options": [
-        "The meal prepares the chef.",
-        "The meal is prepared by the chef.",
-        "The chef is prepared the meal.",
-        "The meal was prepared by the chef."
+        "was send",
+        "was sent",
+        "is sent",
+        "sent"
       ],
-      "correctAnswer": "The meal is prepared by the chef."
+      "answer": "was sent"
     },
     {
-      "question": "Which sentence is in the passive voice?",
+      "question": "Choose the correct passive form: English ______ in many countries.",
       "options": [
-        "She wrote the novel.",
-        "The novel was written by her.",
-        "She is writing the novel.",
-        "The novel is writing."
+        "is spoken",
+        "is speaking",
+        "speaks",
+        "is spoke"
       ],
-      "correctAnswer": "The novel was written by her."
+      "answer": "is spoken"
     },
     {
-      "question": "Complete the sentence with the correct passive form: 'The new bridge _______ next year.' (build)",
+      "question": "Choose the correct passive form: The decision ______ by the committee next week.",
       "options": [
-        "will build",
-        "will be building",
-        "will be built",
-        "is built"
+        "will be made",
+        "will make",
+        "is made",
+        "made"
       ],
-      "correctAnswer": "will be built"
+      "answer": "will be made"
     },
     {
-      "question": "Change the following sentence to passive voice: 'They have finished the project.'",
+      "question": "Choose the correct passive form: The cake ______ by my mother.",
       "options": [
-        "The project finished them.",
-        "The project has been finished by them.",
-        "The project is finished by them.",
-        "The project was finished by them."
+        "was bake",
+        "was baked",
+        "is baked",
+        "baked"
       ],
-      "correctAnswer": "The project has been finished by them."
+      "answer": "was baked"
     },
     {
-      "question": "In which sentence is the agent (the doer) omitted in the passive voice?",
+      "question": "Choose the correct passive form: The report ______ by the time the boss arrived.",
       "options": [
-        "The letter was delivered by the postman.",
-        "The cake was eaten.",
-        "He was praised by his teacher.",
-        "The house was painted."
+        "had finished",
+        "had been finished",
+        "was finished",
+        "has been finished"
       ],
-      "correctAnswer": "The cake was eaten."
+      "answer": "had been finished"
     }
   ]
 }
