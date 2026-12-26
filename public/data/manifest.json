@@ -1,16 +1,12 @@
 {
-  "generatedAt": "2026-12-26T13:38:15.974Z",
-  "version": "v3",
-  "sources": [
-    "DictionaryAPI.dev",
-    "Datamuse",
-    "Gemini",
-    "local seeds"
+  "generatedAt": "2026-12-26T22:38:22.713Z",
+  "savedCount": 7,
+  "errors": [
+    "reading:Artificial Intelligence and Education: invalid JSON",
+    "reading:Climate Change and Urban Planning: invalid JSON"
   ],
-  "features": [
-    "flashcards",
-    "grammar",
-    "vocabulary",
-    "reading"
-  ]
+  "providers": {
+    "gemini": true,
+    "secondaryAi": false
+  }
 }

@@ -1,64 +1,179 @@
 {
   "words": [
     {
-      "word": "significant",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: significant.",
-      "indonesian": "Arti significant dalam konteks pembelajaran IELTS.",
+      "word": "ubiquitous",
+      "pronunciation": "/juːˈbɪkwɪtəs/",
+      "partOfSpeech": "adjective",
+      "definition": "present, appearing, or found everywhere.",
+      "indonesian": "ada di mana-mana, umum",
+      "level": "C1",
+      "ieltsBand": "7.0+",
+      "example": "Smartphones have become ubiquitous in modern society, changing the way we communicate and access information.",
+      "collocations": [
+        "ubiquitous technology",
+        "ubiquitous presence",
+        "increasingly ubiquitous",
+        "become ubiquitous"
+      ],
+      "synonyms": [
+        "omnipresent",
+        "pervasive",
+        "universal",
+        "widespread"
+      ]
+    },
+    {
+      "word": "ameliorate",
+      "pronunciation": "/əˈmiːliəreɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to make something bad better.",
+      "indonesian": "memperbaiki, meringankan",
+      "level": "C1",
+      "ieltsBand": "7.0+",
+      "example": "Governments are implementing policies to ameliorate the effects of climate change on vulnerable communities.",
+      "collocations": [
+        "ameliorate the situation",
+        "ameliorate conditions",
+        "ameliorate poverty",
+        "seek to ameliorate"
+      ],
+      "synonyms": [
+        "improve",
+        "amend",
+        "better",
+        "mitigate"
+      ]
+    },
+    {
+      "word": "conducive",
+      "pronunciation": "/kənˈdjuːsɪv/",
+      "partOfSpeech": "adjective",
+      "definition": "making a certain situation or outcome likely or possible.",
+      "indonesian": "kondusif, menguntungkan",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "significant is often used in formal and academic English.",
+      "ieltsBand": "6.5+",
+      "example": "A quiet and organized study environment is highly conducive to academic success.",
       "collocations": [
-        "contribution",
-        "contributions",
-        "proportion",
-        "improvement"
+        "conducive to success",
+        "conducive to learning",
+        "conducive environment",
+        "not conducive to"
       ],
       "synonyms": [
-        "big",
-        "considerable",
-        "earthshaking",
-        "epoch-making"
+        "helpful",
+        "beneficial",
+        "favorable",
+        "advantageous"
       ]
     },
     {
-      "word": "allocate",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: allocate.",
-      "indonesian": "Arti allocate dalam konteks pembelajaran IELTS.",
+      "word": "disseminate",
+      "pronunciation": "/dɪˈsemɪneɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to spread or disperse (something, especially information) widely.",
+      "indonesian": "menyebarkan, menyiarkan",
       "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "allocate is often used in formal and academic English.",
+      "ieltsBand": "7.0+",
+      "example": "The internet has greatly facilitated the ability to disseminate information globally.",
       "collocations": [
-        "allocates",
-        "sar",
-        "allocation",
-        "efficiently"
+        "disseminate information",
+        "disseminate knowledge",
+        "disseminate findings",
+        "disseminate widely"
       ],
       "synonyms": [
-        "apportion"
+        "spread",
+        "circulate",
+        "propagate",
+        "broadcast"
       ]
     },
     {
-      "word": "enhance",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: enhance.",
-      "indonesian": "Arti enhance dalam konteks pembelajaran IELTS.",
+      "word": "paradigm",
+      "pronunciation": "/ˈpærədaɪm/",
+      "partOfSpeech": "noun",
+      "definition": "a typical example or pattern of something; a model.",
+      "indonesian": "paradigma, pola pikir",
       "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "enhance is often used in formal and academic English.",
+      "ieltsBand": "7.0+",
+      "example": "The scientific revolution marked a significant shift in the prevailing paradigm of understanding the universe.",
       "collocations": [
-        "competitiveness",
-        "capabilities",
-        "flavor",
-        "effectiveness"
+        "paradigm shift",
+        "new paradigm",
+        "prevailing paradigm",
+        "scientific paradigm"
       ],
       "synonyms": [
-        "heighten",
-        "raise"
+        "model",
+        "pattern",
+        "framework",
+        "template"
+      ]
+    },
+    {
+      "word": "mitigate",
+      "pronunciation": "/ˈmɪtɪɡeɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to make less severe, serious, or painful.",
+      "indonesian": "meringankan, mengurangi",
+      "level": "B2",
+      "ieltsBand": "6.5+",
+      "example": "International cooperation is essential to mitigate the risks associated with global pandemics.",
+      "collocations": [
+        "mitigate the impact",
+        "mitigate risks",
+        "mitigate the effects",
+        "mitigate damage"
+      ],
+      "synonyms": [
+        "alleviate",
+        "reduce",
+        "lessen",
+        "soften"
+      ]
+    },
+    {
+      "word": "robust",
+      "pronunciation": "/rəʊˈbʌst/",
+      "partOfSpeech": "adjective",
+      "definition": "strong and healthy; (of a system, organization, etc.) strong and unlikely to fail.",
+      "indonesian": "kuat, kokoh, tangguh",
+      "level": "B2",
+      "ieltsBand": "6.5+",
+      "example": "The company has developed a robust strategy to ensure its long-term growth and stability.",
+      "collocations": [
+        "robust economy",
+        "robust health",
+        "robust system",
+        "robust debate"
+      ],
+      "synonyms": [
+        "strong",
+        "sturdy",
+        "vigorous",
+        "resilient"
+      ]
+    },
+    {
+      "word": "exacerbate",
+      "pronunciation": "/ɪɡˈzæsərbeɪt/",
+      "partOfSpeech": "verb",
+      "definition": "to make a problem, bad situation, or negative feeling worse.",
+      "indonesian": "memperburuk, memperparah",
+      "level": "C1",
+      "ieltsBand": "7.0+",
+      "example": "The lack of adequate funding will only exacerbate the existing challenges in the healthcare sector.",
+      "collocations": [
+        "exacerbate the problem",
+        "exacerbate tensions",
+        "exacerbate conflict",
+        "tend to exacerbate"
+      ],
+      "synonyms": [
+        "worsen",
+        "aggravate",
+        "intensify",
+        "compound"
       ]
     }
   ]

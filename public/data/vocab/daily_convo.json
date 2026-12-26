@@ -1,47 +1,160 @@
 {
   "words": [
     {
-      "word": "reliable",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: reliable.",
-      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
+      "word": "hassle",
+      "pronunciation": "/ˈhæsəl/",
+      "partOfSpeech": "noun",
+      "definition": "Trouble or difficulty, especially when it involves a lot of effort or inconvenience.",
+      "indonesian": "keributan, kerepotan",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "reliable is often used in formal and academic English.",
+      "ieltsBand": 7,
+      "example": "Dealing with the bureaucracy was such a hassle.",
       "collocations": [
-        "indicator",
-        "unreliable",
-        "reliability",
-        "sources"
+        "avoid hassle",
+        "reduce hassle",
+        "save hassle",
+        "a lot of hassle",
+        "unnecessary hassle"
       ],
       "synonyms": [
-        "authentic",
-        "certain",
-        "dependable",
-        "faithful"
+        "inconvenience",
+        "trouble",
+        "difficulty",
+        "annoyance"
       ]
     },
     {
-      "word": "straightforward",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: straightforward.",
-      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
+      "word": "vibe",
+      "pronunciation": "/vaɪb/",
+      "partOfSpeech": "noun",
+      "definition": "The atmosphere or feeling that a place or situation has.",
+      "indonesian": "suasana, nuansa",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "straightforward is often used in formal and academic English.",
+      "ieltsBand": 7,
+      "example": "This café has a really relaxed vibe.",
       "collocations": [
-        "calculation",
-        "honest",
-        "manner",
-        "algorithm"
+        "good vibe",
+        "bad vibe",
+        "positive vibe",
+        "negative vibe",
+        "get a vibe"
       ],
       "synonyms": [
-        "aboveboard",
-        "direct",
-        "square",
-        "straight"
+        "atmosphere",
+        "mood",
+        "feeling",
+        "aura"
+      ]
+    },
+    {
+      "word": "catch up",
+      "pronunciation": "/kætʃ ʌp/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To talk to someone who you have not seen for some time and find out what they have been doing.",
+      "indonesian": "bertemu untuk bertukar cerita",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "Let's meet for coffee next week and catch up.",
+      "collocations": [
+        "catch up with someone",
+        "catch up on news",
+        "catch up on work"
+      ],
+      "synonyms": [
+        "reunite",
+        "get together",
+        "reconnect"
+      ]
+    },
+    {
+      "word": "hang out",
+      "pronunciation": "/hæŋ aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To spend time relaxing or socializing informally.",
+      "indonesian": "nongkrong, menghabiskan waktu bersama",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "We usually hang out at the park on weekends.",
+      "collocations": [
+        "hang out with someone",
+        "hang out at a place"
+      ],
+      "synonyms": [
+        "socialize",
+        "spend time",
+        "chill"
+      ]
+    },
+    {
+      "word": "figure out",
+      "pronunciation": "/ˈfɪɡər aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To understand or solve something.",
+      "indonesian": "memecahkan, mencari tahu",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "I can't figure out how to use this new app.",
+      "collocations": [
+        "figure out a problem",
+        "figure out a solution",
+        "figure out a way"
+      ],
+      "synonyms": [
+        "solve",
+        "understand",
+        "resolve",
+        "deduce"
+      ]
+    },
+    {
+      "word": "chill out",
+      "pronunciation": "/tʃɪl aʊt/",
+      "partOfSpeech": "phrasal verb",
+      "definition": "To relax and stop worrying.",
+      "indonesian": "bersantai, menenangkan diri",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "You need to chill out and stop stressing about the exam.",
+      "collocations": [
+        "chill out with someone",
+        "chill out at home"
+      ],
+      "synonyms": [
+        "relax",
+        "unwind",
+        "take it easy"
+      ]
+    },
+    {
+      "word": "go for it",
+      "pronunciation": "/ɡoʊ fər ɪt/",
+      "partOfSpeech": "idiom",
+      "definition": "To encourage someone to do something they want to do, especially if it is challenging.",
+      "indonesian": "lakukan saja, coba saja",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "You should apply for that job, go for it!",
+      "collocations": [],
+      "synonyms": [
+        "give it a shot",
+        "take the plunge",
+        "try your best"
+      ]
+    },
+    {
+      "word": "no big deal",
+      "pronunciation": "/noʊ bɪɡ ˈdiːl/",
+      "partOfSpeech": "idiom",
+      "definition": "Something that is not important or worrying.",
+      "indonesian": "bukan masalah besar",
+      "level": "B2",
+      "ieltsBand": 7,
+      "example": "Don't worry about being a few minutes late, it's no big deal.",
+      "collocations": [],
+      "synonyms": [
+        "it's fine",
+        "no problem",
+        "never mind"
       ]
     }
   ]

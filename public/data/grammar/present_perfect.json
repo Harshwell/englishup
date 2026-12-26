@@ -1,91 +1,177 @@
 {
-  "explanation": "Present Perfect Tense digunakan untuk menyatakan suatu tindakan atau kejadian yang telah terjadi di masa lalu dan masih memiliki hubungan atau relevansi dengan masa sekarang. Ini bisa berarti tindakan tersebut baru saja selesai, telah terjadi berkali-kali, atau memiliki hasil yang terlihat saat ini.",
+  "grammarChart": {
+    "title": "Present Perfect Tense",
+    "structure": {
+      "positive": "Subject + have/has + Past Participle (V3)",
+      "negative": "Subject + have/has + not + Past Participle (V3)",
+      "question": "Have/Has + Subject + Past Participle (V3)?"
+    },
+    "auxiliaryVerbs": {
+      "have": [
+        "I",
+        "you",
+        "we",
+        "they"
+      ],
+      "has": [
+        "he",
+        "she",
+        "it"
+      ]
+    },
+    "pastParticipleExamples": {
+      "regular": "work - worked, play - played, study - studied",
+      "irregular": "go - gone, see - seen, eat - eaten, do - done, write - written"
+    }
+  },
+  "explanation": "The Present Perfect tense connects the past with the present. It describes actions or states that started in the past and continue to the present, or actions that happened at an unspecified time in the past but have a result or relevance in the present.  We use 'have' with I, you, we, they, and 'has' with he, she, it.",
   "keyRules": [
-    "Bentuk positif: Subjek + have/has + Past Participle (Verb 3)",
-    "Bentuk negatif: Subjek + have/has + not + Past Participle (Verb 3)",
-    "Bentuk tanya: Have/Has + Subjek + Past Participle (Verb 3)?",
-    "Gunakan 'have' untuk subjek I, you, we, they, dan subjek jamak.",
-    "Gunakan 'has' untuk subjek he, she, it, dan subjek tunggal.",
-    "Past Participle adalah bentuk ketiga dari kata kerja (misalnya: go - went - gone, eat - ate - eaten, play - played - played)."
+    {
+      "ruleNumber": 1,
+      "description": "To express an action or state that began in the past and continues up to the present. Often used with 'for' (a period of time) and 'since' (a specific point in time).",
+      "keywords": [
+        "for",
+        "since",
+        "all day/morning/week"
+      ]
+    },
+    {
+      "ruleNumber": 2,
+      "description": "To talk about experiences or events that happened at an unspecified time in the past. The exact time is not important, but the experience itself is.",
+      "keywords": [
+        "ever",
+        "never",
+        "before",
+        "already",
+        "yet"
+      ]
+    },
+    {
+      "ruleNumber": 3,
+      "description": "To describe an action that happened in the past but has a result or consequence in the present.",
+      "keywords": [
+        "just",
+        "recently",
+        "now",
+        "so"
+      ]
+    },
+    {
+      "ruleNumber": 4,
+      "description": "To talk about changes or developments over time.",
+      "keywords": [
+        "become",
+        "grow",
+        "increase",
+        "decrease"
+      ]
+    }
   ],
+  "azarNotes": "In Indonesian, the concept of 'sudah' or 'telah' often translates to the Present Perfect. Be careful not to overuse the simple past when the connection to the present is important. For IELTS, mastering the nuances of 'for' and 'since' is crucial.",
   "examples": [
     {
-      "sentence": "I have finished my homework.",
-      "translation": "Saya sudah menyelesaikan pekerjaan rumah saya."
+      "type": "Rule 1 (Duration)",
+      "sentence": "She has lived in Jakarta for ten years.",
+      "translation": "Dia sudah tinggal di Jakarta selama sepuluh tahun."
     },
     {
-      "sentence": "She has lived in Jakarta for five years.",
-      "translation": "Dia sudah tinggal di Jakarta selama lima tahun."
+      "type": "Rule 1 (Starting Point)",
+      "sentence": "They have known each other since 2010.",
+      "translation": "Mereka sudah saling kenal sejak tahun 2010."
     },
     {
-      "sentence": "They have never seen such a beautiful sunset.",
-      "translation": "Mereka belum pernah melihat matahari terbenam yang begitu indah."
+      "type": "Rule 2 (Experience)",
+      "sentence": "Have you ever eaten sushi?",
+      "translation": "Apakah kamu pernah makan sushi?"
     },
     {
-      "sentence": "Have you ever been to Bali?",
-      "translation": "Apakah kamu pernah ke Bali?"
+      "type": "Rule 2 (Unspecified Past)",
+      "sentence": "I have seen that movie before.",
+      "translation": "Saya sudah pernah menonton film itu sebelumnya."
     },
     {
-      "sentence": "He hasn't called me yet.",
-      "translation": "Dia belum menelepon saya."
+      "type": "Rule 3 (Result)",
+      "sentence": "He has lost his keys, so he can't get into the house.",
+      "translation": "Dia sudah kehilangan kuncinya, jadi dia tidak bisa masuk rumah."
+    },
+    {
+      "type": "Rule 3 (Recent Action)",
+      "sentence": "We have just finished our homework.",
+      "translation": "Kami baru saja menyelesaikan PR kami."
+    },
+    {
+      "type": "Rule 4 (Change)",
+      "sentence": "The climate has become much warmer.",
+      "translation": "Iklim sudah menjadi jauh lebih hangat."
     }
   ],
   "commonMistakes": [
-    "Menggunakan Simple Past Tense padahal seharusnya Present Perfect, terutama ketika ada kata 'already', 'yet', 'just', 'ever', 'never'. Contoh salah: 'I ate breakfast already.' (Seharusnya: 'I have already eaten breakfast.')",
-    "Salah menggunakan 'have' dan 'has'. Contoh salah: 'She have finished.' (Seharusnya: 'She has finished.')",
-    "Lupa menggunakan Past Participle (Verb 3). Contoh salah: 'He go to the store.' (Seharusnya: 'He has gone to the store.')",
-    "Menggunakan Present Perfect untuk kejadian yang sudah selesai di masa lalu tanpa hubungan dengan masa kini (gunakan Simple Past). Contoh salah: 'I have visited London last year.' (Seharusnya: 'I visited London last year.')"
+    {
+      "mistake": "Using Simple Past instead of Present Perfect when the action has a present result or is an experience.",
+      "example": "Incorrect: I ate breakfast this morning. (If the time is specific and finished, simple past is fine. But if you're emphasizing the 'fullness' now, present perfect is better: I have eaten breakfast this morning, so I'm not hungry.)",
+      "correction": "Correct: I have eaten breakfast this morning."
+    },
+    {
+      "mistake": "Confusing 'for' and 'since'.",
+      "example": "Incorrect: She has lived here since 2015 years.",
+      "correction": "Correct: She has lived here for 2015 years. OR She has lived here since 2015."
+    },
+    {
+      "mistake": "Incorrect past participle form.",
+      "example": "Incorrect: He has went to the store.",
+      "correction": "Correct: He has gone to the store."
+    },
+    {
+      "mistake": "Using 'ago' with Present Perfect.",
+      "example": "Incorrect: I have seen him two days ago.",
+      "correction": "Correct: I saw him two days ago."
+    }
   ],
-  "ieltsTip": "Dalam IELTS Writing dan Speaking, Present Perfect sangat berguna untuk membicarakan pengalaman, pencapaian, perubahan yang terjadi dari waktu ke waktu, atau situasi yang dimulai di masa lalu dan berlanjut hingga sekarang. Perhatikan penggunaan kata keterangan waktu seperti 'since', 'for', 'already', 'yet', 'just', 'ever', 'never' untuk memperkuat penggunaan tenses ini.",
+  "ieltsTip": "In IELTS Writing Task 1 (Academic), the Present Perfect is extremely useful for describing trends and changes over a period of time (e.g., 'The population has increased significantly since 1990'). In Writing Task 2 and Speaking, use it to discuss experiences, changes, or ongoing situations.",
   "quiz": [
     {
-      "question": "Complete the sentence: She ______ (visit) Paris three times.",
+      "question": "Fill in the blank with the correct form of the verb: She ______ (study) English for three years.",
       "options": [
-        "visits",
-        "visited",
-        "has visited",
-        "is visiting"
+        "studies",
+        "studied",
+        "has studied",
+        "is studying"
       ],
-      "answer": "has visited"
+      "correctAnswer": "has studied"
     },
     {
-      "question": "Complete the sentence: They ______ (not finish) the project yet.",
-      "options": [
-        "don't finish",
-        "didn't finish",
-        "haven't finished",
-        "aren't finishing"
-      ],
-      "answer": "haven't finished"
-    },
-    {
-      "question": "Choose the correct sentence: A) I have saw that movie. B) I have seen that movie. C) I saw that movie.",
+      "question": "Choose the correct sentence: A) I have never seen a live concert. B) I never saw a live concert.",
       "options": [
         "A",
-        "B",
-        "C"
+        "B"
       ],
-      "answer": "B"
+      "correctAnswer": "A"
     },
     {
-      "question": "Complete the sentence: ______ you ever ______ (eat) sushi?",
+      "question": "Fill in the blank with the correct preposition ('for' or 'since'): They have been married ______ 2005.",
       "options": [
-        "Do, eat",
-        "Did, ate",
-        "Have, eaten",
-        "Are, eating"
+        "for",
+        "since"
       ],
-      "answer": "Have, eaten"
+      "correctAnswer": "since"
     },
     {
-      "question": "Complete the sentence: My brother ______ (live) here since 2010.",
+      "question": "Which sentence best describes a completed action with a present result? A) He broke his leg last year. B) He has broken his leg.",
       "options": [
-        "lives",
-        "lived",
-        "has lived",
-        "is living"
+        "A",
+        "B"
       ],
-      "answer": "has lived"
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Fill in the blank with the correct form of the verb: ______ you ever ______ (visit) Bali?",
+      "options": [
+        "Did, visited",
+        "Have, visited",
+        "Do, visit",
+        "Has, visit"
+      ],
+      "correctAnswer": "Have, visited"
     }
   ]
 }

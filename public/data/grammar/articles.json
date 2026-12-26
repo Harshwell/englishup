@@ -1,119 +1,149 @@
 {
-  "explanation": "Artikel dalam bahasa Inggris (a, an, the, dan zero article) adalah kata-kata kecil yang mendahului kata benda untuk menunjukkan apakah kata benda tersebut spesifik atau tidak. Memahami penggunaannya sangat penting untuk tata bahasa yang benar dan kejelasan komunikasi.",
+  "grammarChart": {
+    "title": "Articles: a, an, the, and Zero Article",
+    "sections": [
+      {
+        "article": "a/an",
+        "meaning": "Used to refer to a non-specific, singular, countable noun.  'a' before consonant sounds, 'an' before vowel sounds.",
+        "use": "Introducing a noun for the first time, referring to one item in a category, referring to frequency or rate."
+      },
+      {
+        "article": "the",
+        "meaning": "Used to refer to a specific noun that is known to both the speaker/writer and the listener/reader.",
+        "use": "Referring to something already mentioned, unique items, superlatives, certain geographical features, specific groups."
+      },
+      {
+        "article": "Zero Article (Ø)",
+        "meaning": "No article is used before certain nouns.",
+        "use": "Plural countable nouns in a general sense, uncountable nouns in a general sense, abstract nouns in a general sense, proper nouns (names of people, most countries, cities, continents), meals, languages, academic subjects, days of the week, months, holidays."
+      }
+    ]
+  },
+  "explanation": "Articles are small words that come before nouns. They tell us whether the noun is specific or non-specific, singular or plural.  Understanding their correct usage is crucial for clear and accurate English communication, especially in academic writing and formal speaking required for IELTS.",
   "keyRules": [
-    {
-      "article": "a",
-      "rule": "Digunakan sebelum kata benda tunggal yang dapat dihitung (countable noun) yang dimulai dengan bunyi konsonan. Menunjukkan sesuatu yang umum atau tidak spesifik.",
-      "example": "a book, a car, a university (bunyi 'y' seperti konsonan)"
-    },
-    {
-      "article": "an",
-      "rule": "Digunakan sebelum kata benda tunggal yang dapat dihitung (countable noun) yang dimulai dengan bunyi vokal. Menunjukkan sesuatu yang umum atau tidak spesifik.",
-      "example": "an apple, an hour (bunyi 'h' tidak diucapkan), an umbrella"
-    },
-    {
-      "article": "the",
-      "rule": "Digunakan sebelum kata benda tunggal atau jamak, yang dapat dihitung atau tidak dapat dihitung, ketika kata benda tersebut spesifik atau sudah diketahui oleh pendengar/pembaca. Ini bisa karena disebutkan sebelumnya, unik, atau didefinisikan oleh frasa atau klausa.",
-      "example": "the book I lent you, the sun, the best student, the president"
-    },
-    {
-      "article": "Zero Article",
-      "rule": "Tidak menggunakan artikel sama sekali. Digunakan sebelum kata benda jamak yang umum, kata benda yang tidak dapat dihitung yang umum, nama orang, nama tempat (umumnya), bahasa, mata pelajaran, dan beberapa ungkapan tetap.",
-      "example": "Dogs are friendly. Water is essential. John lives in London. I speak Indonesian. I study mathematics. at home, by car"
-    }
+    "Use 'a' before words starting with a consonant sound (e.g., a book, a university - 'u' sounds like 'y').",
+    "Use 'an' before words starting with a vowel sound (e.g., an apple, an hour - 'h' is silent).",
+    "Use 'the' when the noun is specific and already known or identifiable.",
+    "Use 'the' for unique things (e.g., the sun, the moon, the internet).",
+    "Use 'the' with superlatives (e.g., the best, the tallest).",
+    "Do not use articles with plural nouns or uncountable nouns when speaking generally.",
+    "Do not use articles with most proper nouns (names of people, cities, countries).",
+    "Be mindful of exceptions, especially with geographical names (e.g., the United States, the Netherlands)."
+  ],
+  "azarNotes": [
+    "The choice between 'a' and 'an' depends on the *sound* of the first letter, not the letter itself.  Think 'a university' (yoo-nee-ver-si-tee) vs. 'an umbrella' (um-brel-la).",
+    "The 'zero article' is often the most challenging for learners.  Focus on the general vs. specific distinction.  If you can replace it with 'some' or 'any' in a general context, you likely don't need an article.",
+    "Context is king! The meaning you want to convey will often dictate which article (or no article) to use."
   ],
   "examples": [
     {
-      "sentence": "I saw **a** cat in the garden.",
-      "explanation": "'a cat' karena kucingnya umum dan belum disebutkan sebelumnya."
+      "sentence": "I saw **a** dog in the park.",
+      "explanation": "'a dog' - referring to one, non-specific dog."
     },
     {
-      "sentence": "She ate **an** orange.",
-      "explanation": "'an orange' karena 'orange' dimulai dengan bunyi vokal."
+      "sentence": "I saw **the** dog that chased me yesterday.",
+      "explanation": "'the dog' - referring to a specific dog already identified."
     },
     {
-      "sentence": "Can you pass me **the** salt?",
-      "explanation": "'the salt' karena garam yang spesifik di meja."
+      "sentence": "**An** elephant is a large animal.",
+      "explanation": "'An elephant' - introducing a singular, countable noun. 'e' sound."
     },
     {
-      "sentence": "**The** moon is bright tonight.",
-      "explanation": "'the moon' karena bulan adalah objek unik."
+      "sentence": "She is **an** honest person.",
+      "explanation": "'an honest' - 'h' is silent, so it's a vowel sound."
     },
     {
-      "sentence": "**Children** love playing.",
-      "explanation": "Zero article sebelum 'children' karena merujuk pada anak-anak secara umum."
+      "sentence": "**The** Eiffel Tower is in Paris.",
+      "explanation": "'The Eiffel Tower' - a unique landmark."
     },
     {
-      "sentence": "He drinks **coffee** every morning.",
-      "explanation": "Zero article sebelum 'coffee' karena merujuk pada kopi secara umum (kata benda tidak dapat dihitung)."
+      "sentence": "He is **the** best student in the class.",
+      "explanation": "'the best' - superlative adjective."
     },
     {
-      "sentence": "She is **a** doctor.",
-      "explanation": "'a doctor' karena profesi umum."
+      "sentence": "**Books** are important for learning.",
+      "explanation": "'Books' - plural noun, general meaning, zero article."
     },
     {
-      "sentence": "He is **the** doctor who treated my father.",
-      "explanation": "'the doctor' karena dokter spesifik yang merawat ayah saya."
+      "sentence": "**Water** is essential for life.",
+      "explanation": "'Water' - uncountable noun, general meaning, zero article."
+    },
+    {
+      "sentence": "She studies **mathematics** at university.",
+      "explanation": "'mathematics' - academic subject, zero article."
+    },
+    {
+      "sentence": "They went to **Japan** last year.",
+      "explanation": "'Japan' - proper noun (country), zero article."
+    },
+    {
+      "sentence": "We usually have **dinner** at 7 PM.",
+      "explanation": "'dinner' - meal, zero article."
     }
   ],
   "commonMistakes": [
-    "Menggunakan 'a' atau 'an' sebelum kata benda jamak atau tidak dapat dihitung.",
-    "Menggunakan 'the' ketika merujuk pada sesuatu secara umum.",
-    "Lupa menggunakan 'the' untuk hal-hal unik (misalnya, the sun, the sky).",
-    "Kesalahan dalam menentukan bunyi awal (misalnya, 'a university' bukan 'an university').",
-    "Menggunakan artikel ketika seharusnya zero article (misalnya, 'a happiness' seharusnya 'happiness')."
+    "Using 'a' or 'an' with plural or uncountable nouns when a general meaning is intended (e.g., 'I like apples' not 'I like an apples').",
+    "Using 'the' with proper nouns that don't require it (e.g., 'the John' instead of 'John').",
+    "Incorrectly using 'a'/'an' based on the spelling rather than the sound (e.g., 'a umbrella').",
+    "Omitting 'the' when referring to unique or specific items (e.g., 'Sun is bright' instead of 'The sun is bright').",
+    "Overusing articles with abstract nouns in a general sense (e.g., 'The happiness is important' instead of 'Happiness is important')."
   ],
-  "ieltsTip": "Dalam IELTS Writing dan Speaking, perhatikan penggunaan artikel Anda. Penggunaan yang konsisten dan benar menunjukkan penguasaan tata bahasa yang baik. Perhatikan konteks: apakah Anda berbicara tentang sesuatu yang spesifik atau umum? Gunakan 'the' untuk hal-hal yang sudah jelas bagi pembaca/pendengar, dan zero article untuk konsep umum atau kategori.",
+  "ieltsTip": "In IELTS Writing Task 2, be precise. Use 'the' to refer to specific concepts or issues you've introduced. In Task 1, use 'a/an' for initial mentions of singular countable items and 'the' for specific features of charts or graphs. Be careful with generalizations using zero article for plural/uncountable nouns.",
   "quiz": [
     {
-      "question": "Please give me ______ book on the table.",
+      "question": "Please pass me ______ salt.",
       "options": [
         "a",
         "an",
         "the",
-        "no article"
+        "Ø"
       ],
-      "answer": "the"
+      "answer": "the",
+      "explanation": "We are referring to a specific salt shaker, likely on the table."
     },
     {
-      "question": "She wants to buy ______ new car.",
+      "question": "She is ______ excellent musician.",
       "options": [
         "a",
         "an",
         "the",
-        "no article"
+        "Ø"
       ],
-      "answer": "a"
+      "answer": "an",
+      "explanation": "'excellent' starts with a vowel sound."
     },
     {
-      "question": "______ honesty is ______ best policy.",
-      "options": [
-        "a, a",
-        "an, the",
-        "the, the",
-        "no article, the"
-      ],
-      "answer": "no article, the"
-    },
-    {
-      "question": "I had ______ apple for breakfast.",
+      "question": "______ Mount Everest is the highest mountain in the world.",
       "options": [
         "a",
         "an",
         "the",
-        "no article"
+        "Ø"
       ],
-      "answer": "an"
+      "answer": "Ø",
+      "explanation": "Proper noun (mountain name) generally takes no article."
     },
     {
-      "question": "______ Eiffel Tower is in Paris.",
+      "question": "He wants to study ______ engineering at university.",
       "options": [
         "a",
         "an",
         "the",
-        "no article"
+        "Ø"
       ],
-      "answer": "the"
+      "answer": "Ø",
+      "explanation": "'engineering' is an academic subject."
+    },
+    {
+      "question": "I need to buy ______ new laptop.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "Ø"
+      ],
+      "answer": "a",
+      "explanation": "Referring to one, non-specific laptop."
     }
   ]
 }

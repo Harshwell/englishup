@@ -2,44 +2,174 @@
   "words": [
     {
       "word": "algorithm",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: algorithm.",
-      "indonesian": "Arti algorithm dalam konteks pembelajaran IELTS.",
+      "pronunciation": "/ˈælɡərɪðəm/",
+      "partOfSpeech": "noun",
+      "definition": "a set of rules or instructions that a computer follows in order to solve a problem or perform a task.",
+      "indonesian": "algoritma",
       "level": "B2",
-      "ieltsBand": "6.5-7.0",
-      "example": "algorithm is often used in formal and academic English.",
+      "ieltsBand": "7.0",
+      "example": "Machine learning relies heavily on complex algorithms to identify patterns in data.",
       "collocations": [
-        "algorithms",
-        "iterative",
-        "compute",
-        "recursive"
+        "complex algorithm",
+        "search algorithm",
+        "sorting algorithm",
+        "design an algorithm",
+        "develop an algorithm"
       ],
       "synonyms": [
-        "algorithmic program",
-        "algorithmic rule"
+        "procedure",
+        "process",
+        "method",
+        "routine"
       ]
     },
     {
-      "word": "bias",
-      "pronunciation": "",
-      "partOfSpeech": "word",
-      "definition": "Useful English word: bias.",
-      "indonesian": "Arti bias dalam konteks pembelajaran IELTS.",
-      "level": "C1",
-      "ieltsBand": "7.0-7.5",
-      "example": "bias is often used in formal and academic English.",
+      "word": "automation",
+      "pronunciation": "/ˌɔːtəˈmeɪʃən/",
+      "partOfSpeech": "noun",
+      "definition": "the use of machines and technology to carry out a task or process with minimal human intervention.",
+      "indonesian": "otomatisasi",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "The widespread automation in manufacturing has led to increased efficiency but also concerns about job displacement.",
       "collocations": [
-        "biases",
-        "estimator",
-        "biased",
-        "diode"
+        "industrial automation",
+        "process automation",
+        "home automation",
+        "achieve automation",
+        "implement automation"
       ],
       "synonyms": [
-        "diagonal",
-        "oblique",
-        "predetermine",
-        "prejudice"
+        "mechanization",
+        "robotics",
+        "self-operation"
+      ]
+    },
+    {
+      "word": "big data",
+      "pronunciation": "/ˌbɪɡ ˈdeɪtə/",
+      "partOfSpeech": "noun",
+      "definition": "extremely large amounts of data that can be analyzed computationally to reveal patterns, trends, and associations, especially relating to human behavior and interactions.",
+      "indonesian": "big data (data besar)",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Companies are increasingly using big data analytics to understand customer preferences and market trends.",
+      "collocations": [
+        "analyze big data",
+        "manage big data",
+        "big data analytics",
+        "handle big data",
+        "process big data"
+      ],
+      "synonyms": [
+        "vast datasets",
+        "large-scale data"
+      ]
+    },
+    {
+      "word": "cloud computing",
+      "pronunciation": "/ˌklaʊd kəmˈpjuːtɪŋ/",
+      "partOfSpeech": "noun",
+      "definition": "the practice of using a network of remote servers hosted on the Internet to store, manage, and process data, rather than a local server or a personal computer.",
+      "indonesian": "komputasi awan",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Cloud computing offers scalability and flexibility, allowing businesses to access resources on demand.",
+      "collocations": [
+        "access cloud computing",
+        "deploy cloud computing",
+        "cloud computing services",
+        "cloud computing platform",
+        "migrate to cloud computing"
+      ],
+      "synonyms": [
+        "online computing",
+        "remote computing"
+      ]
+    },
+    {
+      "word": "cybersecurity",
+      "pronunciation": "/ˌsaɪbər sɪˈkjʊərəti/",
+      "partOfSpeech": "noun",
+      "definition": "the practice of protecting systems, networks, and programs from digital attacks.",
+      "indonesian": "keamanan siber",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "Robust cybersecurity measures are essential to protect sensitive information from hackers.",
+      "collocations": [
+        "enhance cybersecurity",
+        "breach cybersecurity",
+        "cybersecurity threats",
+        "cybersecurity measures",
+        "cybersecurity expert"
+      ],
+      "synonyms": [
+        "information security",
+        "network security"
+      ]
+    },
+    {
+      "word": "machine learning",
+      "pronunciation": "/məˈʃiːn ˈlɜːnɪŋ/",
+      "partOfSpeech": "noun",
+      "definition": "a type of artificial intelligence that allows systems to learn from data and improve their performance over time without being explicitly programmed.",
+      "indonesian": "pembelajaran mesin",
+      "level": "C1",
+      "ieltsBand": "7.5",
+      "example": "Machine learning algorithms are being used in everything from spam filters to medical diagnosis.",
+      "collocations": [
+        "apply machine learning",
+        "develop machine learning",
+        "machine learning models",
+        "machine learning techniques",
+        "supervised machine learning"
+      ],
+      "synonyms": [
+        "AI learning",
+        "computational learning"
+      ]
+    },
+    {
+      "word": "neural network",
+      "pronunciation": "/ˌnjʊərəl ˈnetwɜːk/",
+      "partOfSpeech": "noun",
+      "definition": "a computational model inspired by the structure and function of biological neural networks, used in machine learning for pattern recognition and prediction.",
+      "indonesian": "jaringan saraf tiruan",
+      "level": "C1",
+      "ieltsBand": "7.5",
+      "example": "Deep neural networks have revolutionized image and speech recognition technology.",
+      "collocations": [
+        "train a neural network",
+        "design a neural network",
+        "deep neural network",
+        "artificial neural network",
+        "complex neural network"
+      ],
+      "synonyms": [
+        "artificial neuron",
+        "connectionist model"
+      ]
+    },
+    {
+      "word": "scalability",
+      "pronunciation": "/ˌskeɪləˈbɪləti/",
+      "partOfSpeech": "noun",
+      "definition": "the ability of a system, network, or process to handle a growing amount of work, or its potential to be enlarged to accommodate that growth.",
+      "indonesian": "skalabilitas",
+      "level": "B2",
+      "ieltsBand": "7.0",
+      "example": "The software's scalability is a key factor for businesses expecting rapid expansion.",
+      "collocations": [
+        "ensure scalability",
+        "achieve scalability",
+        "system scalability",
+        "network scalability",
+        "platform scalability"
+      ],
+      "synonyms": [
+        "expandability",
+        "flexibility",
+        "adaptability"
       ]
     }
   ]

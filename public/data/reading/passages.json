@@ -1,217 +1,116 @@
 [
   {
-    "title": "AI in the Classroom: Revolutionizing Learning",
-    "topic": "Artificial Intelligence and Education",
-    "difficulty": "intermediate",
-    "passage": "The integration of Artificial Intelligence (AI) into educational settings is no longer a futuristic concept; it is a rapidly evolving reality. AI offers the potential to personalize learning experiences, catering to the unique pace and style of each student. Intelligent tutoring systems, for instance, can adapt their teaching methods based on a student's performance, providing targeted support and challenging them appropriately. This adaptive learning approach can help bridge achievement gaps and ensure that no student is left behind. Furthermore, AI can automate administrative tasks for educators, such as grading multiple-choice quizzes and managing student data, freeing up valuable time for more impactful interactions and lesson planning. \n\nBeyond personalized learning, AI is also transforming the way educational content is created and delivered. Natural Language Processing (NLP) allows AI to analyze vast amounts of text, generating summaries, identifying key themes, and even creating new learning materials. This can lead to more engaging and dynamic content, incorporating multimedia elements and interactive exercises. AI-powered tools can also provide instant feedback on student work, offering suggestions for improvement in areas like grammar, spelling, and even critical thinking. This immediate feedback loop is crucial for reinforcing learning and fostering a growth mindset. \n\nHowever, the widespread adoption of AI in education is not without its challenges. Concerns about data privacy and security are paramount, as educational institutions will be handling sensitive student information. Ensuring equitable access to AI-powered tools is another significant hurdle, as disparities in technology infrastructure could exacerbate existing inequalities. Moreover, the role of the teacher in an AI-enhanced classroom needs careful consideration. While AI can augment teaching, it cannot replace the invaluable human connection, empathy, and mentorship that educators provide. The focus should be on a symbiotic relationship where AI supports teachers, allowing them to concentrate on the more nuanced and human aspects of education.",
-    "vocabulary": [
-      {
-        "word": "integration",
-        "definition": "the process of combining two or more things so that they work together"
-      },
-      {
-        "word": "futuristic",
-        "definition": "relating to or characteristic of the future"
-      },
-      {
-        "word": "personalize",
-        "definition": "to design or produce something to meet someone's individual needs or preferences"
-      },
-      {
-        "word": "cater",
-        "definition": "to provide what is needed or wanted"
-      },
-      {
-        "word": "intelligent tutoring systems",
-        "definition": "computer systems that provide personalized instruction and feedback to students"
-      },
-      {
-        "word": "adaptive learning",
-        "definition": "an educational method that uses technology to adjust the learning experience to the individual needs of each student"
-      },
-      {
-        "word": "achievement gaps",
-        "definition": "differences in academic performance between different groups of students"
-      },
-      {
-        "word": "automate",
-        "definition": "to convert a manual process into one performed by machines or computers"
-      },
-      {
-        "word": "impactful",
-        "definition": "having a strong effect on someone or something"
-      },
-      {
-        "word": "Natural Language Processing (NLP)",
-        "definition": "a field of computer science and artificial intelligence concerned with the interaction between computers and human (natural) languages"
-      },
-      {
-        "word": "symbiotic",
-        "definition": "relating to or characterized by symbiosis (a mutually beneficial relationship between different people or things)"
-      }
-    ],
-    "questions": [
-      {
-        "type": "multiple_choice",
-        "question": "According to the passage, what is a primary benefit of AI in education?",
-        "options": [
-          "Reducing the cost of education",
-          "Personalizing learning experiences for students",
-          "Replacing the need for teachers",
-          "Standardizing curriculum across all schools"
-        ],
-        "answer": "Personalizing learning experiences for students"
-      },
-      {
-        "type": "true_false_not_given",
-        "question": "Intelligent tutoring systems are designed to teach all students at the same pace.",
-        "answer": "False"
-      },
-      {
-        "type": "fill_in_the_blanks",
-        "question": "AI can automate administrative tasks for educators, such as grading ___________ quizzes.",
-        "answer": "multiple-choice"
-      },
-      {
-        "type": "multiple_choice",
-        "question": "What technology allows AI to analyze text and generate learning materials?",
-        "options": [
-          "Machine Learning",
-          "Computer Vision",
-          "Natural Language Processing (NLP)",
-          "Robotics"
-        ],
-        "answer": "Natural Language Processing (NLP)"
-      },
-      {
-        "type": "true_false_not_given",
-        "question": "The passage suggests that AI will completely replace the role of human teachers.",
-        "answer": "False"
-      },
-      {
-        "type": "fill_in_the_blanks",
-        "question": "Concerns about ___________ privacy and security are paramount with the adoption of AI in education.",
-        "answer": "data"
-      },
-      {
-        "type": "multiple_choice",
-        "question": "Which of the following is identified as a challenge for AI in education?",
-        "options": [
-          "Lack of student interest",
-          "Over-reliance on traditional teaching methods",
-          "Ensuring equitable access to AI tools",
-          "The cost of AI hardware"
-        ],
-        "answer": "Ensuring equitable access to AI tools"
-      },
-      {
-        "type": "true_false_not_given",
-        "question": "AI-powered tools can provide immediate feedback on student work.",
-        "answer": "True"
-      }
-    ],
-    "ieltsTips": [
-      "Read the passage carefully to understand the main ideas and supporting details.",
-      "Pay attention to keywords in the questions and scan the passage for them.",
-      "For True/False/Not Given questions, carefully distinguish between statements that are directly supported by the text (True), contradicted by the text (False), or not mentioned in the text (Not Given).",
-      "For fill-in-the-blanks, ensure your answer is concise and fits grammatically and contextually into the sentence.",
-      "For multiple-choice questions, eliminate clearly incorrect options before selecting your final answer."
-    ]
-  },
-  {
-    "title": "The Rise of Remote Work",
+    "title": "Working from Home: Is It Better?",
     "topic": "Remote Work and Productivity",
-    "difficulty": "beginner",
-    "passage": "Remote work, also known as working from home or telecommuting, has become increasingly popular. Many companies now allow their employees to work from outside the traditional office. This offers several benefits. For employees, it can mean more flexibility in their schedules and less time spent commuting. This can lead to a better work-life balance. For employers, it can sometimes reduce office costs, such as rent and utilities.  However, remote work also presents challenges. It can be harder for teams to collaborate effectively when they are not in the same physical space.  Some employees might find it difficult to stay motivated and focused without the structure of an office environment.  Companies need to find ways to ensure that productivity remains high, whether employees are in the office or working remotely.  This often involves using technology for communication and project management.",
+    "difficulty": "Beginner",
+    "passage": "The way many people work has changed a lot. More and more people are now working from their homes instead of going to an office every day. This is called remote work or working from home. \n\nSome people think working from home is great. They say they can focus better because there are fewer distractions than in a busy office. They might have a quiet space at home where they can concentrate on their tasks. Also, they don't spend time traveling to and from work, which saves them time and energy. This extra time can be used for other things, like exercise or spending time with family.\n\nHowever, working from home can also be difficult for some. It can be hard to separate work life from home life. Sometimes, people might feel lonely because they don't see their colleagues every day. Also, not everyone has a good internet connection or a comfortable place to work at home. This can make it harder to do their job well. \n\nMany studies have looked at whether remote work makes people more or less productive. The results are often mixed. Some studies show that remote workers are more productive because they have more control over their day and fewer interruptions. Other studies suggest that face-to-face interaction in an office can lead to better teamwork and creativity. \n\nUltimately, whether remote work is better for productivity depends on the person, the job, and the company. For some, it's a dream come true, offering flexibility and focus. For others, the office environment might be more suitable for their work style and well-being.",
     "vocabulary": [
       {
         "word": "remote work",
-        "definition": "working from a location other than the main office, usually from home."
-      },
-      {
-        "word": "telecommuting",
-        "definition": "another term for remote work."
-      },
-      {
-        "word": "flexibility",
-        "definition": "the ability to change or be changed easily."
-      },
-      {
-        "word": "commuting",
-        "definition": "the regular journey between one's home and place of work."
-      },
-      {
-        "word": "work-life balance",
-        "definition": "the state of having a healthy equilibrium between professional and personal life."
-      },
-      {
-        "word": "collaborate",
-        "definition": "to work together with someone on a project or activity."
-      },
-      {
-        "word": "motivated",
-        "definition": "having a strong reason to do something."
+        "meaning": "working from a place other than the office, usually home"
       },
       {
         "word": "productivity",
-        "definition": "the rate at which goods are produced or work is completed."
+        "meaning": "the rate at which goods are produced or work is completed"
+      },
+      {
+        "word": "distractions",
+        "meaning": "things that prevent you from concentrating"
+      },
+      {
+        "word": "concentrate",
+        "meaning": "to focus all your attention on something"
+      },
+      {
+        "word": "traveling",
+        "meaning": "going from one place to another"
+      },
+      {
+        "word": "separate",
+        "meaning": "to keep things apart"
+      },
+      {
+        "word": "lonely",
+        "meaning": "feeling sad because you are alone or have no friends"
+      },
+      {
+        "word": "colleagues",
+        "meaning": "people who you work with"
+      },
+      {
+        "word": "ultimately",
+        "meaning": "in the end; finally"
+      },
+      {
+        "word": "flexibility",
+        "meaning": "the ability to change or be changed easily"
       }
     ],
     "questions": [
       {
-        "type": "True/False/Not Given",
-        "question": "Remote work means employees always work from home.",
-        "answer": "False"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "One benefit of remote work for employees is less commuting.",
-        "answer": "True"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "Remote work can reduce office costs for employers.",
-        "answer": "True"
-      },
-      {
-        "type": "True/False/Not Given",
-        "question": "Collaboration is always easier with remote work.",
-        "answer": "False"
-      },
-      {
-        "type": "Multiple Choice",
-        "question": "What can be a challenge for employees working remotely?",
+        "id": 1,
+        "type": "multiple_choice",
+        "question": "What is another name for working from home?",
         "options": [
-          "More time for hobbies",
-          "Difficulty staying motivated",
-          "Reduced work hours",
-          "Easier communication"
+          "Office work",
+          "Remote work",
+          "Teamwork",
+          "Travel work"
         ],
-        "answer": "Difficulty staying motivated"
-      }
-    ],
-    "ieltsTips": [
-      "Read the passage carefully before answering the questions.",
-      "Pay attention to keywords in the questions and find them in the passage.",
-      "For True/False/Not Given questions, 'False' means the passage contradicts the statement, and 'Not Given' means the information is not present in the passage."
-    ]
-  },
-  {
-    "title": "Cities and Climate Planning",
-    "topic": "Cities and Climate Planning",
-    "difficulty": "advanced",
-    "passage": "Cities and Climate Planning is an important topic for IELTS preparation. This fallback passage keeps the app usable when live generation is unavailable.",
-    "vocabulary": [
+        "answer": "Remote work"
+      },
       {
-        "word": "relevant",
-        "definition": "connected to the topic",
-        "indonesian": "relevan"
+        "id": 2,
+        "type": "true_false_not_given",
+        "question": "People who work from home always have more distractions than in an office.",
+        "answer": "False"
+      },
+      {
+        "id": 3,
+        "type": "short_answer",
+        "question": "According to the passage, what is one benefit of not traveling to work?",
+        "answer": "Saves time and energy"
+      },
+      {
+        "id": 4,
+        "type": "multiple_choice",
+        "question": "What is one difficulty of working from home mentioned in the passage?",
+        "options": [
+          "Having too many colleagues",
+          "Too much social interaction",
+          "Feeling lonely",
+          "Good internet connection"
+        ],
+        "answer": "Feeling lonely"
+      },
+      {
+        "id": 5,
+        "type": "true_false_not_given",
+        "question": "All studies show that remote workers are more productive.",
+        "answer": "False"
       }
     ],
-    "questions": [],
     "ieltsTips": [
-      "Identify the main idea first.",
-      "Watch out for paraphrases, not only repeated words."
+      {
+        "tip": "Read the questions first! This will help you know what information to look for in the passage.",
+        "focus": "Reading Strategy"
+      },
+      {
+        "tip": "Pay attention to keywords in the questions and find them (or similar words) in the passage.",
+        "focus": "Scanning and Skimming"
+      },
+      {
+        "tip": "For True/False/Not Given questions, carefully check if the statement is exactly supported by the text (True), contradicted by the text (False), or not mentioned at all (Not Given).",
+        "focus": "Question Types"
+      },
+      {
+        "tip": "For short answer questions, try to use words directly from the passage if possible.",
+        "focus": "Answer Formulation"
+      },
+      {
+        "tip": "Don't spend too much time on one difficult question. If you are stuck, move on and come back later.",
+        "focus": "Time Management"
+      }
     ]
   }
 ]
