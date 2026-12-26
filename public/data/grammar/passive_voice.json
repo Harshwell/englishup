@@ -1,129 +1,67 @@
 {
-  "grammarChart": {
-    "title": "Passive Voice: be + Past Participle",
-    "structure": "Subject + be (is/am/are/was/were/been/being) + Past Participle (V3)",
-    "purpose": "To emphasize the action or the receiver of the action, rather than the doer.",
-    "activeVsPassive": [
-      {
-        "active": "The chef cooks the meal.",
-        "passive": "The meal is cooked by the chef."
-      },
-      {
-        "active": "The students wrote the essay.",
-        "passive": "The essay was written by the students."
-      }
-    ]
-  },
-  "explanation": "The passive voice is used when the focus of the sentence is on the object (the receiver of the action) rather than the subject (the doer of the action). It's formed by using a form of the verb 'to be' (is, am, are, was, were, been, being) followed by the past participle of the main verb.  We often use the passive voice when the doer of the action is unknown, unimportant, or obvious.",
+  "explanation": "Kalimat pasif (Passive Voice) dalam Bahasa Inggris digunakan ketika fokus kalimat adalah pada objek yang menerima tindakan, bukan pada subjek yang melakukan tindakan. Struktur dasar kalimat pasif adalah 'be' (dalam bentuk yang sesuai dengan subjek dan waktu) + past participle (kata kerja bentuk ketiga).",
   "keyRules": [
-    "**Form:** The structure is always 'be' + past participle (V3).",
-    "**Tense Consistency:** The form of 'be' must match the tense of the original active sentence.",
-    "**Optional 'by' phrase:** The doer of the action can be included using 'by + agent' (e.g., 'by the teacher'), but it's often omitted.",
-    "**Transitive Verbs:** The passive voice is typically used with transitive verbs (verbs that take a direct object)."
-  ],
-  "azarNotes": [
-    "Think of 'be' as a helping verb that signals a passive construction. The main verb loses its active form and becomes a past participle.",
-    "Mastering past participles is crucial for forming the passive voice correctly.  Remember irregular verbs like 'write' (written), 'eat' (eaten), 'see' (seen)."
+    "Identifikasi subjek dan objek dalam kalimat aktif.",
+    "Jadikan objek dari kalimat aktif sebagai subjek dari kalimat pasif.",
+    "Gunakan bentuk 'be' yang sesuai dengan subjek baru dan tense kalimat.",
+    "Ubah kata kerja utama menjadi bentuk past participle (verb 3).",
+    "Jika subjek asli ingin disebutkan, gunakan 'by' + subjek asli."
   ],
   "examples": [
     {
-      "tense": "Present Simple",
-      "active": "They build houses.",
-      "passive": "Houses are built by them."
+      "active": "The students completed the assignment.",
+      "passive": "The assignment was completed by the students."
     },
     {
-      "tense": "Past Simple",
-      "active": "The company hired new employees.",
-      "passive": "New employees were hired by the company."
+      "active": "The chef is preparing the meal.",
+      "passive": "The meal is being prepared by the chef."
     },
     {
-      "tense": "Present Continuous",
-      "active": "Someone is cleaning the windows.",
-      "passive": "The windows are being cleaned."
+      "active": "They will build a new bridge.",
+      "passive": "A new bridge will be built by them."
     },
     {
-      "tense": "Past Continuous",
-      "active": "The students were discussing the topic.",
-      "passive": "The topic was being discussed by the students."
-    },
-    {
-      "tense": "Present Perfect",
-      "active": "The government has implemented new policies.",
-      "passive": "New policies have been implemented by the government."
-    },
-    {
-      "tense": "Past Perfect",
-      "active": "She had already finished the report.",
-      "passive": "The report had already been finished by her."
-    },
-    {
-      "tense": "Future Simple (will)",
-      "active": "The manager will approve the request.",
-      "passive": "The request will be approved by the manager."
-    },
-    {
-      "tense": "Modal Verbs (e.g., can, should, must)",
-      "active": "We must complete this task.",
-      "passive": "This task must be completed by us."
+      "active": "Someone stole my wallet.",
+      "passive": "My wallet was stolen."
     }
   ],
   "commonMistakes": [
-    "Using the simple past instead of the past participle (e.g., 'The book was wrote' instead of 'The book was written').",
-    "Incorrect form of 'be' for the tense (e.g., 'The car is repaired yesterday' instead of 'The car was repaired yesterday').",
-    "Forgetting to change the object of the active sentence into the subject of the passive sentence.",
-    "Using the passive voice with intransitive verbs (verbs that don't have an object, like 'sleep', 'arrive')."
+    "Menggunakan bentuk 'be' yang salah (misalnya, 'is' untuk past tense).",
+    "Lupa mengubah kata kerja utama menjadi past participle.",
+    "Menggunakan 'to be' + infinitive (misalnya, 'is to complete') bukan 'be' + past participle.",
+    "Menghilangkan 'be' sama sekali."
   ],
-  "ieltsTip": "In IELTS Writing Task 2, the passive voice is very useful for presenting general truths, stating facts, or when discussing processes and procedures where the 'doer' is not important. For example, 'It is believed that...', 'Research has shown that...', 'The experiment was conducted under controlled conditions.'",
+  "ieltsTip": "Dalam IELTS Writing Task 2, kalimat pasif sering digunakan untuk memberikan kesan yang lebih formal dan objektif, terutama ketika Anda ingin menekankan hasil atau proses daripada siapa yang melakukannya. Gunakan secara strategis untuk variasi dan formalitas.",
   "quiz": [
     {
-      "question": "Choose the correct passive form: The letter ______ yesterday.",
+      "question": "Change to passive voice: The company hired many new employees last year.",
       "options": [
-        "was send",
-        "was sent",
-        "is sent",
-        "sent"
+        "Many new employees were hired by the company last year.",
+        "Many new employees hired the company last year.",
+        "The company was hired by many new employees last year.",
+        "Last year, many new employees hired the company."
       ],
-      "answer": "was sent"
+      "answer": "Many new employees were hired by the company last year."
     },
     {
-      "question": "Choose the correct passive form: English ______ in many countries.",
+      "question": "Change to passive voice: The scientists are conducting an experiment.",
       "options": [
-        "is spoken",
-        "is speaking",
-        "speaks",
-        "is spoke"
+        "An experiment is conducting by the scientists.",
+        "An experiment is being conducted by the scientists.",
+        "The scientists are being conducted by an experiment.",
+        "An experiment conducted the scientists."
       ],
-      "answer": "is spoken"
+      "answer": "An experiment is being conducted by the scientists."
     },
     {
-      "question": "Choose the correct passive form: The decision ______ by the committee next week.",
+      "question": "Choose the correct passive form: The report ______ by the manager yesterday.",
       "options": [
-        "will be made",
-        "will make",
-        "is made",
-        "made"
+        "is written",
+        "was written",
+        "wrote",
+        "is writing"
       ],
-      "answer": "will be made"
-    },
-    {
-      "question": "Choose the correct passive form: The cake ______ by my mother.",
-      "options": [
-        "was bake",
-        "was baked",
-        "is baked",
-        "baked"
-      ],
-      "answer": "was baked"
-    },
-    {
-      "question": "Choose the correct passive form: The report ______ by the time the boss arrived.",
-      "options": [
-        "had finished",
-        "had been finished",
-        "was finished",
-        "has been finished"
-      ],
-      "answer": "had been finished"
+      "answer": "was written"
     }
   ]
 }

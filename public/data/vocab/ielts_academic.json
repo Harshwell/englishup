@@ -1,174 +1,64 @@
 {
   "words": [
     {
-      "word": "ubiquitous",
-      "pronunciation": "/juːˈbɪkwɪtəs/",
-      "partOfSpeech": "adjective",
-      "definition": "present, appearing, or found everywhere.",
-      "indonesian": "ada di mana-mana",
-      "level": "C1",
-      "ieltsBand": "7+",
-      "example": "Smartphones have become ubiquitous in modern society, transforming the way we communicate and access information.",
-      "collocations": [
-        "ubiquitous technology",
-        "ubiquitous presence",
-        "ubiquitous in society"
-      ],
-      "synonyms": [
-        "omnipresent",
-        "pervasive",
-        "universal",
-        "widespread"
-      ]
-    },
-    {
-      "word": "mitigate",
-      "pronunciation": "/ˈmɪtɪɡeɪt/",
-      "partOfSpeech": "verb",
-      "definition": "make less severe, serious, or painful.",
-      "indonesian": "meredakan, mengurangi",
+      "word": "significant",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: significant.",
+      "indonesian": "Arti significant dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7+",
-      "example": "Governments are implementing policies to mitigate the effects of climate change.",
+      "ieltsBand": "6.5-7.0",
+      "example": "significant is often used in formal and academic English.",
       "collocations": [
-        "mitigate the impact",
-        "mitigate the risk",
-        "mitigate the severity",
-        "mitigate the effects"
+        "contribution",
+        "contributions",
+        "proportion",
+        "improvement"
       ],
       "synonyms": [
-        "alleviate",
-        "lessen",
-        "reduce",
-        "diminish"
+        "big",
+        "considerable",
+        "earthshaking",
+        "epoch-making"
       ]
     },
     {
-      "word": "paradigm",
-      "pronunciation": "/ˈpærədaɪm/",
-      "partOfSpeech": "noun",
-      "definition": "a typical example or pattern of something; a model.",
-      "indonesian": "paradigma, pola pikir",
+      "word": "allocate",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: allocate.",
+      "indonesian": "Arti allocate dalam konteks pembelajaran IELTS.",
       "level": "C1",
-      "ieltsBand": "7+",
-      "example": "The discovery of DNA marked a significant paradigm shift in the field of biology.",
+      "ieltsBand": "7.0-7.5",
+      "example": "allocate is often used in formal and academic English.",
       "collocations": [
-        "paradigm shift",
-        "scientific paradigm",
-        "new paradigm"
+        "allocates",
+        "sar",
+        "allocation",
+        "efficiently"
       ],
       "synonyms": [
-        "model",
-        "pattern",
-        "framework",
-        "standard"
+        "apportion"
       ]
     },
     {
-      "word": "discrepancy",
-      "pronunciation": "/dɪˈskrepənsi/",
-      "partOfSpeech": "noun",
-      "definition": "a lack of compatibility or similarity between two or more facts.",
-      "indonesian": "perbedaan, ketidaksesuaian",
-      "level": "B2",
-      "ieltsBand": "7+",
-      "example": "There is a significant discrepancy between the reported figures and the actual outcome.",
-      "collocations": [
-        "significant discrepancy",
-        "noticeable discrepancy",
-        "discrepancy in data",
-        "discrepancy between"
-      ],
-      "synonyms": [
-        "difference",
-        "inconsistency",
-        "disparity",
-        "variation"
-      ]
-    },
-    {
-      "word": "substantiate",
-      "pronunciation": "/səbˈstænʃieɪt/",
-      "partOfSpeech": "verb",
-      "definition": "provide evidence to support or prove the truth of.",
-      "indonesian": "membuktikan, menguatkan",
+      "word": "enhance",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: enhance.",
+      "indonesian": "Arti enhance dalam konteks pembelajaran IELTS.",
       "level": "C1",
-      "ieltsBand": "7+",
-      "example": "The researcher failed to substantiate their claims with sufficient evidence.",
+      "ieltsBand": "7.0-7.5",
+      "example": "enhance is often used in formal and academic English.",
       "collocations": [
-        "substantiate a claim",
-        "substantiate a theory",
-        "substantiate with evidence"
+        "competitiveness",
+        "capabilities",
+        "flavor",
+        "effectiveness"
       ],
       "synonyms": [
-        "verify",
-        "confirm",
-        "endorse",
-        "validate"
-      ]
-    },
-    {
-      "word": "advocate",
-      "pronunciation": "/ˈædvəkeɪt/",
-      "partOfSpeech": "verb",
-      "definition": "publicly recommend or support.",
-      "indonesian": "menganjurkan, mendukung",
-      "level": "B2",
-      "ieltsBand": "7+",
-      "example": "Many scientists advocate for stricter environmental regulations.",
-      "collocations": [
-        "advocate for",
-        "strongly advocate",
-        "advocate change"
-      ],
-      "synonyms": [
-        "support",
-        "endorse",
-        "champion",
-        "promote"
-      ]
-    },
-    {
-      "word": "empirical",
-      "pronunciation": "/ɪmˈpɪrɪkl/",
-      "partOfSpeech": "adjective",
-      "definition": "based on, concerned with, or verifiable by observation or experience rather than theory or pure logic.",
-      "indonesian": "empiris, berdasarkan pengalaman",
-      "level": "C1",
-      "ieltsBand": "7+",
-      "example": "The study's findings are based on empirical evidence gathered from extensive fieldwork.",
-      "collocations": [
-        "empirical evidence",
-        "empirical research",
-        "empirical data"
-      ],
-      "synonyms": [
-        "observational",
-        "experimental",
-        "practical",
-        "evidence-based"
-      ]
-    },
-    {
-      "word": "subtle",
-      "pronunciation": "/ˈsʌtl/",
-      "partOfSpeech": "adjective",
-      "definition": "so delicate or precise as to be difficult to analyze or describe.",
-      "indonesian": "halus, samar",
-      "level": "B2",
-      "ieltsBand": "7+",
-      "example": "There were subtle differences in the two samples that were only noticeable upon close inspection.",
-      "collocations": [
-        "subtle difference",
-        "subtle hint",
-        "subtle change",
-        "subtle effect"
-      ],
-      "synonyms": [
-        "delicate",
-        "faint",
-        "nuanced",
-        "understated"
+        "heighten",
+        "raise"
       ]
     }
   ]

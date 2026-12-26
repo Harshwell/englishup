@@ -1,175 +1,45 @@
 {
   "words": [
     {
-      "word": "Algorithm",
-      "pronunciation": "/ˈælɡərɪðəm/",
-      "partOfSpeech": "noun",
-      "definition": "A set of rules or instructions followed by a computer to solve a problem or perform a task.",
-      "indonesian": "Algoritma",
+      "word": "algorithm",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: algorithm.",
+      "indonesian": "Arti algorithm dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "The search engine uses a complex algorithm to rank websites.",
+      "ieltsBand": "6.5-7.0",
+      "example": "algorithm is often used in formal and academic English.",
       "collocations": [
-        "complex algorithm",
-        "search algorithm",
-        "learning algorithm",
-        "design an algorithm",
-        "follow an algorithm"
+        "algorithms",
+        "iterative",
+        "compute",
+        "recursive"
       ],
       "synonyms": [
-        "procedure",
-        "process",
-        "method",
-        "formula"
+        "algorithmic program",
+        "algorithmic rule"
       ]
     },
     {
-      "word": "Automation",
-      "pronunciation": "/ˌɔːtəˈmeɪʃən/",
-      "partOfSpeech": "noun",
-      "definition": "The use of technology to carry out a task with minimal human intervention.",
-      "indonesian": "Otomatisasi",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "Automation in manufacturing has led to increased efficiency.",
-      "collocations": [
-        "industrial automation",
-        "process automation",
-        "increase automation",
-        "reduce automation",
-        "benefit from automation"
-      ],
-      "synonyms": [
-        "mechanization",
-        "robotics",
-        "self-operation"
-      ]
-    },
-    {
-      "word": "Big Data",
-      "pronunciation": "/bɪɡ ˈdeɪtə/",
-      "partOfSpeech": "noun phrase",
-      "definition": "Extremely large amounts of data that can be analyzed computationally to reveal patterns, trends, and associations, especially relating to human behavior and interactions.",
-      "indonesian": "Big Data",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "Companies are investing heavily in analyzing big data to understand customer preferences.",
-      "collocations": [
-        "analyze big data",
-        "collect big data",
-        "manage big data",
-        "big data analytics",
-        "volume of big data"
-      ],
-      "synonyms": [
-        "vast datasets",
-        "large-scale data"
-      ]
-    },
-    {
-      "word": "Machine Learning",
-      "pronunciation": "/məˈʃiːn ˈlɜːnɪŋ/",
-      "partOfSpeech": "noun phrase",
-      "definition": "A type of artificial intelligence that enables systems to learn from data and improve their performance without being explicitly programmed.",
-      "indonesian": "Pembelajaran Mesin",
-      "level": "B2",
-      "ieltsBand": "7.0",
-      "example": "Machine learning algorithms are used in recommendation systems.",
-      "collocations": [
-        "deep machine learning",
-        "supervised machine learning",
-        "apply machine learning",
-        "develop machine learning",
-        "machine learning model"
-      ],
-      "synonyms": [
-        "AI learning",
-        "computational learning"
-      ]
-    },
-    {
-      "word": "Neural Network",
-      "pronunciation": "/ˈnjʊərəl ˈnetwɜːk/",
-      "partOfSpeech": "noun phrase",
-      "definition": "A computational model that mimics the structure and function of the human brain, consisting of interconnected nodes (neurons) that process information.",
-      "indonesian": "Jaringan Saraf Tiruan",
+      "word": "bias",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: bias.",
+      "indonesian": "Arti bias dalam konteks pembelajaran IELTS.",
       "level": "C1",
-      "ieltsBand": "7.5",
-      "example": "The neural network was trained to recognize images with high accuracy.",
+      "ieltsBand": "7.0-7.5",
+      "example": "bias is often used in formal and academic English.",
       "collocations": [
-        "artificial neural network",
-        "deep neural network",
-        "train a neural network",
-        "design a neural network",
-        "complex neural network"
+        "biases",
+        "estimator",
+        "biased",
+        "diode"
       ],
       "synonyms": [
-        "artificial brain",
-        "computational network"
-      ]
-    },
-    {
-      "word": "Predictive Analytics",
-      "pronunciation": "/prɪˈdɪktɪv ˌænəˈlɪtɪks/",
-      "partOfSpeech": "noun phrase",
-      "definition": "The use of data, statistical algorithms, and machine learning techniques to identify the likelihood of future outcomes based on historical data.",
-      "indonesian": "Analitik Prediktif",
-      "level": "C1",
-      "ieltsBand": "7.5",
-      "example": "Predictive analytics can help businesses forecast sales trends.",
-      "collocations": [
-        "advanced predictive analytics",
-        "apply predictive analytics",
-        "perform predictive analytics",
-        "predictive analytics software",
-        "predictive analytics model"
-      ],
-      "synonyms": [
-        "forecasting",
-        "prognostication"
-      ]
-    },
-    {
-      "word": "Scalability",
-      "pronunciation": "/ˌskeɪləˈbɪləti/",
-      "partOfSpeech": "noun",
-      "definition": "The ability of a system, network, or process to manage an increasing amount of work, or its ability to be enlarged to accommodate that growth.",
-      "indonesian": "Skalabilitas",
-      "level": "C1",
-      "ieltsBand": "7.5",
-      "example": "The cloud platform offers excellent scalability for growing businesses.",
-      "collocations": [
-        "high scalability",
-        "poor scalability",
-        "ensure scalability",
-        "test scalability",
-        "scalability issue"
-      ],
-      "synonyms": [
-        "expandability",
-        "capacity",
-        "flexibility"
-      ]
-    },
-    {
-      "word": "Virtualization",
-      "pronunciation": "/ˌvɜːrtʃuəlaɪˈzeɪʃən/",
-      "partOfSpeech": "noun",
-      "definition": "The creation of a virtual (rather than actual) version of something, such as an operating system, a server, a storage device, or network resources.",
-      "indonesian": "Virtualisasi",
-      "level": "C1",
-      "ieltsBand": "7.5",
-      "example": "Virtualization allows multiple operating systems to run on a single physical server.",
-      "collocations": [
-        "server virtualization",
-        "network virtualization",
-        "implement virtualization",
-        "benefit from virtualization",
-        "virtualization technology"
-      ],
-      "synonyms": [
-        "emulation",
-        "simulation"
+        "diagonal",
+        "oblique",
+        "predetermine",
+        "prejudice"
       ]
     }
   ]

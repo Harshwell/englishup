@@ -1,179 +1,47 @@
 {
   "words": [
     {
-      "word": "Ubiquitous",
-      "pronunciation": "/juːˈbɪkwɪtəs/",
-      "partOfSpeech": "adjective",
-      "definition": "present, appearing, or found everywhere.",
-      "indonesian": "ada di mana-mana",
-      "level": "C1",
-      "ieltsBand": "7.0+",
-      "example": "Smartphones have become ubiquitous in modern society.",
-      "collocations": [
-        "ubiquitous technology",
-        "ubiquitous presence",
-        "ubiquitous in",
-        "become ubiquitous"
-      ],
-      "synonyms": [
-        "omnipresent",
-        "pervasive",
-        "universal",
-        "widespread"
-      ]
-    },
-    {
-      "word": "Grit",
-      "pronunciation": "/ɡrɪt/",
-      "partOfSpeech": "noun",
-      "definition": "courage and determination; strength of character.",
-      "indonesian": "ketabahan, kegigihan",
+      "word": "reliable",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: reliable.",
+      "indonesian": "Arti reliable dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "She has the grit to succeed in this competitive field.",
+      "ieltsBand": "6.5-7.0",
+      "example": "reliable is often used in formal and academic English.",
       "collocations": [
-        "have grit",
-        "show grit",
-        "a lot of grit",
-        "grit and determination"
+        "indicator",
+        "unreliable",
+        "reliability",
+        "sources"
       ],
       "synonyms": [
-        "courage",
-        "determination",
-        "perseverance",
-        "resilience"
+        "authentic",
+        "certain",
+        "dependable",
+        "faithful"
       ]
     },
     {
-      "word": "Frugal",
-      "pronunciation": "/ˈfruːɡəl/",
-      "partOfSpeech": "adjective",
-      "definition": "sparing or economical as regards the use of money or food.",
-      "indonesian": "hemat",
+      "word": "straightforward",
+      "pronunciation": "",
+      "partOfSpeech": "word",
+      "definition": "Useful English word: straightforward.",
+      "indonesian": "Arti straightforward dalam konteks pembelajaran IELTS.",
       "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "He's always been very frugal with his money, saving for a rainy day.",
+      "ieltsBand": "6.5-7.0",
+      "example": "straightforward is often used in formal and academic English.",
       "collocations": [
-        "frugal lifestyle",
-        "frugal with money",
-        "live a frugal life",
-        "frugal spending"
+        "calculation",
+        "honest",
+        "manner",
+        "algorithm"
       ],
       "synonyms": [
-        "economical",
-        "thrifty",
-        "sparing",
-        "prudent"
-      ]
-    },
-    {
-      "word": "Elaborate",
-      "pronunciation": "/ɪˈlæbərət/",
-      "partOfSpeech": "verb",
-      "definition": "to explain in more detail.",
-      "indonesian": "menguraikan, merinci",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "Could you elaborate on why you think that's the best solution?",
-      "collocations": [
-        "elaborate on",
-        "elaborate further",
-        "elaborate on the details",
-        "elaborate on a point"
-      ],
-      "synonyms": [
-        "explain",
-        "detail",
-        "expound",
-        "clarify"
-      ]
-    },
-    {
-      "word": "Cumbersome",
-      "pronunciation": "/ˈkʌmbərsəm/",
-      "partOfSpeech": "adjective",
-      "definition": "large or heavy and therefore difficult to carry or use; unwieldy.",
-      "indonesian": "berat, merepotkan",
-      "level": "C1",
-      "ieltsBand": "7.0+",
-      "example": "The old filing system was cumbersome and inefficient.",
-      "collocations": [
-        "cumbersome process",
-        "cumbersome equipment",
-        "cumbersome task",
-        "become cumbersome"
-      ],
-      "synonyms": [
-        "unwieldy",
-        "bulky",
-        "clumsy",
-        "awkward"
-      ]
-    },
-    {
-      "word": "Foster",
-      "pronunciation": "/ˈfɒstər/",
-      "partOfSpeech": "verb",
-      "definition": "to encourage the development or growth of ideas or feelings.",
-      "indonesian": "memelihara, mendorong",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "The program aims to foster a love of reading in young children.",
-      "collocations": [
-        "foster a sense of",
-        "foster good relations",
-        "foster creativity",
-        "foster growth"
-      ],
-      "synonyms": [
-        "encourage",
-        "promote",
-        "nurture",
-        "cultivate"
-      ]
-    },
-    {
-      "word": "Inadvertently",
-      "pronunciation": "/ˌɪnədˈvɜːtəntli/",
-      "partOfSpeech": "adverb",
-      "definition": "without intention; accidentally.",
-      "indonesian": "secara tidak sengaja",
-      "level": "C1",
-      "ieltsBand": "7.0+",
-      "example": "I inadvertently deleted the important file.",
-      "collocations": [
-        "inadvertently cause",
-        "inadvertently reveal",
-        "inadvertently omit",
-        "inadvertently send"
-      ],
-      "synonyms": [
-        "accidentally",
-        "unintentionally",
-        "carelessly",
-        "unwittingly"
-      ]
-    },
-    {
-      "word": "Resilient",
-      "pronunciation": "/rɪˈzɪliənt/",
-      "partOfSpeech": "adjective",
-      "definition": "able to withstand or recover quickly from difficult conditions.",
-      "indonesian": "tahan banting, tangguh",
-      "level": "B2",
-      "ieltsBand": "7.0+",
-      "example": "Children are often more resilient than adults when facing challenges.",
-      "collocations": [
-        "resilient economy",
-        "resilient person",
-        "become resilient",
-        "highly resilient"
-      ],
-      "synonyms": [
-        "tough",
-        "strong",
-        "hardy",
-        "adaptable"
+        "aboveboard",
+        "direct",
+        "square",
+        "straight"
       ]
     }
   ]
